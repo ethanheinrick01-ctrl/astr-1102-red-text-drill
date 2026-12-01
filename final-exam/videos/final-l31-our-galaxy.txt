@@ -1,0 +1,17 @@
+Finding the Sun in the Milky Way
+Lecture 31 · pages 8–19
+Synthetic narration in Ethan’s voice, generated locally.
+
+Counting stars through dust
+Imagine counting stars from the Sun. William Herschel found roughly equal star counts in different directions along the Milky Way. Watch what happens when dust hides distant stars. The nearby stars still surround us, and the map looks centered on the Sun. What Herschel had mapped was the part of the disk he could see.
+
+RR Lyrae and cluster distance
+Look above the dusty disk. The bright knots are globular clusters. Many contain pulsating stars called RR Lyrae variables. These stars have about the same average luminosity. Compare two of them over a full pulse. The one that appears fainter is farther away. Its distance gives us the distance to its cluster.
+
+Mapping the globular clusters
+A direction puts a cluster somewhere along a line of sight. A distance tells us where to put the dot on that line. Harlow Shapley mapped ninety-three globular clusters this way. Watch their distribution fill in around a common center toward Sagittarius. The Sun sits in the disk, about eight thousand parsecs from that center.
+
+Seeing through the Galactic disk
+Look toward the Galactic center. Visible light shows dark lanes where foreground dust hides the stars. Switch to near infrared light. More starlight reaches us, and the bright central bulge comes into view. Switch again to far infrared light. Now the warm dust glows. We are looking in the same direction each time. Changing the wavelength reveals a different part of the Galaxy.
+
+Original teaching animations based on the linked lecture slides. Distances, sizes and elapsed time are schematic. Ethan · synthetic voice.
