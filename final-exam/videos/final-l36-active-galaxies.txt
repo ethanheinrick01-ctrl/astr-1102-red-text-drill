@@ -1,0 +1,14 @@
+Inside an active galaxy
+Lecture 36 · pages 10–23
+Synthetic narration in Ethan’s voice, generated locally.
+
+Decoding the hydrogen lines
+A quasar can look like a single star through an optical telescope. Spread its light into a spectrum. The bright lines have the pattern of hydrogen, shifted toward longer wavelengths. That shift places the source far away. To look this bright from such a distance, the quasar must emit an enormous amount of light.
+
+From accretion to radio lobes
+Zoom in on the bright center of the host galaxy. Gas spirals inward around a supermassive black hole. As the gas falls deeper into the gravitational field, it releases energy and the disk shines. Follow the two jets away from the disk. They push into the surrounding gas and inflate large radio lobes on opposite sides of the galaxy.
+
+Changing the viewing angle
+Keep the engine fixed and move the observer. Point the jet straight toward Earth and we see a blazar. Now move to the side. At an angle, we see broad emission lines from a Type One Seyfert galaxy. Viewed edge on, the dusty ring hides the central region. The narrow lines remain visible. This is a Type Two Seyfert galaxy.
+
+Original teaching animations based on the linked lecture slides. Distances, sizes and elapsed time are schematic. Ethan · synthetic voice.

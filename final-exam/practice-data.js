@@ -525,3 +525,529 @@ window.ASTR1102_FINAL_STUDY.questions.push(...[
   }
 ]);
 window.ASTR1102_FINAL_STUDY.bossIds=window.ASTR1102_FINAL_STUDY.questions.map(q=>q.id);
+
+window.ASTR1102_FINAL_STUDY.questions.push(...[
+  {
+    "id": "final-exam-item-l35-spiral-luminosity",
+    "rootId": "final-exam-root-l35-spiral-luminosity",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-1",
+    "responseType": "single",
+    "prompt": "Two spirals rotate at different speeds. Which is more luminous?",
+    "choices": [
+      "The faster rotator",
+      "The slower rotator",
+      "Both are equally luminous"
+    ],
+    "answer": 0,
+    "explanation": "The Tully–Fisher relation connects faster rotation with greater mass and luminosity.",
+    "source": "Lecture 35 · page 6",
+    "sourceUrl": "sources/Lecture35.pdf#page=6",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l35-ladder-sequence",
+    "rootId": "final-exam-root-l35-ladder-sequence",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-1",
+    "responseType": "order",
+    "prompt": "Order these distance methods from the first calibration to the last.",
+    "choices": [
+      "Annual parallax",
+      "Spectroscopic parallax",
+      "Cepheid variables",
+      "Type Ia supernovae"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Parallax establishes the local scale. Each subsequent method uses a distance calibrated by the preceding rung.",
+    "source": "Lecture 35 · page 8",
+    "sourceUrl": "sources/Lecture35.pdf#page=8",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-outer-curve",
+    "rootId": "final-exam-root-l35-outer-curve",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-2",
+    "responseType": "single",
+    "prompt": "Far from the center, the measured orbital speed is ______ the visible-mass prediction.",
+    "choices": [
+      "below",
+      "equal to",
+      "above"
+    ],
+    "answer": 2,
+    "explanation": "At the same outer radius the measured speed lies above the curve calculated from visible matter.",
+    "source": "Lecture 35 · page 15",
+    "sourceUrl": "sources/Lecture35.pdf#page=15",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l35-halo-shape",
+    "rootId": "final-exam-root-l35-halo-shape",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-2",
+    "responseType": "single",
+    "prompt": "What is the shape of the Milky Way’s dark matter halo?",
+    "choices": [
+      "A thin disk",
+      "A narrow ring",
+      "A pair of lobes",
+      "Roughly spherical"
+    ],
+    "answer": 3,
+    "explanation": "The halo surrounds the disk and extends beyond the globular clusters.",
+    "source": "Lecture 35 · page 10",
+    "sourceUrl": "sources/Lecture35.pdf#page=10",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-compact-halo-objects",
+    "rootId": "final-exam-root-l35-compact-halo-objects",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-3",
+    "responseType": "single",
+    "prompt": "Which object is a MACHO candidate?",
+    "choices": [
+      "A neutrino",
+      "A white dwarf",
+      "An axion",
+      "A dust lane"
+    ],
+    "answer": 1,
+    "explanation": "White dwarfs are massive compact halo object candidates, along with brown dwarfs and black holes.",
+    "source": "Lecture 35 · page 12",
+    "sourceUrl": "sources/Lecture35.pdf#page=12",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-dark-nebula",
+    "rootId": "final-exam-root-l35-dark-nebula",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-3",
+    "responseType": "single",
+    "prompt": "A dark patch is bright in infrared. What does it most likely contain?",
+    "choices": [
+      "Warm dust",
+      "WIMPs",
+      "Massive neutrinos",
+      "A stellar black hole"
+    ],
+    "answer": 0,
+    "explanation": "Ordinary dust can block visible light and emit infrared light. This distinguishes a dark nebula from dark matter.",
+    "source": "Lecture 35 · page 12",
+    "sourceUrl": "sources/Lecture35.pdf#page=12",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l35-cluster-tracers",
+    "rootId": "final-exam-root-l35-cluster-tracers",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-4",
+    "responseType": "match",
+    "prompt": "Match each cluster measurement to what it traces.",
+    "choices": [
+      "Galaxy motions",
+      "Hot gas",
+      "Intervening mass"
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ],
+    "explanation": "X-rays measure properties of hot gas. Distorted background images trace mass. The radial velocity spread describes galaxy motions.",
+    "source": "Lecture 35 · page 16",
+    "sourceUrl": "sources/Lecture35.pdf#page=16",
+    "application": true,
+    "rows": [
+      {
+        "label": "X-ray spectrum"
+      },
+      {
+        "label": "Gravitational lensing"
+      },
+      {
+        "label": "Radial velocity scatter"
+      }
+    ]
+  },
+  {
+    "id": "final-exam-item-l35-bullet-offset",
+    "rootId": "final-exam-root-l35-bullet-offset",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-4",
+    "responseType": "single",
+    "prompt": "In the Bullet Cluster, what does the blue overlay locate?",
+    "choices": [
+      "Hot gas",
+      "Young stars",
+      "Lensing mass",
+      "Radio lobes"
+    ],
+    "answer": 2,
+    "explanation": "The blue map comes from gravitational lensing. Pink locates the hot X-ray gas.",
+    "source": "Lecture 35 · page 14",
+    "sourceUrl": "sources/Lecture35.pdf#page=14",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-cmb-epoch",
+    "rootId": "final-exam-root-l35-cmb-epoch",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-5",
+    "responseType": "single",
+    "prompt": "The microwave background shows the Universe at about what age?",
+    "choices": [
+      "370 years",
+      "370,000 years",
+      "10 million years",
+      "10 billion years"
+    ],
+    "answer": 1,
+    "explanation": "The microwave map records small temperature differences when the Universe was about 370,000 years old.",
+    "source": "Lecture 35 · page 18",
+    "sourceUrl": "sources/Lecture35.pdf#page=18",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-structure-seeds",
+    "rootId": "final-exam-root-l35-structure-seeds",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-5",
+    "responseType": "single",
+    "prompt": "Where did ordinary matter collect as galaxies began forming?",
+    "choices": [
+      "Inside dark matter clumps",
+      "Inside cosmic voids",
+      "Along quasar jets",
+      "Inside planetary nebulae"
+    ],
+    "answer": 0,
+    "explanation": "Gravity draws ordinary matter into dark matter concentrations, where galaxies and clusters grow.",
+    "source": "Lecture 35 · page 21",
+    "sourceUrl": "sources/Lecture35.pdf#page=21",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-einstein-ring",
+    "rootId": "final-exam-root-l35-einstein-ring",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-4",
+    "responseType": "single",
+    "prompt": "Which observation can reveal the mass of a foreground cluster?",
+    "choices": [
+      "A pulsar period",
+      "A Cepheid period",
+      "A sunspot cycle",
+      "An Einstein ring"
+    ],
+    "answer": 3,
+    "explanation": "The cluster bends light from a background galaxy, forming an arc or ring whose geometry traces the lensing mass.",
+    "source": "Lecture 35 · page 17",
+    "sourceUrl": "sources/Lecture35.pdf#page=17",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l36-point-source",
+    "rootId": "final-exam-root-l36-point-source",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-1",
+    "responseType": "single",
+    "prompt": "How did the first quasars appear in visible light?",
+    "choices": [
+      "As spiral arms",
+      "As extended lobes",
+      "As star-like points",
+      "As dark lanes"
+    ],
+    "answer": 2,
+    "explanation": "The optical counterpart looked like a star, which gave quasi-stellar sources their name.",
+    "source": "Lecture 36 · page 10",
+    "sourceUrl": "sources/Lecture36.pdf#page=10",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l36-radio-identifications",
+    "rootId": "final-exam-root-l36-radio-identifications",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-1",
+    "responseType": "match",
+    "prompt": "Match each radio source to its identification.",
+    "choices": [
+      "Supernova remnant",
+      "Galactic center",
+      "Distant radio galaxy"
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ],
+    "explanation": "Sagittarius A marks our Galactic center, Cygnus A is a distant powerful radio galaxy, and Cassiopeia A is a supernova remnant.",
+    "source": "Lecture 36 · page 8",
+    "sourceUrl": "sources/Lecture36.pdf#page=8",
+    "application": false,
+    "rows": [
+      {
+        "label": "Sagittarius A"
+      },
+      {
+        "label": "Cygnus A"
+      },
+      {
+        "label": "Cassiopeia A"
+      }
+    ]
+  },
+  {
+    "id": "final-exam-item-l36-quasar-spectrum",
+    "rootId": "final-exam-root-l36-quasar-spectrum",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-2",
+    "responseType": "single",
+    "prompt": "Schmidt identified the shifted emission lines in 3C 273 as lines of which element?",
+    "choices": [
+      "Helium",
+      "Hydrogen",
+      "Carbon",
+      "Iron"
+    ],
+    "answer": 1,
+    "explanation": "The line wavelengths form the hydrogen pattern after accounting for redshift.",
+    "source": "Lecture 36 · page 11",
+    "sourceUrl": "sources/Lecture36.pdf#page=11",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l36-luminosity-factor",
+    "rootId": "final-exam-root-l36-luminosity-factor",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-2",
+    "responseType": "single",
+    "prompt": "A quasar emits 10⁴⁰ W. How many times the Milky Way’s 10³⁷ W is that?",
+    "choices": [
+      "10",
+      "100",
+      "1,000",
+      "10,000"
+    ],
+    "answer": 2,
+    "explanation": "Divide the luminosities: 10⁴⁰ / 10³⁷ = 10³ = 1,000.",
+    "source": "Lecture 36 · page 12",
+    "sourceUrl": "sources/Lecture36.pdf#page=12",
+    "application": true,
+    "hint": "Use the ratio L(quasar) / L(Milky Way)."
+  },
+  {
+    "id": "final-exam-item-l36-central-fuel",
+    "rootId": "final-exam-root-l36-central-fuel",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-3",
+    "responseType": "single",
+    "prompt": "What supplies the energy radiated by a quasar’s disk?",
+    "choices": [
+      "Nuclear fusion",
+      "Accretion",
+      "Dust scattering",
+      "Cosmic expansion"
+    ],
+    "answer": 1,
+    "explanation": "Infalling matter releases gravitational energy as it approaches the supermassive black hole.",
+    "source": "Lecture 36 · page 14",
+    "sourceUrl": "sources/Lecture36.pdf#page=14",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l36-radio-bubbles",
+    "rootId": "final-exam-root-l36-radio-bubbles",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-3",
+    "responseType": "single",
+    "prompt": "What inflates the radio lobes of Cygnus A?",
+    "choices": [
+      "An expanding halo",
+      "A spinning torus",
+      "Colliding clusters",
+      "Opposing jets"
+    ],
+    "answer": 3,
+    "explanation": "Jets carry energy outward and push into the surrounding intergalactic gas.",
+    "source": "Lecture 36 · page 17",
+    "sourceUrl": "sources/Lecture36.pdf#page=17",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l36-quasar-age",
+    "rootId": "final-exam-root-l36-quasar-age",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-4",
+    "responseType": "single",
+    "prompt": "When was the age of quasars?",
+    "choices": [
+      "About 370,000 years ago",
+      "About 10 million years ago",
+      "About 10 billion years ago",
+      "About 100 billion years ago"
+    ],
+    "answer": 2,
+    "explanation": "The abundance of quasars peaked about ten billion years ago.",
+    "source": "Lecture 36 · page 18",
+    "sourceUrl": "sources/Lecture36.pdf#page=18",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l36-lookback",
+    "rootId": "final-exam-root-l36-lookback",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-4",
+    "responseType": "single",
+    "prompt": "Which quasar do we see farther back in time?",
+    "choices": [
+      "The more distant one",
+      "The nearer one",
+      "The more massive one"
+    ],
+    "answer": 0,
+    "explanation": "Light takes longer to arrive from the farther quasar, so it shows an earlier epoch.",
+    "source": "Lecture 36 · page 18",
+    "sourceUrl": "sources/Lecture36.pdf#page=18",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l36-edge-view",
+    "rootId": "final-exam-root-l36-edge-view",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-5",
+    "responseType": "single",
+    "prompt": "A Seyfert nucleus is viewed edge on through its torus. What lines are visible?",
+    "choices": [
+      "Broad emission lines",
+      "Narrow emission lines",
+      "Only absorption lines"
+    ],
+    "answer": 1,
+    "explanation": "The torus hides the broad-line region; narrow emission lines remain visible in a Type II Seyfert.",
+    "source": "Lecture 36 · page 20",
+    "sourceUrl": "sources/Lecture36.pdf#page=20",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l36-blazar-direction",
+    "rootId": "final-exam-root-l36-blazar-direction",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-5",
+    "responseType": "single",
+    "prompt": "For a blazar, which structure points nearly toward Earth?",
+    "choices": [
+      "The galactic disk",
+      "A spiral arm",
+      "The radio jet",
+      "The dusty torus"
+    ],
+    "answer": 2,
+    "explanation": "A blazar is viewed along the jet, so its radiation is directed toward the observer.",
+    "source": "Lecture 36 · page 23",
+    "sourceUrl": "sources/Lecture36.pdf#page=23",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l36-host-redshift",
+    "rootId": "final-exam-root-l36-host-redshift",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-2",
+    "responseType": "single",
+    "prompt": "The fuzzy galaxy around a quasar has which redshift?",
+    "choices": [
+      "Nearly zero",
+      "Half the quasar’s",
+      "Twice the quasar’s",
+      "The quasar’s redshift"
+    ],
+    "answer": 3,
+    "explanation": "The host and its nucleus are at the same distance, and their measured redshifts agree.",
+    "source": "Lecture 36 · page 13",
+    "sourceUrl": "sources/Lecture36.pdf#page=13",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l35-curve-region",
+    "rootId": "final-exam-root-l35-curve-region",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-2",
+    "responseType": "target",
+    "prompt": "Select the curve predicted from visible matter in the outer disk.",
+    "choices": [
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "The lower, declining curve is the visible-mass prediction. The higher flat curve shows the measured speed.",
+    "source": "Lecture 35 · page 15",
+    "sourceUrl": "sources/Lecture35.pdf#page=15",
+    "application": true,
+    "media": {
+      "src": "diagrams/outer-disk-curves.jpg",
+      "alt": "Speed versus radius. At large radius A is flat and B declines.",
+      "caption": "Orbital speed at the same outer radius"
+    },
+    "targets": [
+      {
+        "label": "A",
+        "x": 76,
+        "y": 31
+      },
+      {
+        "label": "B",
+        "x": 76,
+        "y": 66
+      }
+    ]
+  },
+  {
+    "id": "final-exam-item-l36-radio-region",
+    "rootId": "final-exam-root-l36-radio-region",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-3",
+    "responseType": "target",
+    "prompt": "Select the narrow jet that carries energy toward a radio lobe.",
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 1,
+    "explanation": "The jet is the narrow connection between the central nucleus and the expanded lobe.",
+    "source": "Lecture 36 · page 17",
+    "sourceUrl": "sources/Lecture36.pdf#page=17",
+    "application": true,
+    "media": {
+      "src": "diagrams/radio-structure.jpg",
+      "alt": "A marks the central bright spot, B the thin outward stream, and C the extended cloud at its end.",
+      "caption": "Radio structure of an active galaxy · schematic"
+    },
+    "targets": [
+      {
+        "label": "A",
+        "x": 33,
+        "y": 53
+      },
+      {
+        "label": "B",
+        "x": 56,
+        "y": 45
+      },
+      {
+        "label": "C",
+        "x": 78,
+        "y": 37
+      }
+    ]
+  }
+]);
+window.ASTR1102_FINAL_STUDY.bossIds=window.ASTR1102_FINAL_STUDY.questions.map(q=>q.id);

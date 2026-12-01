@@ -1,0 +1,14 @@
+Weighing a galaxy’s invisible halo
+Lecture 35 · pages 6–17
+Synthetic narration in Ethan’s voice, generated locally.
+
+Climbing the distance ladder
+Follow one measurement up the distance ladder. Annual parallax gives the distance to a nearby star. That first distance helps calibrate spectroscopic parallax. Stars associated with a Cepheid then help establish its luminosity. Once Cepheids give us the distance to another galaxy, a Type One A supernova there can calibrate the next rung. If the first distance is too large, the later distances can also come out too large.
+
+Reading the rotation curve
+Now follow a star farther out in a spiral galaxy. The dashed curve shows the orbital speed expected from the visible matter. It falls with distance in the outer disk. The measured curve stays high. These stars are moving too fast for the gravity of the visible disk. Their orbits reveal an extended halo of dark matter.
+
+Separating gas from mass
+Watch two galaxy clusters pass through each other. The hot plasma from the two clusters collides and slows down. Its X rays appear pink on the map. Blue marks the mass measured by gravitational lensing. Look at the blue peaks moving ahead of the pink clouds. Most of the mass continued farther than the hot plasma.
+
+Original teaching animations based on the linked lecture slides. Distances, sizes and elapsed time are schematic. Ethan · synthetic voice.

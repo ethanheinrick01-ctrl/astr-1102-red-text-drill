@@ -113,3 +113,85 @@ window.ASTR1102_LISTINGS = [
     "source": "Lecture 34 · pages 25–26"
   }
 ];
+
+window.ASTR1102_LISTINGS.push(...[
+  {
+    "id": "final-exam-listing-l35-s1",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-1",
+    "title": "Distance ladder",
+    "prompt": "Trace the calibration from annual parallax to a Type Ia supernova.",
+    "rubric": [
+      "Annual parallax establishes nearby distances.",
+      "Spectroscopic distances help calibrate Cepheids.",
+      "Cepheids give a distance to a supernova’s host.",
+      "That distance gives the supernova luminosity."
+    ],
+    "source": "Lecture 35 · pages 4–8"
+  },
+  {
+    "id": "final-exam-listing-l35-s4",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-4",
+    "title": "Three cluster mass measurements",
+    "prompt": "Give three ways to estimate a galaxy cluster’s mass.",
+    "rubric": [
+      "Spread in galaxy radial velocities.",
+      "Pressure of hot gas measured with X-rays.",
+      "Gravitational lensing of background galaxies."
+    ],
+    "source": "Lecture 35 · pages 11, 14, 16–17"
+  },
+  {
+    "id": "final-exam-listing-l35-s5",
+    "moduleId": "lecture-35",
+    "conceptId": "final-exam-concept-lecture-35-section-5",
+    "title": "Building structure",
+    "prompt": "Connect early density variations to the later cosmic web.",
+    "rubric": [
+      "Small density variations are reflected in the microwave background.",
+      "Dark matter clumps grow through gravity.",
+      "Ordinary matter collects and forms galaxies and clusters."
+    ],
+    "source": "Lecture 35 · pages 18, 21–25"
+  },
+  {
+    "id": "final-exam-listing-l36-s2",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-2",
+    "title": "Quasar distance",
+    "prompt": "Explain how the hydrogen lines and the host galaxy establish a quasar’s distance.",
+    "rubric": [
+      "Recognize the hydrogen line pattern.",
+      "Measure its cosmological redshift.",
+      "The host galaxy has the same redshift."
+    ],
+    "source": "Lecture 36 · pages 10–13"
+  },
+  {
+    "id": "final-exam-listing-l36-s3",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-3",
+    "title": "Jet to lobe",
+    "prompt": "Trace energy from infalling material to the radio lobes.",
+    "rubric": [
+      "Accreting matter releases energy near the central black hole.",
+      "Jets transport energy away from the nucleus.",
+      "The jets inflate lobes in the surrounding medium."
+    ],
+    "source": "Lecture 36 · pages 14–17"
+  },
+  {
+    "id": "final-exam-listing-l36-s5",
+    "moduleId": "lecture-36",
+    "conceptId": "final-exam-concept-lecture-36-section-5",
+    "title": "Viewing angles",
+    "prompt": "Describe the three views of the same jet and torus.",
+    "rubric": [
+      "Down the jet: blazar.",
+      "At an angle: quasar or broad-line Type I Seyfert.",
+      "Edge on: narrow-line Type II Seyfert or radio galaxy."
+    ],
+    "source": "Lecture 36 · pages 20–24"
+  }
+]);

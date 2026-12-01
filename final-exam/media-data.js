@@ -36,3 +36,67 @@ window.ASTR1102_FILMS.push({
   "disclosure": "Original teaching animation. Distances and brightness are schematic. The cluster positions illustrate Shapley’s method.",
   "referenceNote": "See Figures for the original lecture diagrams."
 });
+
+window.ASTR1102_FILMS.push({
+  "id": "final-l35-dark-matter",
+  "moduleId": "lecture-35",
+  "title": "Weighing a galaxy’s invisible halo",
+  "source": "Lecture 35 · pages 6–17",
+  "voice": "Ethan · synthetic voice",
+  "src": "videos/final-l35-dark-matter.mp4",
+  "poster": "videos/final-l35-dark-matter.jpg",
+  "captions": "videos/final-l35-dark-matter.vtt",
+  "captionText": "WEBVTT\n\n00:00:00.000 --> 00:00:02.580\nFollow one measurement up the distance ladder.\n\n00:00:03.020 --> 00:00:05.360\nAnnual parallax gives the distance to a nearby\n\n00:00:05.360 --> 00:00:05.860\nstar.\n\n00:00:06.080 --> 00:00:08.080\nThat first distance helps calibrate\n\n00:00:08.080 --> 00:00:09.400\nspectroscopic parallax.\n\n00:00:09.620 --> 00:00:12.260\nStars associated with a Cepheid then help\n\n00:00:12.260 --> 00:00:13.740\nestablish its luminosity.\n\n00:00:14.060 --> 00:00:16.040\nOnce Cepheids give us the distance to another\n\n00:00:16.040 --> 00:00:19.040\ngalaxy, a Type One A supernova there can\n\n00:00:19.040 --> 00:00:20.260\ncalibrate the next rung.\n\n00:00:20.380 --> 00:00:22.660\nIf the first distance is too large, the later\n\n00:00:22.660 --> 00:00:24.940\ndistances can also come out too large.\n\n00:00:25.790 --> 00:00:29.130\nNow follow a star farther out in a spiral\n\n00:00:29.130 --> 00:00:29.710\ngalaxy.\n\n00:00:29.930 --> 00:00:32.630\nThe dashed curve shows the orbital speed\n\n00:00:32.630 --> 00:00:34.230\nexpected from the visible matter.\n\n00:00:34.230 --> 00:00:36.410\nIt falls with distance in the outer disk.\n\n00:00:36.650 --> 00:00:38.230\nThe measured curve stays high.\n\n00:00:38.390 --> 00:00:40.910\nThese stars are moving too fast for the gravity\n\n00:00:40.910 --> 00:00:42.070\nof the visible disk.\n\n00:00:42.310 --> 00:00:44.830\nTheir orbits reveal an extended halo of dark\n\n00:00:44.830 --> 00:00:45.050\nmatter.\n\n00:00:45.900 --> 00:00:48.380\nWatch two galaxy clusters pass through each\n\n00:00:48.380 --> 00:00:48.600\nother.\n\n00:00:48.800 --> 00:00:51.440\nThe hot plasma from the two clusters collides\n\n00:00:51.440 --> 00:00:52.340\nand slows down.\n\n00:00:52.620 --> 00:00:54.600\nIts X rays appear pink on the map.\n\n00:00:54.780 --> 00:00:57.060\nBlue marks the mass measured by gravitational\n\n00:00:57.060 --> 00:00:57.740\nlensing.\n\n00:00:57.920 --> 00:01:00.180\nLook at the blue peaks moving ahead of the pink\n\n00:01:00.180 --> 00:01:00.660\nclouds.\n\n00:01:00.820 --> 00:01:03.260\nMost of the mass continued farther than the hot\n\n00:01:03.260 --> 00:01:03.680\nplasma.\n",
+  "stages": [
+    {
+      "title": "Climbing the distance ladder",
+      "start": 0,
+      "text": "Follow one measurement up the distance ladder. Annual parallax gives the distance to a nearby star. That first distance helps calibrate spectroscopic parallax. Stars associated with a Cepheid then help establish its luminosity. Once Cepheids give us the distance to another galaxy, a Type One A supernova there can calibrate the next rung. If the first distance is too large, the later distances can also come out too large."
+    },
+    {
+      "title": "Reading the rotation curve",
+      "start": 25.790000000000003,
+      "text": "Now follow a star farther out in a spiral galaxy. The dashed curve shows the orbital speed expected from the visible matter. It falls with distance in the outer disk. The measured curve stays high. These stars are moving too fast for the gravity of the visible disk. Their orbits reveal an extended halo of dark matter."
+    },
+    {
+      "title": "Separating gas from mass",
+      "start": 45.900000000000006,
+      "text": "Watch two galaxy clusters pass through each other. The hot plasma from the two clusters collides and slows down. Its X rays appear pink on the map. Blue marks the mass measured by gravitational lensing. Look at the blue peaks moving ahead of the pink clouds. Most of the mass continued farther than the hot plasma."
+    }
+  ],
+  "transcriptSrc": "videos/final-l35-dark-matter.txt",
+  "disclosure": "Original teaching animation. Distances, sizes and elapsed time are schematic.",
+  "referenceNote": "Compare the model with the original lecture diagrams under Figures."
+});
+
+window.ASTR1102_FILMS.push({
+  "id": "final-l36-active-galaxies",
+  "moduleId": "lecture-36",
+  "title": "Inside an active galaxy",
+  "source": "Lecture 36 · pages 10–23",
+  "voice": "Ethan · synthetic voice",
+  "src": "videos/final-l36-active-galaxies.mp4",
+  "poster": "videos/final-l36-active-galaxies.jpg",
+  "captions": "videos/final-l36-active-galaxies.vtt",
+  "captionText": "WEBVTT\n\n00:00:00.000 --> 00:00:02.500\nA quasar can look like a single star through an\n\n00:00:02.500 --> 00:00:03.520\noptical telescope.\n\n00:00:03.740 --> 00:00:05.420\nSpread its light into a spectrum.\n\n00:00:05.780 --> 00:00:08.080\nThe bright lines have the pattern of hydrogen,\n\n00:00:08.080 --> 00:00:10.160\nshifted toward longer wavelengths.\n\n00:00:10.500 --> 00:00:13.080\nThat shift places the source far away.\n\n00:00:13.360 --> 00:00:15.800\nTo look this bright from such a distance, the\n\n00:00:15.800 --> 00:00:18.280\nquasar must emit an enormous amount of light.\n\n00:00:19.130 --> 00:00:21.630\nZoom in on the bright center of the host galaxy.\n\n00:00:21.890 --> 00:00:24.870\nGas spirals inward around a supermassive black\n\n00:00:24.870 --> 00:00:25.230\nhole.\n\n00:00:25.570 --> 00:00:27.810\nAs the gas falls deeper into the gravitational\n\n00:00:27.810 --> 00:00:30.870\nfield, it releases energy and the disk shines.\n\n00:00:31.190 --> 00:00:33.130\nFollow the two jets away from the disk.\n\n00:00:33.290 --> 00:00:35.590\nThey push into the surrounding gas and inflate\n\n00:00:35.590 --> 00:00:37.950\nlarge radio lobes on opposite sides of the\n\n00:00:37.950 --> 00:00:38.250\ngalaxy.\n\n00:00:39.100 --> 00:00:41.580\nKeep the engine fixed and move the observer.\n\n00:00:41.920 --> 00:00:44.180\nPoint the jet straight toward Earth and we see a\n\n00:00:44.180 --> 00:00:44.700\nblazar.\n\n00:00:44.900 --> 00:00:46.200\nNow move to the side.\n\n00:00:46.340 --> 00:00:48.820\nAt an angle, we see broad emission lines from a\n\n00:00:48.820 --> 00:00:50.180\nType One Seyfert galaxy.\n\n00:00:50.640 --> 00:00:52.960\nViewed edge on, the dusty ring hides the central\n\n00:00:52.960 --> 00:00:53.320\nregion.\n\n00:00:53.560 --> 00:00:54.940\nThe narrow lines remain visible.\n\n00:00:55.220 --> 00:00:56.840\nThis is a Type Two Seyfert galaxy.\n",
+  "stages": [
+    {
+      "title": "Decoding the hydrogen lines",
+      "start": 0,
+      "text": "A quasar can look like a single star through an optical telescope. Spread its light into a spectrum. The bright lines have the pattern of hydrogen, shifted toward longer wavelengths. That shift places the source far away. To look this bright from such a distance, the quasar must emit an enormous amount of light."
+    },
+    {
+      "title": "From accretion to radio lobes",
+      "start": 19.13,
+      "text": "Zoom in on the bright center of the host galaxy. Gas spirals inward around a supermassive black hole. As the gas falls deeper into the gravitational field, it releases energy and the disk shines. Follow the two jets away from the disk. They push into the surrounding gas and inflate large radio lobes on opposite sides of the galaxy."
+    },
+    {
+      "title": "Changing the viewing angle",
+      "start": 39.1,
+      "text": "Keep the engine fixed and move the observer. Point the jet straight toward Earth and we see a blazar. Now move to the side. At an angle, we see broad emission lines from a Type One Seyfert galaxy. Viewed edge on, the dusty ring hides the central region. The narrow lines remain visible. This is a Type Two Seyfert galaxy."
+    }
+  ],
+  "transcriptSrc": "videos/final-l36-active-galaxies.txt",
+  "disclosure": "Original teaching animation. Distances, sizes and elapsed time are schematic.",
+  "referenceNote": "Compare the model with the original lecture diagrams under Figures."
+});
