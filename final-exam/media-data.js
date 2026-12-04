@@ -100,3 +100,67 @@ window.ASTR1102_FILMS.push({
   "disclosure": "Original teaching animation. Distances, sizes and elapsed time are schematic.",
   "referenceNote": "Compare the model with the original lecture diagrams under Figures."
 });
+
+window.ASTR1102_FILMS.push({
+  "id": "final-l37-expansion",
+  "moduleId": "lecture-37",
+  "title": "Reading the light from an expanding universe",
+  "source": "Lecture 37 · pages 7–13, 26–30",
+  "voice": "Ethan · synthetic voice",
+  "src": "videos/final-l37-expansion.mp4",
+  "poster": "videos/final-l37-expansion.jpg",
+  "captions": "videos/final-l37-expansion.vtt",
+  "captionText": "WEBVTT\n\n00:00:00.000 --> 00:00:02.300\nPick the gold galaxy as your starting point.\n\n00:00:02.460 --> 00:00:05.260\nAs space expands, the nearby galaxy moves away.\n\n00:00:05.480 --> 00:00:07.800\nThe more distant galaxy gains twice as much\n\n00:00:07.800 --> 00:00:09.220\ndistance in the same time.\n\n00:00:09.440 --> 00:00:11.200\nNow pick the blue galaxy instead.\n\n00:00:11.540 --> 00:00:13.240\nIts neighbors also move away.\n\n00:00:13.440 --> 00:00:15.740\nNeither observer occupies a special center.\n\n00:00:16.590 --> 00:00:19.010\nIn the hot early universe, free electrons\n\n00:00:19.010 --> 00:00:19.930\nscattered light.\n\n00:00:19.930 --> 00:00:22.330\nFollow the photon as it changes direction.\n\n00:00:22.710 --> 00:00:25.470\nAs the universe cooled, electrons joined nuclei\n\n00:00:25.470 --> 00:00:26.870\nto form neutral atoms.\n\n00:00:27.350 --> 00:00:28.950\nLight could now travel freely.\n\n00:00:29.270 --> 00:00:30.830\nExpansion stretched its wavelength.\n\n00:00:31.110 --> 00:00:33.110\nWe receive that ancient light today as\n\n00:00:33.110 --> 00:00:33.890\nmicrowaves.\n\n00:00:34.740 --> 00:00:36.040\nLook outward from Earth.\n\n00:00:36.220 --> 00:00:38.480\nLight from the nearer galaxy reaches us first.\n\n00:00:38.760 --> 00:00:41.120\nLight from farther away takes longer.\n\n00:00:41.440 --> 00:00:43.540\nBeyond the horizon, there has been too little\n\n00:00:43.540 --> 00:00:45.100\ntime for light to reach us.\n\n00:00:45.340 --> 00:00:48.240\nA finite cosmic age helps explain why the sky\n\n00:00:48.240 --> 00:00:49.520\ngets dark at night.\n",
+  "stages": [
+    {
+      "title": "Every galaxy sees expansion",
+      "start": 0,
+      "text": "Pick the gold galaxy as your starting point. As space expands, the nearby galaxy moves away. The more distant galaxy gains twice as much distance in the same time. Now pick the blue galaxy instead. Its neighbors also move away. Neither observer occupies a special center."
+    },
+    {
+      "title": "When light could travel freely",
+      "start": 16.59,
+      "text": "In the hot early universe, free electrons scattered light. Follow the photon as it changes direction. As the universe cooled, electrons joined nuclei to form neutral atoms. Light could now travel freely. Expansion stretched its wavelength. We receive that ancient light today as microwaves."
+    },
+    {
+      "title": "A horizon in time",
+      "start": 34.74,
+      "text": "Look outward from Earth. Light from the nearer galaxy reaches us first. Light from farther away takes longer. Beyond the horizon, there has been too little time for light to reach us. A finite cosmic age helps explain why the sky gets dark at night."
+    }
+  ],
+  "transcriptSrc": "videos/final-l37-expansion.txt",
+  "disclosure": "Original teaching animation. Distances, sizes and elapsed time are schematic.",
+  "referenceNote": "Compare the model with the original lecture diagrams under Figures."
+});
+
+window.ASTR1102_FILMS.push({
+  "id": "final-l38-space-travel",
+  "moduleId": "lecture-38",
+  "title": "Sending a message between the stars",
+  "source": "Lecture 38 · pages 20–21, 25–28",
+  "voice": "Ethan · synthetic voice",
+  "src": "videos/final-l38-space-travel.mp4",
+  "poster": "videos/final-l38-space-travel.jpg",
+  "captions": "videos/final-l38-space-travel.vtt",
+  "captionText": "WEBVTT\n\n00:00:00.000 --> 00:00:03.080\nFollow a radio signal from Earth to a probe one\n\n00:00:03.080 --> 00:00:04.000\nlight day away.\n\n00:00:04.280 --> 00:00:06.260\nThe signal travels at the speed of light.\n\n00:00:06.400 --> 00:00:08.520\nIt takes one day to reach the probe.\n\n00:00:08.820 --> 00:00:11.460\nEven with an immediate reply, Earth must wait\n\n00:00:11.460 --> 00:00:13.040\nanother day to receive it.\n\n00:00:13.890 --> 00:00:16.650\nNow stretch the scale to the nearest star beyond\n\n00:00:16.650 --> 00:00:17.090\nthe Sun.\n\n00:00:17.510 --> 00:00:20.550\nLight itself needs more than four years to cross\n\n00:00:20.550 --> 00:00:21.030\nthe gap.\n\n00:00:21.510 --> 00:00:24.710\nWatch a probe traveling at one fifth of light\n\n00:00:24.710 --> 00:00:25.070\nspeed.\n\n00:00:25.270 --> 00:00:27.490\nIn the time that light crosses the whole gap,\n\n00:00:27.690 --> 00:00:30.030\nthe probe covers just one fifth of it.\n\n00:00:30.880 --> 00:00:32.480\nWatch the light strike the sail.\n\n00:00:32.600 --> 00:00:33.540\nLight carries momentum.\n\n00:00:33.640 --> 00:00:35.640\nAs it reflects from the sail, it gives the\n\n00:00:35.640 --> 00:00:36.680\nspacecraft a push.\n\n00:00:36.840 --> 00:00:39.380\nThe individual pushes are small, but they add up\n\n00:00:39.380 --> 00:00:40.600\nwhile the light keeps arriving.\n\n00:00:40.840 --> 00:00:43.800\nA laser could push a tiny sail from far away.\n",
+  "stages": [
+    {
+      "title": "A radio round trip",
+      "start": 0,
+      "text": "Follow a radio signal from Earth to a probe one light day away. The signal travels at the speed of light. It takes one day to reach the probe. Even with an immediate reply, Earth must wait another day to receive it."
+    },
+    {
+      "title": "Crossing to the nearest star",
+      "start": 13.889999999999999,
+      "text": "Now stretch the scale to the nearest star beyond the Sun. Light itself needs more than four years to cross the gap. Watch a probe traveling at one fifth of light speed. In the time that light crosses the whole gap, the probe covers just one fifth of it."
+    },
+    {
+      "title": "How a sail gains speed",
+      "start": 30.880000000000003,
+      "text": "Watch the light strike the sail. Light carries momentum. As it reflects from the sail, it gives the spacecraft a push. The individual pushes are small, but they add up while the light keeps arriving. A laser could push a tiny sail from far away."
+    }
+  ],
+  "transcriptSrc": "videos/final-l38-space-travel.txt",
+  "disclosure": "Original teaching animation. Distances, sizes and elapsed time are schematic.",
+  "referenceNote": "Compare the model with the original lecture diagrams under Figures."
+});

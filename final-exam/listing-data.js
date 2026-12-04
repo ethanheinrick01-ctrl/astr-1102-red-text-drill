@@ -195,3 +195,84 @@ window.ASTR1102_LISTINGS.push(...[
     "source": "Lecture 36 · pages 20–24"
   }
 ]);
+
+window.ASTR1102_LISTINGS.push(...[
+  {
+    "id": "final-exam-listing-l37-s2",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-2",
+    "title": "Last scattering",
+    "prompt": "Trace the path from opaque plasma to today’s microwave background.",
+    "rubric": [
+      "Free electrons scatter light.",
+      "Cooling allows neutral atoms to form.",
+      "Light streams freely and expansion stretches its wavelength."
+    ],
+    "source": "Lecture 37 · pages 10–15"
+  },
+  {
+    "id": "final-exam-listing-l37-s3",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-3",
+    "title": "Three geometries",
+    "prompt": "Name the geometry above, at and below critical density.",
+    "rubric": [
+      "Above critical density: closed.",
+      "At critical density: flat.",
+      "Below critical density: open."
+    ],
+    "source": "Lecture 37 · pages 16–18"
+  },
+  {
+    "id": "final-exam-listing-l37-s5",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-5",
+    "title": "The dark night sky",
+    "prompt": "Explain the finite horizon and the effect of redshift.",
+    "rubric": [
+      "Light has had a finite time to travel.",
+      "Sources beyond the horizon cannot yet be seen.",
+      "Redshift reduces the energy received from distant sources."
+    ],
+    "source": "Lecture 37 · pages 26–31"
+  },
+  {
+    "id": "final-exam-listing-l38-s2",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-2",
+    "title": "The Drake equation",
+    "prompt": "Explain how planet occurrence and the lifetime of signals affect the count.",
+    "rubric": [
+      "More planetary systems increase the number of possible sites.",
+      "A longer detectable lifetime increases the number active at once.",
+      "L is much less well measured than planet occurrence."
+    ],
+    "source": "Lecture 38 · pages 7–11"
+  },
+  {
+    "id": "final-exam-listing-l38-s3",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-3",
+    "title": "Entangled pairs",
+    "prompt": "What do separated measurements reveal? How can observers check?",
+    "rubric": [
+      "The particles share a state.",
+      "Their outcomes are correlated.",
+      "Observers compare records through ordinary communication."
+    ],
+    "source": "Lecture 38 · pages 12–13"
+  },
+  {
+    "id": "final-exam-listing-l38-s7",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-7",
+    "title": "Crossing interstellar space",
+    "prompt": "Explain the differences between a solar sail, an ion drive and a generation ship.",
+    "rubric": [
+      "Light transfers momentum to a sail.",
+      "An ion drive delivers small continuous thrust.",
+      "A generation ship supports descendants who finish the trip."
+    ],
+    "source": "Lecture 38 · pages 26–29"
+  }
+]);

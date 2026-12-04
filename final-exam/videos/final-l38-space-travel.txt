@@ -1,0 +1,14 @@
+Sending a message between the stars
+Lecture 38 · pages 20–21, 25–28
+Synthetic narration in Ethan’s voice, generated locally.
+
+A radio round trip
+Follow a radio signal from Earth to a probe one light day away. The signal travels at the speed of light. It takes one day to reach the probe. Even with an immediate reply, Earth must wait another day to receive it.
+
+Crossing to the nearest star
+Now stretch the scale to the nearest star beyond the Sun. Light itself needs more than four years to cross the gap. Watch a probe traveling at one fifth of light speed. In the time that light crosses the whole gap, the probe covers just one fifth of it.
+
+How a sail gains speed
+Watch the light strike the sail. Light carries momentum. As it reflects from the sail, it gives the spacecraft a push. The individual pushes are small, but they add up while the light keeps arriving. A laser could push a tiny sail from far away.
+
+Original teaching animations based on the linked lecture slides. Distances, sizes and elapsed time are schematic. Ethan · synthetic voice.

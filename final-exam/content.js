@@ -1,8 +1,8 @@
 /* Final profile preserves lecture note IDs and Homework 13 item identities. */
 (() => {
   const data = window.ASTR1102_FINAL_STUDY;
-  data.coverage = 'Lectures 31–36';
-  data.lectureRange = '31–36';
+  data.coverage = 'Lectures 31–38';
+  data.lectureRange = '31–38';
   data.listingKey = 'astr1102-final-listing-v1';
   data.modules = data.lectureIds.map((id, i) => {
     const node = document.getElementById(id);

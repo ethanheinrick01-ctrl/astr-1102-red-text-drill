@@ -1051,3 +1051,548 @@ window.ASTR1102_FINAL_STUDY.questions.push(...[
   }
 ]);
 window.ASTR1102_FINAL_STUDY.bossIds=window.ASTR1102_FINAL_STUDY.questions.map(q=>q.id);
+
+window.ASTR1102_FINAL_STUDY.questions.push(...[
+  {
+    "id": "final-exam-item-l37-center",
+    "rootId": "final-exam-root-l37-center",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-1",
+    "responseType": "single",
+    "prompt": "Where did the Big Bang occur?",
+    "choices": [
+      "At the Galactic center",
+      "Throughout space",
+      "At the nearest cluster",
+      "At the cosmic horizon"
+    ],
+    "answer": 1,
+    "explanation": "All of space was once hotter and denser. Expansion has no central location.",
+    "source": "Lecture 37 · page 8",
+    "sourceUrl": "sources/Lecture37.pdf#page=8",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l37-spacing",
+    "rootId": "final-exam-root-l37-spacing",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-1",
+    "responseType": "single",
+    "prompt": "Galaxy B starts twice as far away as A. Which gains more distance as space expands?",
+    "choices": [
+      "Galaxy A",
+      "Both equally",
+      "Galaxy B"
+    ],
+    "answer": 2,
+    "explanation": "The same fractional stretch adds more distance to the larger separation.",
+    "source": "Lecture 37 · page 7",
+    "sourceUrl": "sources/Lecture37.pdf#page=7",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l37-free-electrons",
+    "rootId": "final-exam-root-l37-free-electrons",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-2",
+    "responseType": "single",
+    "prompt": "What scattered light in the early opaque universe?",
+    "choices": [
+      "Free electrons",
+      "Neutral atoms",
+      "Galaxies",
+      "Dark matter halos"
+    ],
+    "answer": 0,
+    "explanation": "Electrons scattered photons until cooling allowed neutral atoms to form.",
+    "source": "Lecture 37 · page 11",
+    "sourceUrl": "sources/Lecture37.pdf#page=11",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l37-light-history",
+    "rootId": "final-exam-root-l37-light-history",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-2",
+    "responseType": "order",
+    "prompt": "Order the stages leading to the microwaves we see today.",
+    "choices": [
+      "Light scatters in plasma",
+      "Neutral atoms form",
+      "Light streams freely",
+      "Wavelengths stretch"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Cooling allowed atoms to form and light to travel freely. Continued expansion stretched that light into microwaves.",
+    "source": "Lecture 37 · page 11",
+    "sourceUrl": "sources/Lecture37.pdf#page=11",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l37-geometry",
+    "rootId": "final-exam-root-l37-geometry",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-3",
+    "responseType": "match",
+    "prompt": "Match the density of space to its geometry.",
+    "choices": [
+      "Open",
+      "Flat",
+      "Closed"
+    ],
+    "answer": [
+      2,
+      1,
+      0
+    ],
+    "explanation": "A density above critical gives closed space. Critical density gives flat space, and a lower density gives open space.",
+    "source": "Lecture 37 · page 17",
+    "sourceUrl": "sources/Lecture37.pdf#page=17",
+    "application": true,
+    "rows": [
+      {
+        "label": "Above critical"
+      },
+      {
+        "label": "At critical"
+      },
+      {
+        "label": "Below critical"
+      }
+    ]
+  },
+  {
+    "id": "final-exam-item-l37-sky-geometry",
+    "rootId": "final-exam-root-l37-sky-geometry",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-3",
+    "responseType": "single",
+    "prompt": "Which geometry best fits the microwave background observations?",
+    "choices": [
+      "Strongly closed",
+      "Strongly open",
+      "Nearly flat"
+    ],
+    "answer": 2,
+    "explanation": "The angular pattern in the microwave background indicates nearly flat space.",
+    "source": "Lecture 37 · page 18",
+    "sourceUrl": "sources/Lecture37.pdf#page=18",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l37-standard-candles",
+    "rootId": "final-exam-root-l37-standard-candles",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-4",
+    "responseType": "single",
+    "prompt": "Which objects provided evidence that cosmic expansion is accelerating?",
+    "choices": [
+      "Novae",
+      "Type Ia supernovae",
+      "White dwarfs",
+      "Globular clusters"
+    ],
+    "answer": 1,
+    "explanation": "Type Ia supernova distances can be compared with redshifts to trace expansion history.",
+    "source": "Lecture 37 · page 21",
+    "sourceUrl": "sources/Lecture37.pdf#page=21",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l37-pressure",
+    "rootId": "final-exam-root-l37-pressure",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-4",
+    "responseType": "single",
+    "prompt": "A contribution to space has negative pressure and is nearly uniform. What is it?",
+    "choices": [
+      "Cold dust",
+      "Neutral hydrogen",
+      "Dark matter",
+      "Dark energy"
+    ],
+    "answer": 3,
+    "explanation": "Dark energy is diffuse and nearly uniform. Its negative pressure is associated with accelerated expansion.",
+    "source": "Lecture 37 · page 22",
+    "sourceUrl": "sources/Lecture37.pdf#page=22",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l37-inverse-age",
+    "rootId": "final-exam-root-l37-inverse-age",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-5",
+    "responseType": "single",
+    "prompt": "The Hubble constant drops by half. What happens to the estimated Hubble time?",
+    "choices": [
+      "It halves",
+      "It doubles",
+      "It stays constant",
+      "It quadruples"
+    ],
+    "answer": 1,
+    "explanation": "Hubble time varies inversely with the expansion rate, so halving the rate doubles the age estimate.",
+    "source": "Lecture 37 · page 26",
+    "sourceUrl": "sources/Lecture37.pdf#page=26",
+    "application": true,
+    "hint": "Use T = 1/H₀."
+  },
+  {
+    "id": "final-exam-item-l37-night",
+    "rootId": "final-exam-root-l37-night",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-5",
+    "responseType": "single",
+    "prompt": "Why does light from beyond the cosmic horizon fail to reach us?",
+    "choices": [
+      "Dust absorbs it",
+      "Galaxies emit no light",
+      "Travel time exceeds cosmic age"
+    ],
+    "answer": 2,
+    "explanation": "The universe has a finite age. Light from sufficiently far away has had too little time to arrive.",
+    "source": "Lecture 37 · page 29",
+    "sourceUrl": "sources/Lecture37.pdf#page=29",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-cosmic-budget",
+    "rootId": "final-exam-root-l38-cosmic-budget",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-1",
+    "responseType": "single",
+    "prompt": "Which component makes up the largest share of the universe?",
+    "choices": [
+      "Ordinary matter",
+      "Dark matter",
+      "Dark energy",
+      "Starlight"
+    ],
+    "answer": 2,
+    "explanation": "Dark energy accounts for about 68% of the cosmic budget.",
+    "source": "Lecture 38 · page 5",
+    "sourceUrl": "sources/Lecture38.pdf#page=5",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-fate",
+    "rootId": "final-exam-root-l38-fate",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-1",
+    "responseType": "single",
+    "prompt": "Expansion reverses and the universe collapses. Which ending is this?",
+    "choices": [
+      "Big Crunch",
+      "Big Rip",
+      "Big Freeze"
+    ],
+    "answer": 0,
+    "explanation": "A Big Crunch follows a reversal from expansion to contraction.",
+    "source": "Lecture 38 · page 6",
+    "sourceUrl": "sources/Lecture38.pdf#page=6",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l38-lifetime",
+    "rootId": "final-exam-root-l38-lifetime",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-2",
+    "responseType": "single",
+    "prompt": "Which Drake factor describes how long a civilization emits detectable signals?",
+    "choices": [
+      "R*",
+      "L",
+      "fₚ",
+      "nₑ"
+    ],
+    "answer": 1,
+    "explanation": "L is the duration of the detectable phase.",
+    "source": "Lecture 38 · page 8",
+    "sourceUrl": "sources/Lecture38.pdf#page=8",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-fermi",
+    "rootId": "final-exam-root-l38-fermi",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-2",
+    "responseType": "single",
+    "prompt": "Many planets exist, yet no civilization has contacted us. What puzzle does this illustrate?",
+    "choices": [
+      "Olbers’ paradox",
+      "The uncertainty principle",
+      "The anthropic principle",
+      "Fermi’s paradox"
+    ],
+    "answer": 3,
+    "explanation": "Fermi’s paradox compares the opportunities for other civilizations with the absence of evidence of contact.",
+    "source": "Lecture 38 · page 10",
+    "sourceUrl": "sources/Lecture38.pdf#page=10",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l38-interference",
+    "rootId": "final-exam-root-l38-interference",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-3",
+    "responseType": "single",
+    "prompt": "Electrons pass one at a time through two slits. What pattern builds up?",
+    "choices": [
+      "A uniform glow",
+      "An interference pattern",
+      "Two solid bars",
+      "A blackbody spectrum"
+    ],
+    "answer": 1,
+    "explanation": "Individual detections accumulate into a wave-like interference pattern.",
+    "source": "Lecture 38 · page 12",
+    "sourceUrl": "sources/Lecture38.pdf#page=12",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l38-paired-state",
+    "rootId": "final-exam-root-l38-paired-state",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-3",
+    "responseType": "single",
+    "prompt": "What do entangled particles share?",
+    "choices": [
+      "One electric charge",
+      "One location",
+      "A quantum state",
+      "A radio signal"
+    ],
+    "answer": 2,
+    "explanation": "A shared quantum state produces correlated outcomes. It cannot carry a controllable faster-than-light message.",
+    "source": "Lecture 38 · page 13",
+    "sourceUrl": "sources/Lecture38.pdf#page=13",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-turing",
+    "rootId": "final-exam-root-l38-turing",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-4",
+    "responseType": "single",
+    "prompt": "A judge tries to identify a machine in a written exchange. What test is this?",
+    "choices": [
+      "Turing test",
+      "Bell test",
+      "Drake equation",
+      "Kardashev scale"
+    ],
+    "answer": 0,
+    "explanation": "Turing’s imitation game asks whether written interaction distinguishes the machine from a human.",
+    "source": "Lecture 38 · page 15",
+    "sourceUrl": "sources/Lecture38.pdf#page=15",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l38-phi",
+    "rootId": "final-exam-root-l38-phi",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-4",
+    "responseType": "single",
+    "prompt": "What does phi measure in integrated information theory?",
+    "choices": [
+      "Energy use",
+      "Momentum",
+      "Signal lifetime",
+      "Integrated information"
+    ],
+    "answer": 3,
+    "explanation": "The theory proposes that the degree of information integration is related to consciousness.",
+    "source": "Lecture 38 · page 16",
+    "sourceUrl": "sources/Lecture38.pdf#page=16",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-return-signal",
+    "rootId": "final-exam-root-l38-return-signal",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-5",
+    "responseType": "single",
+    "prompt": "A probe is one light-day away. How long does a radio round trip take?",
+    "choices": [
+      "Twelve hours",
+      "One day",
+      "Two days",
+      "Four days"
+    ],
+    "answer": 2,
+    "explanation": "The signal needs one day each way.",
+    "source": "Lecture 38 · page 21",
+    "sourceUrl": "sources/Lecture38.pdf#page=21",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l38-deep-space",
+    "rootId": "final-exam-root-l38-deep-space",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-5",
+    "responseType": "single",
+    "prompt": "Which spacecraft entered interstellar space in 2012?",
+    "choices": [
+      "Voyager 1",
+      "Apollo 11",
+      "Europa Clipper",
+      "Artemis II"
+    ],
+    "answer": 0,
+    "explanation": "Voyager 1 crossed into interstellar space after launching in 1977.",
+    "source": "Lecture 38 · page 21",
+    "sourceUrl": "sources/Lecture38.pdf#page=21",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-mars-oxygen",
+    "rootId": "final-exam-root-l38-mars-oxygen",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-6",
+    "responseType": "single",
+    "prompt": "Which gas did MOXIE use to make oxygen on Mars?",
+    "choices": [
+      "Nitrogen",
+      "Methane",
+      "Water vapor",
+      "Carbon dioxide"
+    ],
+    "answer": 3,
+    "explanation": "MOXIE extracted oxygen from carbon dioxide in the Martian atmosphere.",
+    "source": "Lecture 38 · page 25",
+    "sourceUrl": "sources/Lecture38.pdf#page=25",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-survey",
+    "rootId": "final-exam-root-l38-survey",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-6",
+    "responseType": "single",
+    "prompt": "Which observatory repeatedly images the southern sky to find changes?",
+    "choices": [
+      "Webb",
+      "Rubin",
+      "Europa Clipper",
+      "Hubble"
+    ],
+    "answer": 1,
+    "explanation": "Rubin revisits the sky to identify changing sources.",
+    "source": "Lecture 38 · page 24",
+    "sourceUrl": "sources/Lecture38.pdf#page=24",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l38-sail",
+    "rootId": "final-exam-root-l38-sail",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-7",
+    "responseType": "single",
+    "prompt": "What pushes a solar sail?",
+    "choices": [
+      "Sunlight",
+      "Solar gravity",
+      "Ion exhaust",
+      "Magnetic poles"
+    ],
+    "answer": 0,
+    "explanation": "Sunlight transfers momentum when it strikes a sail.",
+    "source": "Lecture 38 · page 27",
+    "sourceUrl": "sources/Lecture38.pdf#page=27",
+    "application": false
+  },
+  {
+    "id": "final-exam-item-l38-stellar-trip",
+    "rootId": "final-exam-root-l38-stellar-trip",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-7",
+    "responseType": "single",
+    "prompt": "A probe travels 4 light-years at 0.2 light-years per year. How long is the trip?",
+    "choices": [
+      "0.8 years",
+      "4 years",
+      "20 years",
+      "40 years"
+    ],
+    "answer": 2,
+    "explanation": "Four divided by 0.2 gives 20 years.",
+    "source": "Lecture 38 · page 26",
+    "sourceUrl": "sources/Lecture38.pdf#page=26",
+    "application": true,
+    "hint": "Use time = distance / speed."
+  },
+  {
+    "id": "final-exam-item-l37-light-path",
+    "rootId": "final-exam-root-l37-light-path",
+    "moduleId": "lecture-37",
+    "conceptId": "final-exam-concept-lecture-37-section-2",
+    "responseType": "target",
+    "prompt": "Select the path after neutral atoms have formed.",
+    "choices": [
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "After neutral atoms form, light can travel freely. Repeated turns trace scattering in the earlier plasma.",
+    "source": "Lecture 37 · page 11",
+    "sourceUrl": "sources/Lecture37.pdf#page=11",
+    "application": true,
+    "media": {
+      "src": "diagrams/light-paths.jpg",
+      "alt": "A follows a zigzag path. B follows a straight path.",
+      "caption": "Two photon paths"
+    },
+    "targets": [
+      {
+        "label": "A",
+        "x": 48,
+        "y": 36
+      },
+      {
+        "label": "B",
+        "x": 48,
+        "y": 74
+      }
+    ]
+  },
+  {
+    "id": "final-exam-item-l38-speed-track",
+    "rootId": "final-exam-root-l38-speed-track",
+    "moduleId": "lecture-38",
+    "conceptId": "final-exam-concept-lecture-38-section-7",
+    "responseType": "target",
+    "prompt": "Select the distance traveled by the slower probe in the same time.",
+    "choices": [
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "Distance is proportional to speed over the same time. The shorter track belongs to the probe.",
+    "source": "Lecture 38 · page 26",
+    "sourceUrl": "sources/Lecture38.pdf#page=26",
+    "application": true,
+    "media": {
+      "src": "diagrams/probe-tracks.jpg",
+      "alt": "Two paths from the same start. A is the long path, B is the short path.",
+      "caption": "Distance traveled during the same interval"
+    },
+    "targets": [
+      {
+        "label": "A",
+        "x": 70,
+        "y": 35
+      },
+      {
+        "label": "B",
+        "x": 28,
+        "y": 74
+      }
+    ]
+  }
+]);
+window.ASTR1102_FINAL_STUDY.bossIds=window.ASTR1102_FINAL_STUDY.questions.map(q=>q.id);
