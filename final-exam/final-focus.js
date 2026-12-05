@@ -31,14 +31,6 @@
     const all=[...new Set(us.flatMap(u=>assigned(u).map(q=>q.id)))], pending=all.filter(id=>!checks[id]?.passed);
     active(pending.length?pending:all,focusId,title);
   }
-  function packet() {
-    if (evidence.loaded) return '';
-    return '<section class="card"><h2>Private course questions</h2><p>Open your Final Focus source packet to practice returned exam questions, original classwork and homework in this browser.</p><label class="btn">Import private course packet <input type="file" accept=".json" data-focus-import></label><p role="status" data-focus-import-status>'+esc(evidence.error)+'</p></section>';
-  }
-  function bindPacket() {
-    const input=ctx.page.querySelector('[data-focus-import]');if(!input)return;
-    input.onchange=async()=>{if(!input.files[0])return;const status=ctx.page.querySelector('[data-focus-import-status]');status.textContent='Checking and saving the packet…';try{await evidence.install(input.files[0]);}catch(e){status.textContent=e.message;}};
-  }
   const nav = () => '<div class="toolbar">'+link('questions/topHat','Top Hat source archive')+link('questions/homework','Homework source archive')+link('questions/pastExam','Returned Exams 1 and 2')+'</div>';
   const back = () => '<p class="crumbs">'+link('focus','Exam focus','')+'</p>';
   function record(u) {
@@ -55,37 +47,50 @@
   function home() {
     const {page,header}=ctx;const n=units.filter(u=>info(u).done).length, earned=bank().filter(q=>checks[q.id]?.passed).length,next=units.find(u=>!info(u).done)||units[0];
     page.innerHTML=header('Exam focus','29 Top Hat practice points and 20 additional cumulative topics across the semester.')+
-      '<section class="card shared-focus-tracker"><h2>Your Focus mastery</h2><div class="e2-focus-metrics">'+stat(n,units.length,'Sections mastered')+stat(earned,bank().length,'Checks passed')+stat(units.filter(u=>info(u).read).length,units.length,'Sections marked studied')+'</div><div class="toolbar">'+link('focus/'+next.id,'Continue: '+next.title,'btn primary')+link('test','Mock exams · 50 questions')+link('backup','Back up progress')+'</div></section>'+nav()+packet()+
+      '<section class="card shared-focus-tracker"><h2>Your Focus mastery</h2><div class="e2-focus-metrics">'+stat(n,units.length,'Sections mastered')+stat(earned,bank().length,'Checks passed')+stat(units.filter(u=>info(u).read).length,units.length,'Sections marked studied')+'</div><div class="toolbar">'+link('focus/'+next.id,'Continue: '+next.title,'btn primary')+link('test','Mock exams · 50 questions')+link('backup','Back up progress')+'</div></section>'+nav()+
       '<div class="e2-focus-filters"><label>Filter focus sections<input type="search" id="focus-search" placeholder="Topic, skill or section"></label><label>Progress<select id="focus-filter"><option value="all">All focus sections</option><option value="unread">Not marked studied</option><option value="new">Practice not checked</option><option value="incomplete">Not mastered</option><option value="mastered">Mastered</option><option value="due">Needs review</option><option value="gap">Fresh checks only</option></select></label><label>Topics<select id="focus-group"><option value="">All topics</option>'+groupNames.map(g=>'<option>'+esc(g)+'</option>').join('')+'</select></label></div>'+
       '<div class="toolbar">'+button('id="focus-mixed"','Check selected sections','btn primary')+button('id="focus-clear"','Clear selection')+'<span role="status" id="focus-count"></span></div>'+
       groupNames.map(g=>'<section data-focus-group><h2>'+esc(g)+'</h2><div class="e2-focus-grid">'+units.filter(u=>u.group===g).map(row).join('')+'</div></section>').join('')+
-      '<details class="shared-disclosure"><summary>How Focus progress works</summary><p>Answer each assigned check correctly on a fresh first try with medium or high confidence. You can return to a missed check in a new attempt. Reading, corrections, and replaying a graded page are tracked separately.</p></details>';
+      '<details class="shared-disclosure"><summary>How Focus progress works</summary><p>Answer each assigned check correctly on a fresh first try with medium or high confidence. You can return to a missed check in a new attempt. Reading, corrections, and viewing a source answer are tracked separately.</p></details>';
     const search=page.querySelector('#focus-search'),filter=page.querySelector('#focus-filter'),group=page.querySelector('#focus-group'),mix=page.querySelector('#focus-mixed'),clear=page.querySelector('#focus-clear');
     function refresh(){let visible=0;page.querySelectorAll('[data-focus-row]').forEach(el=>{const u=units.find(x=>x.id===el.dataset.focusRow),v=info(u),f=filter.value;const okay=(!group.value||u.group===group.value)&&[u.title,u.teaching,u.number].join(' ').toLowerCase().includes(search.value.toLowerCase().trim())&&({all:true,unread:!v.read,new:!v.seen,incomplete:!v.done,mastered:v.done,due:v.due,gap:v.qs.every(q=>q.assessmentKind==='gap')})[f];el.hidden=!okay;if(okay)visible++;});page.querySelectorAll('[data-focus-group]').forEach(s=>s.hidden=![...s.querySelectorAll('[data-focus-row]')].some(el=>!el.hidden));mix.disabled=clear.disabled=!selected.size;page.querySelector('#focus-count').textContent=visible+' sections shown · '+selected.size+' selected';}
     search.oninput=filter.onchange=group.onchange=refresh;
     page.querySelectorAll('[data-include]').forEach(el=>el.onchange=()=>{el.checked?selected.add(el.dataset.include):selected.delete(el.dataset.include);refresh();});
     clear.onclick=()=>{selected.clear();page.querySelectorAll('[data-include]').forEach(x=>x.checked=false);refresh();};
     mix.onclick=()=>startUnits(units.filter(u=>selected.has(u.id)),'Selected Focus sections',null);
-    page.querySelectorAll('[data-check]').forEach(b=>b.onclick=()=>{const u=units.find(x=>x.id===b.dataset.check);startUnits([u],u.title,u.id);});refresh();bindPacket();
+    page.querySelectorAll('[data-check]').forEach(b=>b.onclick=()=>{const u=units.find(x=>x.id===b.dataset.check);startUnits([u],u.title,u.id);});refresh();
   }
   function sourceRows(rows) {
-    return rows.map(r=>'<details class="card e2-source"><summary>'+esc(r.title)+(r.kind==='pastExam'?' · '+esc(r.prompt.slice(0,105)):'')+'</summary><p>'+esc(r.prompt)+'</p>'+(r.context?'<p class="small muted">'+esc(r.context)+'</p>':'')+
-      (r.scoredId?button('data-original="'+esc(r.scoredId)+'"','Try this question','btn primary'):'')+(r.url?sourceLink(r.url,r.exam?'Open the original graded page':'Open the original source'):'')+
-      '<details><summary>Show answer and evidence</summary><p>'+esc(r.key)+'</p>'+(r.note?'<p class="small muted">'+esc(r.note)+'</p>':'')+'</details></details>').join('');
+    return rows.map(record => {
+      const question = bank().find(q => q.id === record.scoredId);
+      const photo = record.figure || question?.media;
+      const rowsToMatch = question?.rows?.map(row => row.label);
+      const options = record.choices || (question?.responseType === 'target' ? [] : question?.choices) || [];
+      const items = values => '<ul>' + values.map(value => '<li>' + esc(value) + '</li>').join('') + '</ul>';
+      const figure = photo ? '<figure class="e2-question-figure"><img loading="lazy" src="' + esc(evidence.url(photo.src)) + '" alt="' + esc(photo.alt) + '"><figcaption>' + esc(photo.caption) + '</figcaption></figure>' : '';
+      return '<details class="card e2-source" id="' + esc(record.id) + '"><summary>' + esc(record.title) +
+        (record.exam ? ' · ' + esc(record.prompt.slice(0,105)) : '') + '</summary><p>' + esc(record.prompt) + '</p>' +
+        (record.context ? '<p class="small muted">' + esc(record.context) + '</p>' : '') + figure +
+        (rowsToMatch?.length ? '<p>Items to match</p>' + items(rowsToMatch) : '') +
+        (options.length ? '<p>' + esc(record.choiceLabel || (question?.responseType === 'order' ? 'Items to order' : 'Answer choices')) + '</p>' + items(options) : '') +
+        (record.scoredId ? button('data-original="' + esc(record.scoredId) + '"','Try this question','btn primary') : '') +
+        (record.url ? sourceLink(record.url,'Open lecture source') : '') +
+        '<details><summary>Show answer and evidence</summary><p>' + esc(record.key) + '</p>' +
+        (record.note ? '<p class="small muted">' + esc(record.note) + '</p>' : '') + '</details></details>';
+    }).join('');
   }
   function bindOriginal() {ctx.page.querySelectorAll('[data-original]').forEach(el=>el.onclick=()=>{const q=bank().find(q=>q.id===el.dataset.original);if(q)active([q.id],q.focusUnitIds[0],q.source);});}
   function detail(u) {
     const {page,header}=ctx,film=window.ASTR1102_FILMS?.find(f=>f.id===u.film),fig=attributes[u.id],v=info(u),i=units.indexOf(u);
-    const sources=(evidence.localLinks[u.id]||u.links).map(a=>{
-      if(a.privatePath)return sourceLink(a.privatePath+'#page='+a.page,a.label);
-      if(evidence.loaded&&a.extractUrl)return sourceLink(a.extractUrl,a.label);
+    const sources=u.links.map(a=>{
+      if(a.extractUrl)return sourceLink(a.extractUrl,a.label);
       if(a.lecture>=31)return sourceLink('sources/Lecture'+a.lecture+'.pdf#page='+a.page,a.label);
       if(a.lecture>=13)return '<a class="btn" href="../exam-two/index.html#/topic/home">'+esc(a.label)+' · Exam 2 Study</a>';
       return '<a class="btn" href="../index.html">'+esc(a.label)+' · Exam 1 Study</a>';
     }).join('');
     page.innerHTML=back()+'<p class="eyebrow">'+esc(eyebrow(u))+'</p>'+header(u.title,u.group)+'<div class="toolbar">'+button('id="practice-focus"','Check remaining skills','btn primary')+
       (film?'<a class="btn" href="#focus-film" id="jump-focus-film">Watch / listen</a>':'')+'</div><article class="card guide-concept"><h2>What to know</h2><div class="reading-body"><p><mark class="study-term">'+esc(u.title)+'</mark></p><p><mark class="study-definition">'+esc(u.teaching.split(/(?<=[.!?])\s/)[0])+'</mark> '+esc(u.teaching.split(/(?<=[.!?])\s/).slice(1).join(' '))+'</p><aside class="mistake"><strong class="checkpoint-label">Understanding checkpoint</strong><p>'+esc(u.checkpoint)+'</p></aside></div>'+
-      (fig&&evidence.loaded?'<figure class="diagram"><img loading="lazy" src="'+esc(evidence.url('evidence/figures/'+fig[0]+'.jpg'))+'" alt="'+esc(fig[1])+'"><figcaption>'+esc(fig[1])+'</figcaption></figure>':'')+
+      (fig?'<figure class="diagram"><img loading="lazy" src="'+esc(evidence.url('evidence/figures/'+fig[0]+'.jpg'))+'" alt="'+esc(fig[1])+'"><figcaption>'+esc(fig[1])+'</figcaption></figure>':'')+
       '<details class="e2-source"><summary>Lecture evidence</summary><div class="toolbar">'+sources+'</div></details></article>'+
       (film?'<div id="focus-film">'+window.ASTRFilms.html(film.moduleId)+'</div>':'')+
       (u.moreFilms?.length?'<section class="shared-chapters"><h2>Related narrated lessons</h2>'+u.moreFilms.map(id=>{const f=window.ASTR1102_FILMS.find(v=>v.id===id);return f?'<details class="shared-disclosure" data-related-film="'+esc(f.id)+'"><summary>'+esc(f.title)+'</summary><div></div></details>':'';}).join('')+'</section>':'')+
@@ -98,11 +103,21 @@
   }
   function archive(kind) {
     const {page,header}=ctx, source=evidence.archive.filter(r=>r.kind===kind),by=kind==='pastExam'?['Exam 1','Exam 2']:groupNames;
-    page.innerHTML=back()+header(kind==='pastExam'?'Returned Exams 1 and 2':labels[kind]+' source archive',kind==='pastExam'?'Open a graded page for its original question, figures and marked answer. Use Try this question for a fresh attempt.':'Recall the answer, then open the source or compare with the recorded response.')+nav()+packet()+
-      (kind==='pastExam'&&source.some(r=>r.previouslyMissed&&r.scoredId)?'<div class="toolbar">'+button('id="past-misses"','Retry my missed exam questions','btn primary')+'</div>':'')+
+    const trio = source.filter(r=>r.exam===2 && [7,14,22].includes(r.number));
+    const missed = source.filter(r=>r.scoredId && checks[r.scoredId] && !checks[r.scoredId].passed);
+    page.innerHTML=back()+header(kind==='pastExam'?'Returned Exams 1 and 2':labels[kind]+' source archive',kind==='pastExam'?'Open any of the 50 questions to review it. Choose Try this question where a replay is available.':'Open a question, recall your answer, then check the course answer.')+nav()+
+      (trio.length ? '<div class="toolbar">'+button('id="past-trio"','Practice lifetime, fusion order and lensing')+(missed.length ? button('id="past-misses"','Retry my missed exam questions','btn primary') : '')+'</div>' : '')+
       by.map((g,i)=>{const rows=source.filter(r=>kind==='pastExam'?r.exam===i+1:units.find(u=>u.id===r.unit)?.group===g);return rows.length?'<section><h2>'+esc(g)+'</h2>'+sourceRows(rows)+'</section>':'';}).join('');
-    bindPacket();bindOriginal();
-    const retry=page.querySelector('#past-misses');if(retry)retry.onclick=()=>active(source.filter(r=>r.previouslyMissed&&r.scoredId).map(r=>r.scoredId),null,'Missed questions from the returned exams');
+    bindOriginal();
+    const trioButton=page.querySelector('#past-trio');
+    if(trioButton)trioButton.onclick=()=>active(trio.map(r=>r.scoredId),null,'Lifetime, fusion order and lensing');
+    const retry=page.querySelector('#past-misses');
+    if(retry)retry.onclick=()=>active(missed.map(r=>r.scoredId),null,'Missed questions from the returned exams');
+    const item = document.getElementById(location.hash.split('/')[4] || '');
+    if (item && item.matches('details.e2-source') && page.contains(item)) {
+      item.open = true;
+      requestAnimationFrame(() => item.scrollIntoView({block:'start'}));
+    }
   }
   function mocks(id) {
     const {page,header}=ctx,f=data.forms.find(x=>x.id===id);

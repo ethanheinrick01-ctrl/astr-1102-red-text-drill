@@ -522,6 +522,132 @@ window.ASTR1102_FINAL_STUDY.questions.push(...[
     "source": "Lecture 34 · pages 26",
     "sourceUrl": "sources/Lecture34.pdf#page=26",
     "hint": "Use the relationship in this lesson."
+  },
+  {
+    "id": "final-exam-item-l33-class24",
+    "rootId": "final-exam-root-l33-class24",
+    "moduleId": "lecture-33",
+    "conceptId": "final-exam-concept-lecture-33-section-3",
+    "responseType": "target",
+    "prompt": "Below you see pictures of two elliptical galaxies. Using Hubble’s “tuning fork” diagram, which one you think is an “E7” galaxy?",
+    "choices": [
+      "A",
+      "B"
+    ],
+    "answer": 0,
+    "explanation": "A is more elongated. E7 lies at the elongated end of the elliptical sequence.",
+    "source": "Lecture 33 · class vote, page 24",
+    "sourceUrl": "sources/Lecture33.pdf#page=24",
+    "hint": "Use the relationship in this lesson.",
+    "media": {
+      "src": "sources/lecture-33-24-question-figure.webp",
+      "alt": "Original class figure: elliptical galaxy A on the left and galaxy B on the right.",
+      "caption": "Lecture 33, page 24 · original figure; heading cropped"
+    },
+    "targets": [
+      {
+        "label": "A",
+        "x": 8,
+        "y": 54
+      },
+      {
+        "label": "B",
+        "x": 58,
+        "y": 60
+      }
+    ],
+    "assessmentKind": "topHat",
+    "bank": "study",
+    "sourceFamily": "L33-p24",
+    "keyEvidence": "Course-supported by page 16; no graded key displayed"
+  },
+  {
+    "id": "final-exam-item-l33-class25",
+    "rootId": "final-exam-root-l33-class25",
+    "moduleId": "lecture-33",
+    "conceptId": "final-exam-concept-lecture-33-section-2",
+    "responseType": "single",
+    "prompt": "How did astronomers determine the mass of the supermassive black hole in the center of our Milky Way galaxy to be about 4 million solar masses?",
+    "choices": [
+      "They measured the amount of X-ray emission coming from the accretion disk around the central supermassive black hole",
+      "They measured the rotational speed of stars in the galactic disk and determined the amount of mass required to describe their orbits",
+      "They measured the orbits of many stars in the heart of the galactic bulge and determined the mass required to explain their orbital properties",
+      "They detected Hawking radiation coming from the supermassive black hole and determine the black hole mass this way"
+    ],
+    "answer": 2,
+    "explanation": "The orbits of stars close to the Galactic center reveal its compact mass. The whole Galactic disk’s rotation measures a different mass distribution.",
+    "source": "Lecture 33 · class vote, page 25",
+    "sourceUrl": "sources/Lecture33.pdf#page=25",
+    "hint": "Use the relationship in this lesson.",
+    "assessmentKind": "topHat",
+    "bank": "study",
+    "sourceFamily": "L33-p25",
+    "keyEvidence": "Course-supported by pages 8–10; no graded key displayed",
+    "application": true
+  },
+  {
+    "id": "final-exam-item-l33-class26",
+    "rootId": "final-exam-root-l33-class26",
+    "moduleId": "lecture-33",
+    "conceptId": "final-exam-concept-lecture-33-section-3",
+    "responseType": "target",
+    "prompt": "Below you see pictures of two spiral galaxies. Using Hubble’s “tuning fork” diagram, which one you think is an “SBc” galaxy?",
+    "choices": [
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "B shows a central bar and open arms, matching the SBc example in the tuning fork.",
+    "source": "Lecture 33 · classwork, page 26",
+    "sourceUrl": "sources/Lecture33.pdf#page=26",
+    "hint": "Use the relationship in this lesson.",
+    "media": {
+      "src": "sources/lecture-33-26-question-figure.webp",
+      "alt": "Original classwork figure: galaxy A on the left and galaxy B on the right.",
+      "caption": "Lecture 33, page 26 · original figure; heading cropped"
+    },
+    "targets": [
+      {
+        "label": "A",
+        "x": 8,
+        "y": 57
+      },
+      {
+        "label": "B",
+        "x": 58,
+        "y": 57
+      }
+    ],
+    "assessmentKind": "topHat",
+    "bank": "study",
+    "sourceFamily": "L33-p26",
+    "keyEvidence": "Course-supported by pages 13/16; no graded key displayed"
+  },
+  {
+    "id": "final-exam-item-l34-class28",
+    "rootId": "final-exam-root-l34-class28",
+    "moduleId": "lecture-34",
+    "conceptId": "final-exam-concept-lecture-34-section-4",
+    "responseType": "single",
+    "prompt": "A galaxy has an apparent recession velocity of 3,600 km/s. How far away is it?",
+    "choices": [
+      "0.5 Mpc",
+      "5 Mpc",
+      "50 Mpc",
+      "500 Mpc",
+      "5000 Mpc"
+    ],
+    "answer": 2,
+    "explanation": "d = v/H₀ = 3,600 ÷ 72 = 50 Mpc. The requested answer is distance in megaparsecs.",
+    "source": "Lecture 34 · class vote, page 28",
+    "sourceUrl": "sources/Lecture34.pdf#page=28",
+    "hint": "Remember, v = H₀d, H₀ = 72 km/s/Mpc",
+    "assessmentKind": "topHat",
+    "bank": "study",
+    "sourceFamily": "L34-p28",
+    "keyEvidence": "Arithmetic and pages 22–24; no graded key displayed",
+    "application": true,
+    "context": "Remember, v = H₀d, H₀ = 72 km/s/Mpc"
   }
 ]);
 window.ASTR1102_FINAL_STUDY.bossIds=window.ASTR1102_FINAL_STUDY.questions.map(q=>q.id);

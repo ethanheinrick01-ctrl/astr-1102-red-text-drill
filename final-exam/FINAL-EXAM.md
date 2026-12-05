@@ -124,7 +124,7 @@ The 29 points below come from five Top Hat Practice cards. Twenty more topics co
 
 ## Exam Focus sources
 
-Start with the original Top Hat and homework questions. Check your first answer, inspect the graded page, and then try a fresh question on the same concept. The returned-exam archive preserves the figures when they appear in the export. Exam 2 Q24 refers to a missing diagram and Q25 has clipped choices. Those rows open for source review. Reading an answer leaves Focus mastery unchanged.
+Start with the original Top Hat and homework questions. Check your first answer, open the course answer and figure, and then try a fresh question on the same concept. The returned-exam archive preserves the figures when they appear in the export. Exam 2 Q24 refers to a missing diagram and Q25 has clipped choices. Those rows open for source review. Reading an answer leaves Focus mastery unchanged.
 
 [Top Hat classwork](index.html#/topic/questions/topHat) · [Homework](index.html#/topic/questions/homework) · [Exam 1 and Exam 2](index.html#/topic/questions/pastExam)
 

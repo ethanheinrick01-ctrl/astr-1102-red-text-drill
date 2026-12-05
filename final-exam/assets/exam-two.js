@@ -323,7 +323,7 @@
   }
   function sourceHTML(q) {
     if (finalStudy && q.bank && ['focus','mock'].includes(q.bank)) {
-      const href=window.ASTRFinalEvidence.url(q.sourceUrl);
+      const href=window.ASTRFinalEvidence.url(q.sourceUrl,q.id);
       const target=href.startsWith('#')?'':' target="_blank" rel="noopener"';
       return '<details class="e2-source"><summary>Direct source material</summary><p>'+esc(q.sourcePassage||q.explanation)+'</p><p><a href="'+esc(href)+'"'+target+'>'+esc(q.source)+'</a></p></details>';
     }
