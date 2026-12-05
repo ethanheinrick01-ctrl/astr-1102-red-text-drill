@@ -344,6 +344,14 @@
     document.getElementById('diagram-image').src=window.ASTRFinalEvidence.url(q.media.src);document.getElementById('diagram-image').alt=q.media.alt;
     document.getElementById('diagram-caption').textContent=q.media.caption||'';dialog.showModal();
   }
+  // Use corrected figure positions in saved runs without changing their grading or snapshots.
+  function displayedTargets(q) {
+    const current = itemMap.get(q.id);
+    if (current?.targetLayoutRevision && current.media?.src === q.media?.src &&
+        current.answer === q.answer && current.targets.length === q.targets.length &&
+        current.targets.every((point, i) => point.label === q.targets[i].label)) return current.targets;
+    return q.targets;
+  }
   function response(q, value, locked = false, scored = false, edit = null) {
     const wrap = document.createElement('div'); wrap.className = 'e2-response';
     const onChange = edit || (v => commit(q, v));
@@ -357,7 +365,7 @@
     } else if (type(q) === 'target') {
       const chart = document.createElement('div'); chart.className = 'e2-target-chart';
       chart.innerHTML = `<img src="${esc(window.ASTRFinalEvidence.url(q.media.src))}" alt="${esc(q.media.alt)}">`;
-      q.targets.forEach((point, i) => {
+      displayedTargets(q).forEach((point, i) => {
         const b = button(point.label, () => {onChange(i); if (!edit) render(); else chart.querySelectorAll('[data-e2-target]').forEach(el => el.setAttribute('aria-pressed',String(Number(el.dataset.e2Target) === i)));}, 'ghost', {'aria-label':`Select region ${point.label}`, 'aria-pressed':String(value === i), 'data-e2-target':i});
         b.className = `e2-target${scored && q.answer === i ? ' correct' : scored && value === i ? ' incorrect' : ''}`; b.style.left = `${point.x}%`; b.style.top = `${point.y}%`; b.disabled = locked; chart.append(b);
       });

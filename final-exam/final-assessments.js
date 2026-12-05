@@ -6934,7 +6934,7 @@ window.ASTRFinalCourse={
         "clouds"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mock-b-20261205-figure",
       "assessmentKind": "mock",
       "prompt": "Select an opaque dust lane cutting across the glowing gas.",
       "explanation": "The dark lane blocks background light within the same nebular field.",
@@ -6958,8 +6958,8 @@ window.ASTRFinalCourse={
         },
         {
           "label": "B",
-          "x": 49,
-          "y": 66
+          "x": 42.2,
+          "y": 58.3
         },
         {
           "label": "C",
@@ -6979,7 +6979,8 @@ window.ASTRFinalCourse={
         "D"
       ],
       "answer": 1,
-      "block": "B2"
+      "block": "B2",
+      "targetLayoutRevision": "trifid-dust-lane-2"
     },
     {
       "id": "final-exam-item-mock-b-06",
