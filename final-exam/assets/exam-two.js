@@ -6,7 +6,7 @@
   if (!data) return;
   const examId = finalStudy?.id || 'exam-two';
   const examLabel = finalStudy?.title || 'Exam 2';
-  const KEYS = finalStudy ? {practice: finalStudy.practiceKey} : {
+  const KEYS = finalStudy ? {practice: finalStudy.practiceKey, simulator:finalStudy.simulatorKey} : {
     practice: 'astr1102-exam2-practice-v1',
     simulator: 'astr1102-exam2-simulator-attempts-v1',
     guided: 'astr1102-guided-progress-v1',
@@ -44,6 +44,8 @@
     copy.contentVersion = data.version;
     if (data.revision) copy.contentRevision = data.revision;
     copy.choiceOrder = shuffle(q.choices.map((_, i) => i), rng);
+    const allAbove=copy.choices.findIndex(choice=>/^(?:all|none) of the above[.!]?$/i.test(choice.trim()));
+    if(allAbove>=0) copy.choiceOrder=[...copy.choiceOrder.filter(i=>i!==allAbove),allAbove];
     copy.rowOrder = q.rows ? shuffle(q.rows.map((_, i) => i), rng) : null;
     if (type(q) === 'order' && copy.choiceOrder.every((v, i) => v === q.answer[i])) {
       [copy.choiceOrder[0], copy.choiceOrder[1]] = [copy.choiceOrder[1], copy.choiceOrder[0]];
@@ -54,11 +56,13 @@
     const rng = seeded(seed);
     if(selection.formId){
       const authored=window.ASTR1102_MOCK_FORMS?.find(f=>f.id===selection.formId);
-      if(!authored || authored.itemIds.length!==25 || new Set(authored.itemIds).size!==25)throw Error('This mock form is unavailable. Earlier saved attempts remain intact.');
+      const expected = finalStudy ? 50 : 25;
+      if(!authored || authored.itemIds.length!==expected || new Set(authored.itemIds).size!==expected)throw Error('This mock form is unavailable. Earlier saved attempts remain intact.');
       const items=authored.itemIds.map(id=>itemMap.get(id));
       if(items.some(q=>!q || q.mockEligible===false))throw Error('This form contains an unavailable original question.');
       return items.map(q=>snapshot(q,rng));
     }
+    if (finalStudy && window.ASTR1102_MOCK_FORMS?.length) return form(seed,{...selection,formId:window.ASTR1102_MOCK_FORMS[0].id});
     const pool = poolFor(selection).filter(q => q.mockEligible !== false);
     const mc = pool.filter(q => type(q) === 'single');
     const picked = [];
@@ -266,7 +270,7 @@
     const n = Math.min(pool.length, Number.isInteger(options.count) && options.count > 0 ? options.count : pool.length);
     if (options.kind === 'homework') return pool.slice(0, n);
     const picked = shuffle(pool, rng).slice(0, n);
-    if(options.bank==='focus')picked.sort((a,b)=>({topHat:0,homework:1,gap:2}[a.assessmentKind])-({topHat:0,homework:1,gap:2}[b.assessmentKind]));
+    if(options.bank==='focus')picked.sort((a,b)=>({topHat:0,homework:1,pastExam:2,gap:3}[a.assessmentKind])-({topHat:0,homework:1,pastExam:2,gap:3}[b.assessmentKind]));
     else if (options.mcFirst) picked.sort((a,b) => Number(type(a) !== 'single') - Number(type(b) !== 'single'));
     return picked;
   }
@@ -291,13 +295,14 @@
   function home() {
     run = null; correction = null;
     const homework = mode.kind === 'homework';
-    const body = shell(mode.title, homework ? examLabel : `${examLabel} · ${data.coverage}`);
+    const body = shell(mode.title, mode.bank ? examLabel+" · Lectures 1–38" : homework ? examLabel : `${examLabel} · ${data.coverage}`);
     const simulator = mode.kind === 'simulator';
-    const facts = finalStudy && !homework ? `<span><strong>${selectItems(mode).length}</strong> available tasks</span><span><strong>${esc(data.lectureRange)}</strong> lectures available</span>` : homework
+    const activeForm = finalStudy && simulator ? window.ASTR1102_MOCK_FORMS.find(f=>f.id===mode.formId) : null;
+    const facts = activeForm ? '<span><strong>50</strong> questions</span><span><strong>50</strong> points</span><span><strong>Three</strong> course blocks</span>' : finalStudy && !homework ? `<span><strong>${selectItems(mode).length}</strong> available tasks</span><span><strong>${esc(data.lectureRange)}</strong> lectures available</span>` : homework
       ? `<span><strong>${selectItems(mode).length}</strong> homework questions</span>`
       : `<span><strong>${simulator ? 25 : mode.kind === 'boss' ? 25 : selectItems(mode).length}</strong> ${mode.bank==='focus'?'assigned checks':'original tasks'}</span><span><strong>${esc(data.lectureRange || "13–17")}</strong> lectures available</span><span><strong>Supplied packet</strong> Exam 2 coverage</span>`;
     body.innerHTML = `<p class="e2-lead">${simulator ? 'Check each answer for immediate feedback. Your first-answer score stays separate from corrections.' : 'Choose confidence before checking. Your first checked answer stays saved; later corrections remain separate.'}</p><div class="e2-facts">${facts}</div>
-      ${simulator ? `<p>Practice mix: 21 ordinary multiple choice, 1 T/F, 1 matching, 1 complete ordering, and 1 image target. Small source-supported calculations can appear.</p><p class="e2-muted">${esc(data.blueprint.authority)} Matching and ordering use whole-question scoring in this rehearsal; actual partial credit and allowed notes are not confirmed.</p><label class="e2-timer-label">Practice clock <select data-e2-timer><option value="0">Untimed</option><option value="30">30 minutes</option><option value="50">50 minutes</option></select></label><p class="e2-muted">An optional clock continues when you leave. An expired attempt is submitted when active or on resume; incomplete or uncommitted responses receive zero.</p>` : homework ? '' : '<p class="e2-muted">Misses return after two intervening tasks; low-confidence correct answers after four. Two consecutive correct answers on different original roots, latest medium/high, establish mastery. A drill score uses its initial tasks only.</p>'}
+      ${activeForm ? `<p>${esc(window.ASTRFinalFocus.mix(activeForm))}</p><p class="e2-muted">One point per question. The comprehensive final allows one page of notes, front and back.</p><label class="e2-timer-label">Practice clock <select data-e2-timer><option value="0">Untimed</option><option value="120">120 minutes</option></select></label>` : simulator ? `<p>Practice mix: 21 ordinary multiple choice, 1 T/F, 1 matching, 1 complete ordering, and 1 image target. Small source-supported calculations can appear.</p><p class="e2-muted">${esc(data.blueprint.authority)} Matching and ordering use whole-question scoring in this rehearsal; actual partial credit and allowed notes are not confirmed.</p><label class="e2-timer-label">Practice clock <select data-e2-timer><option value="0">Untimed</option><option value="30">30 minutes</option><option value="50">50 minutes</option></select></label><p class="e2-muted">An optional clock continues when you leave. An expired attempt is submitted when active or on resume; incomplete or uncommitted responses receive zero.</p>` : homework ? '' : '<p class="e2-muted">Misses return after two intervening tasks; low-confidence correct answers after four. Two consecutive correct answers on different original roots, latest medium/high, establish mastery. A drill score uses its initial tasks only.</p>'}
       <div data-e2-start></div><h3>Saved attempts</h3><div data-e2-history></div>`;
     const start = button('Start new attempt', newRun, 'primary', {'data-e2-new':''}); start.disabled = Boolean(problem); body.querySelector('[data-e2-start]').append(start);
     const history = body.querySelector('[data-e2-history]');
@@ -317,6 +322,11 @@
     run.draftTimes[q.instanceId] = now(); save();
   }
   function sourceHTML(q) {
+    if (finalStudy && q.bank && ['focus','mock'].includes(q.bank)) {
+      const href=window.ASTRFinalEvidence.url(q.sourceUrl);
+      const target=href.startsWith('#')?'':' target="_blank" rel="noopener"';
+      return '<details class="e2-source"><summary>Direct source material</summary><p>'+esc(q.sourcePassage||q.explanation)+'</p><p><a href="'+esc(href)+'"'+target+'>'+esc(q.source)+'</a></p></details>';
+    }
     if (finalStudy) return `<details class="e2-source"><summary>Direct source material</summary><p><a href="${esc(window.ASTRFinalSources.url(q.sourceUrl || finalStudy.homeworkUrl))}" target="_blank" rel="noopener">${esc(q.source)}</a></p></details>`;
     const found = [];
     (q.sourceRefs || []).forEach(ref => {
@@ -331,7 +341,7 @@
   function enlargeQuestion(q){
     const dialog=document.getElementById('diagram-dialog');
     document.getElementById('diagram-title').textContent='Question figure';
-    document.getElementById('diagram-image').src=window.ASTRFinalSources.url(q.media.src);document.getElementById('diagram-image').alt=q.media.alt;
+    document.getElementById('diagram-image').src=window.ASTRFinalEvidence.url(q.media.src);document.getElementById('diagram-image').alt=q.media.alt;
     document.getElementById('diagram-caption').textContent=q.media.caption||'';dialog.showModal();
   }
   function response(q, value, locked = false, scored = false, edit = null) {
@@ -346,7 +356,7 @@
         const text=document.createElement('span');text.textContent=q.choices[i];label.append(input,text);field.append(label);});wrap.append(field);
     } else if (type(q) === 'target') {
       const chart = document.createElement('div'); chart.className = 'e2-target-chart';
-      chart.innerHTML = `<img src="${esc(window.ASTRFinalSources.url(q.media.src))}" alt="${esc(q.media.alt)}">`;
+      chart.innerHTML = `<img src="${esc(window.ASTRFinalEvidence.url(q.media.src))}" alt="${esc(q.media.alt)}">`;
       q.targets.forEach((point, i) => {
         const b = button(point.label, () => {onChange(i); if (!edit) render(); else chart.querySelectorAll('[data-e2-target]').forEach(el => el.setAttribute('aria-pressed',String(Number(el.dataset.e2Target) === i)));}, 'ghost', {'aria-label':`Select region ${point.label}`, 'aria-pressed':String(value === i), 'data-e2-target':i});
         b.className = `e2-target${scored && q.answer === i ? ' correct' : scored && value === i ? ' incorrect' : ''}`; b.style.left = `${point.x}%`; b.style.top = `${point.y}%`; b.disabled = locked; chart.append(b);
@@ -381,7 +391,7 @@
         const note = document.createElement('p'); note.className = 'e2-muted'; note.textContent = 'Use the arrows to arrange the steps, then check your answer. The starting order is shuffled.'; wrap.append(note);
       }
     } else {
-      if (q.media) wrap.innerHTML = `<figure class="e2-question-figure"><img src="${esc(window.ASTRFinalSources.url(q.media.src))}" alt="${esc(q.media.alt)}"><figcaption>${esc(q.media.caption)}</figcaption></figure>`;
+      if (q.media) wrap.innerHTML = `<figure class="e2-question-figure"><img src="${esc(window.ASTRFinalEvidence.url(q.media.src))}" alt="${esc(q.media.alt)}"><figcaption>${esc(q.media.caption)}</figcaption></figure>`;
       if(q.media){const image=wrap.querySelector('img'),zoom=button('Enlarge image',()=>enlargeQuestion(q));image.parentElement.append(zoom);}
       const field = document.createElement('div'); field.className='e2-options'; field.setAttribute('role','radiogroup'); field.setAttribute('aria-label','Answer choices');
       q.choiceOrder.forEach((i, display) => {
@@ -470,7 +480,7 @@
       ${!focused?`<div class="row e2-session-tools"><button class="button" data-e2-exit>Save & leave</button><button class="button" data-e2-summary>Progress summary</button><button class="button" data-e2-flag>${run.flags[q.instanceId]?'★ Flagged':'Flag question'}</button></div>`:''}
       <p class="small muted" data-e2-status role="status">${esc(problem||'Saved in this browser · drafts and feedback resume after reopening.')}</p><p class="e2-session-count">${focused?`Question ${run.index+1} of ${run.questions.length} · ${count} checked · ${score} correct on first answer.`:`${count}/${run.questions.length} questions checked · ${score} correct on first answer. First-answer score stays separate from corrections.`}${run.deadline?'<span data-e2-clock></span>':''}</p>
       ${focused?'<p class="small muted">Focus requires every assigned check correct on an independent first try at medium/high confidence. Corrections and spaced repeats stay separate.</p><div class="row e2-session-tools"><button class="button" data-e2-exit>Save & return</button><a class="button" href="#/topic/focus">Focus progression</a></div>':''}
-      <article class="e2-question-card"><div class="e2-qhead">${focused?'Section question ':'Q'}${run.index+1}${q.repeat?' · spaced review':q.bridge?' · intervening retrieval':''}</div>${q.bank?`<p class="small muted">${q.assessmentKind==='topHat'?'Top Hat · course question':q.assessmentKind==='homework'?'Homework · course question':q.bank==='focus'?'Fresh Focus check':'Fresh mock question'}</p>`:''}${q.context?`<p class="e2-context">${esc(q.context)}</p>`:''}<div class="e2-prompt">${esc(q.prompt)}</div><div data-e2-response></div><div class="row e2-answer-actions" data-e2-actions></div><div data-e2-feedback></div></article><div data-e2-first></div>
+      <article class="e2-question-card"><div class="e2-qhead">${focused?'Section question ':'Q'}${run.index+1}${q.repeat?' · spaced review':q.bridge?' · intervening retrieval':''}</div>${q.bank?`<p class="small muted">${q.assessmentKind==='topHat'?'Top Hat · course question':q.assessmentKind==='homework'?'Homework · course question':q.assessmentKind==='pastExam'?'Returned exam · original question':q.bank==='focus'?'Fresh Focus check':'Fresh mock question'}</p>`:''}${q.context?`<p class="e2-context">${esc(q.context)}</p>`:''}<div class="e2-prompt">${esc(q.prompt)}</div><div data-e2-response></div><div class="row e2-answer-actions" data-e2-actions></div><div data-e2-feedback></div></article><div data-e2-first></div>
       <div class="row spread e2-session-nav"><button class="button" data-e2-prev>← Previous</button><button class="button primary" data-e2-next>${run.index===run.questions.length-1?(focused?'View Focus progress':'Save and view summary'):'Next question →'}</button></div>
       <details class="card e2-question-map"><summary>${focused?'Section question map':'Question map'}</summary><nav class="e2-grid" aria-label="Question navigation"></nav></details>`;
     host.querySelector('[data-e2-exit]').onclick=leaveRun;
@@ -559,7 +569,7 @@
       if(mode.kind==='homework-review'){homeworkReview();return;}
       key=mode.kind==='simulator'?KEYS.simulator:KEYS.practice;
       try{db=read(key);}catch(e){db={schemaVersion:1,runs:[]};problem=e.message;}
-      if(options.runId){run=db.runs.find(r=>r.id===options.runId);if(run){render();return;}problem='That saved activity is not available in this browser.';}
+      if(options.runId){run=db.runs.find(r=>r.id===options.runId);if(run){const i=options.questionId?run.questions.findIndex(q=>q.instanceId===options.questionId):-1;if(i>=0){run.index=i;render(true);}else render();return;}problem='That saved activity is not available in this browser.';}
       home();
       if(options.autoStart && !problem)newRun();
     },

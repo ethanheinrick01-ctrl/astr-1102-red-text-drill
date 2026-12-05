@@ -4,8 +4,8 @@
   const finalStudy = window.ASTR1102_FINAL_STUDY;
   const uiKey = finalStudy?.uiKey || 'astr1102-exam2-ui-v1';
   const listingKey = finalStudy?.listingKey || 'astr1102-exam2-listing-v1';
-  const isRunKey = key => key === finalStudy?.practiceKey || key.includes('exam2-');
-  const keys = finalStudy ? [finalStudy.practiceKey, uiKey, ...(finalStudy.listingKey ? [listingKey] : [])] : [
+  const isRunKey = key => key === finalStudy?.practiceKey || key === finalStudy?.simulatorKey || key.includes('exam2-');
+  const keys = finalStudy ? [finalStudy.practiceKey, finalStudy.simulatorKey, uiKey, ...(finalStudy.listingKey ? [listingKey] : [])] : [
     'astr1102-study-lab-progress-v1', 'astr1102-guided-progress-v1',
     'astr1102-exam-simulator-attempts-v2',
     'astr1102-exam2-practice-v1', 'astr1102-exam2-simulator-attempts-v1',

@@ -16,3 +16,7 @@
 }
 
 .source-question-image{display:block;width:100%;height:auto;border-radius:9px}
+
+#app [data-focus-row][hidden], #app [data-focus-group][hidden] { display: none; }
+#focus-film { scroll-margin-top: 150px; }
+#app .e2-source > .btn { margin: 4px 8px 4px 0; }
