@@ -355,6 +355,17 @@
   function response(q, value, locked = false, scored = false, edit = null) {
     const wrap = document.createElement('div'); wrap.className = 'e2-response';
     const onChange = edit || (v => commit(q, v));
+    if (q.media && type(q) !== 'target') {
+      const figure = document.createElement('figure');
+      figure.className = 'e2-question-figure';
+      const image = document.createElement('img');
+      image.src = window.ASTRFinalEvidence.url(q.media.src);
+      image.alt = q.media.alt;
+      const caption = document.createElement('figcaption');
+      caption.textContent = q.media.caption || '';
+      figure.append(image, caption, button('Enlarge image', () => enlargeQuestion(q)));
+      wrap.append(figure);
+    }
     if(type(q)==='multi'){
       const field=document.createElement('fieldset');field.className='e2-options';field.innerHTML='<legend>Select every correct answer.</legend>';
       q.choiceOrder.forEach(i=>{const label=document.createElement('label');label.className='e2-choice';const selected=Array.isArray(value)&&value.includes(i);
@@ -366,11 +377,18 @@
       const chart = document.createElement('div'); chart.className = 'e2-target-chart';
       chart.innerHTML = `<img src="${esc(window.ASTRFinalEvidence.url(q.media.src))}" alt="${esc(q.media.alt)}">`;
       displayedTargets(q).forEach((point, i) => {
-        const b = button(point.label, () => {onChange(i); if (!edit) render(); else chart.querySelectorAll('[data-e2-target]').forEach(el => el.setAttribute('aria-pressed',String(Number(el.dataset.e2Target) === i)));}, 'ghost', {'aria-label':`Select region ${point.label}`, 'aria-pressed':String(value === i), 'data-e2-target':i});
+        const label = Number.isFinite(point.temperatureK) && Number.isFinite(point.luminositySolar)
+          ? `Star ${point.label}, ${point.temperatureK.toLocaleString('en-US')} kelvin, ${point.luminositySolar} times the Sun’s luminosity`
+          : `Select region ${point.label}`;
+        const b = button(point.label, () => {onChange(i); if (!edit) render(); else chart.querySelectorAll('[data-e2-target]').forEach(el => el.setAttribute('aria-pressed',String(Number(el.dataset.e2Target) === i)));}, 'ghost', {'aria-label':label, 'aria-pressed':String(value === i), 'data-e2-target':i});
         b.className = `e2-target${scored && q.answer === i ? ' correct' : scored && value === i ? ' incorrect' : ''}`; b.style.left = `${point.x}%`; b.style.top = `${point.y}%`; b.disabled = locked; chart.append(b);
       });
       wrap.append(chart,button('Enlarge image',()=>enlargeQuestion(q)));
-      const note = document.createElement('p'); note.className = 'e2-muted'; note.textContent = 'Select a labeled region on the diagram. Tab and Enter work too. Positions are conceptual.'; wrap.append(note);
+      const note = document.createElement('p'); note.className = 'e2-muted';
+      note.textContent = q.hrTask === 'plot'
+        ? 'Read both axes and select a labeled star. Tab and Enter work too.'
+        : 'Select a labeled region on the diagram. Tab and Enter work too. Positions are conceptual.';
+      wrap.append(note);
     } else if (type(q) === 'match') {
       const field = document.createElement('fieldset'); field.innerHTML = '<legend>Use each description once.</legend>';
       q.rowOrder.forEach(i => {
@@ -399,8 +417,6 @@
         const note = document.createElement('p'); note.className = 'e2-muted'; note.textContent = 'Use the arrows to arrange the steps, then check your answer. The starting order is shuffled.'; wrap.append(note);
       }
     } else {
-      if (q.media) wrap.innerHTML = `<figure class="e2-question-figure"><img src="${esc(window.ASTRFinalEvidence.url(q.media.src))}" alt="${esc(q.media.alt)}"><figcaption>${esc(q.media.caption)}</figcaption></figure>`;
-      if(q.media){const image=wrap.querySelector('img'),zoom=button('Enlarge image',()=>enlargeQuestion(q));image.parentElement.append(zoom);}
       const field = document.createElement('div'); field.className='e2-options'; field.setAttribute('role','radiogroup'); field.setAttribute('aria-label','Answer choices');
       q.choiceOrder.forEach((i, display) => {
         const option = button('', () => {

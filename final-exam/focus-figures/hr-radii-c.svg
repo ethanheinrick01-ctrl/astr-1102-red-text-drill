@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 458" width="640" height="458" role="img" font-family="Arial, sans-serif">
+  <title>Hertzsprung–Russell diagram</title>
+  <rect width="640" height="458" rx="8" fill="#111923" />
+  <text x="102" y="27" font-size="20" text-anchor="start" fill="#edf2f8" font-weight="bold">Luminosity (Sun = 1)</text>
+  <line x1="102" y1="45.0" x2="592" y2="45.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="51.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">10,000</text>
+  <line x1="102" y1="85.0" x2="592" y2="85.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="91.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">1,000</text>
+  <line x1="102" y1="125.0" x2="592" y2="125.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="131.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">100</text>
+  <line x1="102" y1="165.0" x2="592" y2="165.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="171.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">10</text>
+  <line x1="102" y1="205.0" x2="592" y2="205.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="211.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">1</text>
+  <line x1="102" y1="245.0" x2="592" y2="245.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="251.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">0.1</text>
+  <line x1="102" y1="285.0" x2="592" y2="285.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="291.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">0.01</text>
+  <line x1="102" y1="325.0" x2="592" y2="325.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="331.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">0.001</text>
+  <line x1="102" y1="365.0" x2="592" y2="365.0" stroke="#455568" stroke-width="1.4" />
+  <text x="91" y="371.0" font-size="20" text-anchor="end" fill="#edf2f8" font-weight="normal">0.0001</text>
+  <line x1="102.0" y1="45" x2="102.0" y2="365" stroke="#455568" stroke-width="1.4" />
+  <text x="102.0" y="392" font-size="18" text-anchor="middle" fill="#edf2f8" font-weight="normal">30,000</text>
+  <line x1="249.5046978753508" y1="45" x2="249.5046978753508" y2="365" stroke="#455568" stroke-width="1.4" />
+  <text x="249.5046978753508" y="392" font-size="18" text-anchor="middle" fill="#edf2f8" font-weight="normal">15,000</text>
+  <line x1="444.49530212464924" y1="45" x2="444.49530212464924" y2="365" stroke="#455568" stroke-width="1.4" />
+  <text x="444.49530212464924" y="392" font-size="18" text-anchor="middle" fill="#edf2f8" font-weight="normal">6,000</text>
+  <line x1="530.780019061933" y1="45" x2="530.780019061933" y2="365" stroke="#455568" stroke-width="1.4" />
+  <text x="530.780019061933" y="392" font-size="18" text-anchor="middle" fill="#edf2f8" font-weight="normal">4,000</text>
+  <line x1="592.0" y1="45" x2="592.0" y2="365" stroke="#455568" stroke-width="1.4" />
+  <text x="592.0" y="392" font-size="18" text-anchor="middle" fill="#edf2f8" font-weight="normal">3,000</text>
+  <line x1="102" y1="45" x2="102" y2="365" stroke="#c8d3df" stroke-width="2" />
+  <line x1="102" y1="365" x2="592" y2="365" stroke="#c8d3df" stroke-width="2" />
+  <text x="347.0" y="427" font-size="20" text-anchor="middle" fill="#edf2f8" font-weight="bold">Surface temperature (K)</text>
+  <circle cx="444.4953" cy="165.0" r="13" fill="#192e40" stroke="#92d8ff" stroke-width="2.3" data-star="A" data-kelvin="6000" data-solar-luminosity="10" />
+  <text x="444.4953" y="171.0" font-size="17" text-anchor="middle" fill="#edf2f8" font-weight="bold">A</text>
+  <circle cx="444.4953" cy="85.0" r="13" fill="#192e40" stroke="#92d8ff" stroke-width="2.3" data-star="B" data-kelvin="6000" data-solar-luminosity="1000" />
+  <text x="444.4953" y="91.0" font-size="17" text-anchor="middle" fill="#edf2f8" font-weight="bold">B</text>
+  <circle cx="444.4953" cy="245.0" r="13" fill="#192e40" stroke="#92d8ff" stroke-width="2.3" data-star="C" data-kelvin="6000" data-solar-luminosity="0.1" />
+  <text x="444.4953" y="251.0" font-size="17" text-anchor="middle" fill="#edf2f8" font-weight="bold">C</text>
+</svg>

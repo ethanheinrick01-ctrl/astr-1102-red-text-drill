@@ -128,822 +128,1418 @@ Start with the original Top Hat and homework questions. Check your first answer,
 
 [Top Hat classwork](index.html#/topic/questions/topHat) · [Homework](index.html#/topic/questions/homework) · [Exam 1 and Exam 2](index.html#/topic/questions/pastExam)
 
-## Mock blueprint
 
-| Topic | Form A | Form B | Form C |
+## Revised mock forms — December 8
+
+New attempts use these revised questions. Earlier saved attempts retain their original questions and scores.
+
+| Content | A | B | C |
 |---|---:|---:|---:|
-| A — sky, scientific reasoning and matter | 3 | 2 | 3 |
-| A — light, spectra and instruments | 7 | 8 | 7 |
-| A — solar structure, energy and activity | 7 | 7 | 6 |
-| B — distances, magnitudes, spectral types and H–R diagrams | 6 | 5 | 6 |
-| B — gas, dust, nebulae and star formation | 3 | 4 | 3 |
-| B — lifetimes, fusion, evolution and clusters | 5 | 4 | 5 |
-| B — explosions, remnants, lensing and interacting stars | 3 | 3 | 3 |
-| C — Milky Way mapping, populations and nucleus | 3 | 3 | 3 |
-| C — galaxy morphology, distance ladder and Hubble law | 4 | 4 | 4 |
-| C — dark matter, galaxy clusters and active galaxies | 4 | 4 | 4 |
-| C — Big Bang, CMB, geometry and dark energy | 3 | 3 | 4 |
-| C — life and signals, quantum concepts and spaceflight | 2 | 3 | 2 |
-| **Total** | **50** | **50** | **50** |
+| Foundations, light and the Sun | 17 | 17 | 17 |
+| Stars, evolution and remnants | 17 | 17 | 17 |
+| Galaxies, cosmology and exploration | 16 | 16 | 16 |
 
-| Format | Form A | Form B | Form C |
-|---|---:|---:|---:|
-| Multiple choice | 40 | 41 | 39 |
-| True/false | 1 | 1 | 1 |
-| Matching | 1 | 2 | 0 |
-| Ordering | 4 | 3 | 5 |
-| Picture target | 4 | 3 | 5 |
-
-Take a form in one sitting, or pause and resume in the lab. Each first answer earns up to one point. An ordering or matching question requires the complete sequence or set. The printed answer keys follow all three forms. The interactive lab shuffles answer choices, so use the answer text when comparing the two editions.
+Each form has 40 multiple-choice questions, one true/false, one matching, four ordering and four picture targets. Each complete response earns one point. A two-hour clock or untimed practice is available. The lab shuffles choices; use the answer text to compare with this guide.
 
 ## Form A
 
-[Start this form in the lab](index.html#/topic/test/final-form-a)
+[Start this revised form](index.html#/topic/test/final-form-a)
 
-**1. Two background galaxies appear stretched around a foreground cluster. What does the distortion measure?**
+### A1. Which particle determines the atomic number of an element?
 
-A. Its distance from redshift · B. Its gas temperature · C. Its gas abundance · D. The cluster's gravity
+- A. Photon
+- B. Neutron
+- C. Proton
+- D. Electron
 
-**2. Which stars are most typical of the Milky Way's spiral arms?**
+### A2. A well-tested theory disagrees with repeated new observations. What should scientists do?
 
-A. Young Population I stars · B. Metal-poor globular clusters · C. Old Population II giants
+- A. Ignore the observations
+- B. Stop making observations
+- C. Call the theory a law
+- D. Revise the theory to explain the new evidence
 
-**3. Match each observation with the instrument best suited to it.**
+### A3. Select the brightest star in this field, Sirius.
 
-Word bank · Chandra · JWST · Swift · GALEX
+![Original star field from Exam 1, Q7.](focus-figures/print-remake-a-03.png)
 
-- Infrared dust
-- Ultraviolet stars
-- X-ray gas
-- Gamma-ray bursts
+Select the labeled target in the figure.
 
-**4. Hubble found a Cepheid in Andromeda. What did its distance establish?**
+### A4. Arrange all seven bands from lowest to highest frequency.
 
-A. Andromeda is a nearby nebula · B. Andromeda lies beyond the Milky Way · C. Andromeda orbits the Sun · D. Andromeda is a globular cluster
+Arrange this shuffled list:
 
-**5. Order these milestones from earliest to latest.**
+- Infrared
+- Ultraviolet
+- Radio
+- Microwaves
+- Gamma rays
+- X-rays
+- Visible
 
-Arrange these · Sputnik launches · Voyager 1 launches · James Webb launches · Humans land on the Moon
+### A5. A star’s thermal peak moves to a shorter wavelength. Its surface has become:
 
-**6. Where would gravity most easily overcome gas pressure?**
+- A. The same temperature
+- B. Hotter
+- C. Cooler
 
-A. Hot sparse cloud edge · B. Cold dense cloud core · C. Warm thin gas · D. Hot diffuse plasma
+### A6. A surface doubles its temperature. How does its emitted energy per unit area change? Hint: F ∝ T⁴.
 
-**7. A scientific model can be revised after years of successful predictions.**
+- A. Four times as much
+- B. Sixteen times as much
+- C. Half as much
+- D. Twice as much
 
-A. True · B. False
+### A7. Match each law with the relationship it describes.
 
-**8. What happens to gas along the dark edges of solar granules?**
+Match each item to one choice:
 
-A. It flows outward with the wind · B. It floats at the same depth · C. It sinks · D. It rises
+- Wien’s law
+- Stefan–Boltzmann law
+- Kirchhoff’s first law
+- Kirchhoff’s second law
+- Kirchhoff’s third law
 
-**9. Which component supplies a quasar's energy as gas spirals inward?**
+- A. Temperature and total emitted energy per area
+- B. Hot thin gas produces emission lines
+- C. Temperature and peak wavelength
+- D. Hot dense matter produces a continuous spectrum
+- E. Cool gas in front of a hot source produces absorption lines
 
-A. A globular cluster · B. An accretion disk · C. A radio lobe · D. A spiral arm
+### A8. Which telescope must operate above Earth’s atmosphere?
 
-**10. A young star is hidden inside a dusty pillar. Which observation could reveal it?**
+- A. Radio telescope
+- B. X-ray telescope
+- C. Visible-light telescope
 
-A. Visible star chart · B. Ultraviolet image · C. Blue photograph · D. Infrared image
+### A9. A star moves directly toward Earth. Its spectral lines are:
 
-**11. Hot stars excite hydrogen in a nearby cloud. What will the cloud add to a spectrum?**
+- A. Redshifted
+- B. Blueshifted
+- C. Unchanged
 
-A. An orbital redshift · B. Dark molecular bands only · C. Bright hydrogen lines · D. A featureless continuum
+### A10. What builds up in the Sun’s core as hydrogen fusion continues?
 
-**12. Which particle carried away most of the energy when the core of SN 1987A collapsed?**
+- A. Uranium
+- B. Iron
+- C. Helium
+- D. Carbon
 
-A. Neutrino · B. Visible photon · C. Radio photon · D. Neutron
+### A11. Why is a helium nucleus lighter than the hydrogen nuclei used to make it?
 
-**13. Which observing program would NOT work from the ground?**
+- A. The missing mass becomes dust
+- B. Gravity removes the protons
+- C. Some mass is converted into energy during fusion
+- D. Helium contains no neutrons
 
-A. X-ray survey of remnants · B. Optical study of binaries · C. Visible-light star counts · D. Radio map of hydrogen
+### A12. Why does energy carried by photons take so long to leave the Sun’s interior?
 
-**14. A hydrogen line shifts toward blue during half a binary orbit. Which motion produces this?**
+- A. Photons have no energy
+- B. They repeatedly interact with matter and change direction before reaching the surface
+- C. The Sun’s gravity stops all light
+- D. Photons move very slowly
 
-A. Approach toward Earth · B. Motion across the sky · C. Recession from Earth
+### A13. Bright granules on the Sun show:
 
-**15. A star is hot and faint. Which property explains its position?**
+- A. Sinking cool gas
+- B. Rising hot gas
+- C. Dark magnetic poles
+- D. Clouds of dust
 
-A. Low surface temperature · B. Small radius · C. High luminosity · D. Large radius
+### A14. The corona is cooler than the photosphere.
 
-**16. An atom gains one electron. Which particle count stays equal to its atomic number?**
+- A. False
+- B. True
 
-A. Protons · B. Neutrons · C. Electrons · D. Photons
+### A15. Which process is NOT a major way energy travels through the Sun’s interior?
 
-**17. A thermal spectrum peaks farther into the infrared. What happened to the emitting surface?**
+- A. Radiative diffusion
+- B. Conduction
+- C. Convection
 
-A. It grew denser · B. It cooled · C. It moved closer · D. It heated up
+### A16. Which signal is NOT electromagnetic radiation?
 
-**18. Arrange these events from earliest to latest.**
+- A. Gamma rays
+- B. Gravitational waves
+- C. Radio waves
+- D. X-rays
 
-Arrange these · The first galaxies form · Neutral atoms form and light travels freely · The solar system forms · Electrons scatter light in an opaque universe
+### A17. Which particle is NOT a product of the proton–proton chain?
 
-**19. What does outlining a constellation on a star map establish?**
+- A. Positron
+- B. Neutrino
+- C. Helium nucleus
+- D. Electron
 
-A. Distance to each star · B. Direction in the sky · C. A common stellar age · D. A gravitationally bound group
+### A18. Star A has half the parallax of star B. How do their distances compare? Hint: d = 1/p.
 
-**20. Select the main-sequence region containing cool, faint stars.**
+- A. They are equally distant
+- B. B is twice as far away
+- C. A is four times as far away
+- D. A is twice as far away
 
-![Hertzsprung–Russell diagram with temperature and luminosity axes.](focus-figures/print-hr-main.jpg)
+### A19. Absolute magnitude is the brightness a star would have at:
 
-**21. What makes solar neutrinos a more immediate probe of the core than visible sunlight?**
+- A. 10 parsecs
+- B. 100 parsecs
+- C. 1000 parsecs
+- D. 1 parsec
 
-A. They originate at the surface · B. They travel faster than light · C. They escape with little interaction · D. They follow convection cells
+### A20. Select the star at 15,000 K and 0.01 times the Sun’s luminosity.
 
-**22. Two stars have equal luminosities. Which observation picks out the nearer one?**
+![H–R diagram with numbered temperature and luminosity axes and four labeled stars.](focus-figures/print-remake-a-20.png)
 
-A. Larger absolute magnitude · B. Longer peak wavelength · C. Greater apparent flux · D. Shorter rotation period
+Select the labeled target in the figure.
 
-**23. Which observation gives a galaxy's recession speed through the Doppler effect?**
+### A21. A star has a temperature of 20,000 K and luminosity of 0.001 Suns. What type is it?
 
-A. Its apparent shape · B. Its spectral line shift · C. Its Cepheid count · D. Its angular diameter
+- A. Red supergiant
+- B. White dwarf
+- C. Cool main-sequence star
+- D. Red giant
 
-**24. Put these events in a Sun-like star's life in time order.**
+### A22. Order the plotted stars from smallest to largest radius.
 
-Arrange these · Core hydrogen runs out · Core helium burning starts · The envelope is lost · A hydrogen-burning shell forms
+![H–R diagram showing three stars on numbered temperature and luminosity axes.](focus-figures/hr-radii-a.svg)
 
-**25. Select the region where solar energy first leaves the core by radiative diffusion.**
+Arrange this shuffled list:
 
-![Cross section through the center of the Sun, showing its nested layers.](focus-figures/print-sun-core.jpg)
+- A
+- B
+- C
 
-**26. Which quantity is NOT represented by either axis of a standard H–R diagram?**
+### A23. Select the reflection nebula in this photograph.
 
-A. Distance from Earth · B. Surface temperature · C. Luminosity
+![A nebular field with pink gas, dark lanes and a blue reflection region.](focus-figures/print-remake-a-23.png)
 
-**27. A star is 40 parsecs away. What is its annual parallax? Hint: p = 1/d, in arcseconds and parsecs.**
+Select the labeled target in the figure.
 
-A. 0.025 arcsecond · B. 40 arcseconds · C. 0.25 arcsecond · D. 4 arcseconds
+### A24. Which events can compress gas and trigger star formation?
 
-**28. Which galaxy would look most elongated on Hubble's elliptical sequence?**
+- A. A nearby supernova shock
+- B. Colliding galaxies
+- C. Colliding molecular clouds
+- D. All of the above
 
-A. E4 · B. E2 · C. E7 · D. E0
+### A25. About 90% of stars occupy which part of the H–R diagram?
 
-**29. What gives a light sail a push in a vacuum?**
+- A. Main sequence
+- B. White-dwarf region
+- C. Supergiant region
+- D. Giant region
 
-A. Sound striking the sail · B. Fusion in the sail · C. Momentum transferred by light · D. Air flowing over the sail
+### A26. A star has 4 solar masses and 40 solar luminosities. What is its lifetime relative to the Sun? Hint: t = M/L.
 
-**30. A new solar cycle begins. Which count rises toward solar maximum?**
+- A. Forty times
+- B. Ten times
+- C. One hundredth
+- D. One tenth
 
-A. Layers beneath the photosphere · B. Facets of each granule · C. Sunspots on the disk · D. Poles of the solar field
+### A27. Order these reactions from least to most sensitive to temperature.
 
-**31. What is added to interstellar gas when a carbon-rich AGB star sheds its envelope?**
+Arrange this shuffled list:
 
-A. An exposed iron core · B. Only primordial hydrogen · C. Fresh neutron-star matter · D. Material enriched by helium fusion
+- Silicon burning
+- CNO cycle
+- Triple-alpha
+- Proton–proton chain
 
-**32. What stretched the light from the early hot universe into microwaves?**
+### A28. Put all seven stages of a Sun-like star in time order.
 
-A. Rotation of the Milky Way · B. Expansion of space · C. Absorption by Galactic dust · D. Cooling of the Sun
+Arrange this shuffled list:
 
-**33. Which reaction is less sensitive to temperature than the CNO cycle?**
+- Red giant branch
+- Main sequence
+- Planetary nebula
+- Horizontal branch
+- White dwarf
+- Asymptotic giant branch
+- T Tauri star
 
-A. Silicon burning · B. Triple-alpha · C. Proton–proton chain
+### A29. Select the name of the oldest open cluster on this H–R diagram.
 
-**34. Which measurement on the cluster graph would you use to compare stellar ages?**
+![Color–magnitude diagram with named clusters and main-sequence turnoffs.](focus-figures/print-remake-a-29.png)
 
-![Main-sequence turnoffs plotted for several named star clusters.](focus-figures/cluster.jpg)
+Select the labeled target in the figure.
 
-A. Lower main-sequence slope · B. Main-sequence turnoff · C. Width of the giant branch · D. Color of the faintest star
+### A30. Which group generally contains the older stars?
 
-**35. Select the stellar bar just to the right of this galaxy's bright nucleus.**
+- A. Globular clusters
+- B. Open clusters
 
-![Face-on barred spiral galaxy with candidate regions. Lecture 33.](focus-figures/print-bar.jpg)
+### A31. Why can a rotating neutron star appear to flash repeatedly?
 
-**36. Which solar feature follows a curved magnetic loop above the limb?**
+- A. It expands and contracts
+- B. Its core explodes each rotation
+- C. Its magnetic beam sweeps past Earth because its magnetic and rotation axes point in different directions
 
-A. A prominence · B. A spicule · C. A sunspot · D. A granule
+### A32. Elements such as uranium are produced during:
 
-**37. Pressure support drops inside a star. Which change does gravity produce first?**
+- A. Low-mass stellar cores
+- B. The Big Bang
+- C. Supernova explosions
+- D. Planetary atmospheres
 
-A. Contraction · B. Unchanged size · C. Expansion
+### A33. Which compact objects can bend passing light through gravity?
 
-**38. In a classical nova, where does the fuel ignite?**
+- A. Black holes
+- B. White dwarfs
+- C. Neutron stars
+- D. All of the above
 
-A. Inside an event horizon · B. Throughout an iron core · C. In the donor's outer wind · D. On a white dwarf's surface
+### A34. Which star is most likely to leave a black hole?
 
-**39. Select the outer measured speed that supports an extended dark halo.**
+- A. A 6-solar-mass star
+- B. A 2-solar-mass star
+- C. A 40-solar-mass star
+- D. A 1-solar-mass star
 
-![Orbital speed against galactic radius, with measured speeds and a visible-matter prediction.](focus-figures/print-rotation.jpg)
+### A35. Why did early star counts make the Sun appear near the Galaxy’s center?
 
-**40. Which geometry fits a universe with the critical total density?**
+- A. All stars orbit the Sun
+- B. Dust hid distant stars, leaving only our local neighborhood visible
+- C. Nearby stars emit no light
+- D. The Milky Way has no disk
 
-A. Closed · B. Open · C. Flat
+### A36. Where are young Population I stars most common in the Milky Way?
 
-**41. A star traces a tight ellipse around Sagittarius A*. What does that ellipse help weigh?**
+- A. The disk
+- B. The outer halo
+- C. Old globular clusters
 
-A. The Galactic nucleus · B. The stellar disk · C. The entire dark halo · D. The Local Group
+### A37. How do astronomers measure the mass of Sagittarius A*?
 
-**42. A remnant pulses as a narrow beam sweeps past Earth. What sets the interval between sweeps?**
+- A. By counting its visible sunspots
+- B. By measuring its surface temperature
+- C. By counting spiral arms
+- D. By measuring nearby stellar orbits and calculating the mass needed to produce those motions
 
-A. Rotation of the remnant · B. Pulsation of a Cepheid · C. Fusion in a companion · D. Expansion of its shell
+### A38. Which elliptical-galaxy label describes the most elongated shape?
 
-**43. Which observation does NOT trace extra gravitating mass in a galaxy cluster?**
+- A. E0
+- B. E2
+- C. E7
+- D. E4
 
-A. Fast cluster galaxy motions · B. The temperature of trapped gas · C. The color of one foreground star · D. Lensing of background galaxies
+### A39. What does Hubble’s tuning fork classify?
 
-**44. When hydrogen fuses into helium, what becomes of the missing mass?**
+- A. The evolution of every galaxy
+- B. The sizes of planetary systems
+- C. Galaxy shapes
+- D. The ages of stars
 
-A. It stays in unfused hydrogen · B. It is released as energy · C. It becomes additional electrons · D. It remains as helium mass
+### A40. A galaxy recedes at 7200 km/s. What is its distance? Hint: v = H₀d; H₀ = 72 km/s/Mpc.
 
-**45. Which band best reveals the very hot gas inside a supernova remnant?**
+- A. 10 Mpc
+- B. 7200 Mpc
+- C. 1000 Mpc
+- D. 100 Mpc
 
-A. Visible · B. Radio · C. Infrared · D. X-ray
+### A41. A Cepheid’s pulsation period lets astronomers determine its:
 
-**46. Which strip shows light from hot gas viewed against a dark background?**
+- A. Luminosity
+- B. Rotation speed
+- C. Number of planets
+- D. Chemical age
 
-![Three spectra labeled A, B and C, ordered from shorter to longer wavelength.](focus-figures/spectra.jpg)
+### A42. Fast rotation in the outer parts of a galaxy indicates:
 
-A. Strip A · B. Strip B · C. Strip C
+- A. The galaxy is not rotating
+- B. No gravity in the disk
+- C. More mass than the visible matter accounts for
+- D. All mass is at the center
 
-**47. What hid the Galaxy's true extent from early visible-light star counts?**
+### A43. The blue mass map of the Bullet Cluster is obtained from:
 
-A. Expansion of the universe · B. The central black hole · C. A lack of nearby stars · D. Dust in the disk
+- A. Sunspot counts
+- B. Gravitational lensing
+- C. Visible color alone
+- D. Cepheid periods
 
-**48. A star has twice the Sun's mass and eight times its luminosity. What is its relative lifetime? Hint: t = M/L.**
+### A44. What supplies most of a quasar’s energy?
 
-A. One half · B. Four times · C. Sixteen times · D. One quarter
+- A. Hydrogen fusion throughout the galaxy
+- B. Reflected sunlight
+- C. Radioactive planets
+- D. Matter falling toward a supermassive black hole
 
-**49. Which listed spectral class is immediately hotter than G?**
+### A45. An active galaxy’s jet points almost directly toward Earth. It appears as a:
 
-A. F · B. M · C. K · D. A
+- A. Globular cluster
+- B. Planetary nebula
+- C. Type II supernova
+- D. Blazar
 
-**50. Arrange these photons from lowest to highest energy.**
+### A46. The cosmic microwave background is light left over from:
 
-Arrange these · Red light · Violet light · Ultraviolet · Infrared
+- A. The Sun’s atmosphere
+- B. The early hot universe
+- C. The Galactic center
+- D. A nearby supernova
+
+### A47. What is associated with the accelerated expansion of the universe?
+
+- A. Interstellar dust
+- B. Dark energy
+- C. Neutrino cooling of stars
+- D. Solar wind
+
+### A48. Which Hubble constant gives the older estimated universe? Hint: age ∝ 1/H₀.
+
+- A. Both give the same age
+- B. 100 km/s/Mpc
+- C. 50 km/s/Mpc
+
+### A49. Which spacecraft has traveled farthest from Earth?
+
+- A. Cassini
+- B. Voyager 1
+- C. New Horizons
+- D. Apollo 11
+
+### A50. Which statement describes quantum entanglement?
+
+- A. It has never been observed
+- B. The particles share a quantum state, so their measured outcomes are correlated even when they are far apart
+- C. It works only inside a star
+- D. It sends controllable messages faster than light
 
 ## Form B
 
-[Start this form in the lab](index.html#/topic/test/final-form-b)
+[Start this revised form](index.html#/topic/test/final-form-b)
 
-**1. Two models predict different spectra. Which result would help choose between them?**
+### B1. An atom loses an electron. Which quantity stays unchanged?
 
-A. The date of the prediction · B. A second theoretical sketch · C. A vote among observers · D. An observed spectrum
+- A. Its number of protons
+- B. Its electric charge
+- C. Its number of electrons
 
-**2. What changed when electrons joined nuclei in the early universe?**
+### B2. Which result provides the strongest test of a scientific explanation?
 
-A. Photons scattered more frequently · B. Space became transparent to light · C. Hydrogen nuclei first appeared · D. The first heavy elements formed
+- A. An old tradition
+- B. A popular vote
+- C. A repeated observation that checks its prediction
+- D. A famous person’s opinion
 
-**3. Why does a dark-matter map often rely on gravity?**
+### B3. Stars that appear in one constellation must be at the same distance from Earth.
 
-A. Dark matter blocks all starlight · B. Dark matter emits mainly red light · C. Dark matter exists only inside stars · D. Dark matter interacts weakly with light
+- A. True
+- B. False
 
-**4. Which motion gives the smallest Doppler shift at the same speed?**
+### B4. Order the electromagnetic bands from shortest to longest wavelength.
 
-A. Across the line of sight · B. Directly away from Earth · C. Directly toward Earth
+Arrange this shuffled list:
 
-**5. Which objects let Shapley map the Galactic center from above and below the dusty disk?**
+- Radio
+- Microwaves
+- X-rays
+- Infrared
+- Visible
+- Ultraviolet
+- Gamma rays
 
-A. Open clusters in spiral arms · B. Globular clusters · C. Nearby disk stars · D. Dark clouds in the plane
+### B5. Which listed color has the greatest photon energy?
 
-**6. What makes it difficult for two protons to fuse at low temperature?**
+- A. Red
+- B. Violet
+- C. Orange
+- D. Green
 
-A. Electrical repulsion · B. Neutron pressure · C. Gravitational repulsion · D. Magnetic attraction
+### B6. A surface cools to half its original temperature. What happens to its emitted energy per area? Hint: F ∝ T⁴.
 
-**7. Select a cool sinking lane in this solar surface image.**
+- A. It falls to one half
+- B. It falls to one sixteenth
+- C. It falls to one quarter
+- D. It stays the same
 
-![Magnified solar granulation with bright cells and dark intergranular lanes.](focus-figures/print-granules.jpg)
+### B7. Match each telescope with its observing band.
 
-**8. From Earth, star P shifts less than star Q over six months. Which is more distant?**
+Match each item to one choice:
 
-A. Star P · B. Star Q · C. Both have equal distance
+- Chandra
+- GALEX
+- James Webb
+- Swift burst detector
 
-**9. A constellation looks different from another star system. What changed?**
+- A. Gamma rays
+- B. Infrared
+- C. Ultraviolet
+- D. X-rays
 
-A. The stars' nuclear fuel · B. The number of galaxies · C. The speed of light · D. The viewing direction
+### B8. Which pair of bands can be observed from the ground?
 
-**10. A quasar appears star-like in a small telescope. What reveals its great distance?**
+- A. Gamma rays and ultraviolet
+- B. X-rays and gamma rays
+- C. X-rays and visible light
+- D. Visible light and radio
 
-A. Blue stellar parallax · B. Short spin period · C. Large spectral redshift · D. Small photon energy
+### B9. A star moves across our line of sight. What Doppler shift does this motion produce?
 
-**11. A star's apparent brightness can change when its distance changes, even at constant luminosity.**
+- A. No shift
+- B. A redshift
+- C. A blueshift
 
-A. True · B. False
+### B10. What powers the Sun?
 
-**12. A passing star becomes a long stream near a black hole. What caused the shape?**
+- A. Chemical burning
+- B. Uranium fission
+- C. Hydrogen fusion into helium
+- D. Gravitational contraction throughout its life
 
-A. Increased hydrogen fusion · B. A change in stellar distance modulus · C. Pressure from the star's wind · D. A difference in gravitational pull
+### B11. Which are produced by the proton–proton chain?
 
-**13. Which main-sequence star burns its fuel fastest per unit mass?**
+- A. Positrons
+- B. Helium nuclei
+- C. Neutrinos
+- D. All of the above
 
-A. An O star · B. A G star · C. A K star · D. An M star
+### B12. Which process carries energy through the Sun’s outer interior?
 
-**14. What would occupants of a rotating space habitat experience near the outer wall?**
+- A. Conduction
+- B. Nuclear fission
+- C. Chemical reactions
+- D. Convection
 
-A. An apparent outward weight · B. Weightlessness at every radius · C. The same weight at every radius · D. The greatest apparent weight at the axis
+### B13. Select a dark lane where cooler gas sinks between solar granules.
 
-**15. Which observation is NOT evidence that the universe once had a hot dense phase?**
+![Magnified solar granulation with bright cells and dark intergranular lanes.](focus-figures/print-remake-b-13.png)
 
-A. The Sun's eleven-year activity cycle · B. Abundances of light elements · C. Cosmic microwave background
+Select the labeled target in the figure.
 
-**16. Which product builds up when core helium burning begins?**
+### B14. Which layer lies directly above the photosphere?
 
-A. Uranium · B. Hydrogen · C. Free protons · D. Carbon
+- A. The radiative zone
+- B. The chromosphere
+- C. The convection zone
+- D. The core
 
-**17. Two stars have identical absolute magnitudes. How would they look at ten parsecs?**
+### B15. Which observation shows that the Sun rotates at different rates at different latitudes?
 
-A. Equally bright · B. Their brightness cannot be compared · C. The hotter one always brighter · D. The cooler one always brighter
+- A. Equatorial sunspots move around faster than high-latitude sunspots
+- B. The corona is hot
+- C. All sunspots complete a turn together
+- D. The Sun emits neutrinos
 
-**18. Which observation shows differential solar rotation?**
+### B16. Which feature is NOT primarily caused by solar magnetic activity?
 
-A. Granules fade within minutes · B. Equatorial spots lap high-latitude spots · C. A prominence rises off the limb · D. Sunspots darken as they grow
+- A. Ordinary granulation
+- B. Prominences
+- C. Sunspots
+- D. Flares
 
-**19. Which event does NOT require mass transfer from a companion?**
+### B17. A cool gas cloud in front of a hot continuous source produces:
 
-A. A Type Ia from an accreting white dwarf · B. An accreting neutron-star burst · C. Iron-core collapse in a single star · D. A classical nova
+- A. Only a continuous spectrum
+- B. Bright emission lines with no background
+- C. Absorption lines
 
-**20. Which target is a good match for a radio dish tuned to the hydrogen line?**
+### B18. Star A has apparent magnitude −2 and star B has +3. Which looks brighter?
 
-A. Neutral Galactic gas · B. The solar optical surface · C. A gamma-ray flash · D. Hot X-ray plasma
+- A. Star A
+- B. Star B
+- C. They look equally bright
 
-**21. A bright radio knot lies at the common focus of rapid stellar orbits. What is it?**
+### B19. Which is the hottest class among these choices?
 
-A. The Orion arm · B. Sagittarius A* · C. The Large Magellanic Cloud · D. The Galactic anticenter
+- A. B
+- B. M
+- C. G
+- D. A
 
-**22. Which Drake-equation change would raise the expected number of communicating civilizations?**
+### B20. Which labeled star has a temperature of 6000 K and the Sun’s luminosity?
 
-A. Fewer civilizations developing radio · B. Fewer habitable planets · C. Fewer stars forming · D. Longer broadcasting lifetimes
+![H–R diagram with numbered temperature and luminosity axes and four labeled stars.](focus-figures/print-remake-b-20.png)
 
-**23. Order these distance methods from the nearest geometric calibration outward.**
+Select the labeled target in the figure.
 
-Arrange these · Cepheids in other galaxies · Type Ia supernovae in distant galaxies · Annual parallax · Calibration of nearby Cepheids
+### B21. A star is near 6000 K and one solar luminosity. Where does it lie?
 
-**24. Match each observation to the conclusion it supports.**
+- A. White-dwarf region
+- B. Main sequence
+- C. Cool-giant region
+- D. Red-supergiant region
 
-Word bank · Hot early universe · Expanding universe · Accelerating expansion
+### B22. Rank the pictured stars from largest to smallest radius.
 
-- Microwave afterglow
-- Distant Type Ia brightness
-- Galaxy recession trend
+![H–R diagram showing three stars on numbered temperature and luminosity axes.](focus-figures/hr-radii-b.svg)
 
-**25. A signal crosses four light-years through space. How long does one trip take? Hint: Light travels one light-year in one year.**
+Arrange this shuffled list:
 
-A. Sixteen years · B. Eight years · C. Two years · D. Four years
+- B
+- A
+- C
 
-**26. A galaxy is twice as distant in the Hubble flow. How does its recession speed compare? Hint: v = H₀d.**
+### B23. Click the dark dust lane that blocks light from the nebula behind it.
 
-A. Half as fast · B. Twice as fast · C. Equally fast · D. Four times as fast
+![A nebular field with pink gas, dark lanes and a blue reflection region.](focus-figures/print-remake-b-23.png)
 
-**27. Order these central stages in the life of a Sun-like star.**
+Select the labeled target in the figure.
 
-Arrange these · Cooling carbon–oxygen remnant · Contracting protostar · Hydrogen-fusing core · Helium-fusing core
+### B24. Star formation most easily begins in gas that is:
 
-**28. Why did an airborne infrared telescope fly above much of the atmosphere?**
+- A. Hot and dense
+- B. Cold and dense
+- C. Hot and diffuse
+- D. Cold and diffuse
 
-A. A shorter distance to the stars · B. Less incoming infrared light · C. More dust above it · D. Less water vapor above it
+### B25. Why do massive stars use up their fuel sooner?
 
-**29. Which solar feature is cooler than the photosphere immediately around it?**
+- A. They begin with less fuel
+- B. They are all binary stars
+- C. Their surfaces contain no hydrogen
+- D. Their stronger gravity produces faster nuclear burning, so their greater luminosity uses the fuel much more rapidly
 
-A. A solar flare · B. A coronal loop · C. A sunspot · D. The inner corona
+### B26. A star has 6 solar masses and 600 solar luminosities. What fraction of the Sun’s lifetime is this? Hint: t = M/L.
 
-**30. Select the extended radio lobe where the jet deposits energy.**
+- A. 1/100
+- B. 100
+- C. 1/10
+- D. 10
 
-![Radio map of a compact nucleus, narrow jets and two extended lobes.](focus-figures/print-jet.jpg)
+### B27. A red giant has an inert helium core. Where is hydrogen fusion occurring?
 
-**31. Which event can start collapse in a neighboring gas cloud?**
+- A. In the helium core
+- B. Throughout the entire envelope
+- C. In a shell around the core
+- D. At the photosphere
 
-A. Heating a diffuse cloud · B. Dispersing the cloud's gas · C. Increasing the cloud's internal pressure · D. A passing supernova shock
+### B28. Order the full sequence from a forming Sun-like star to its final remnant.
 
-**32. Which observation identifies a Herbig–Haro object?**
+Arrange this shuffled list:
 
-A. A jet striking nearby gas · B. Dust reflecting a blue star · C. Gas ejected by a red giant · D. Clouds obscuring background stars
+- Cooling white dwarf
+- Ejected planetary nebula
+- T Tauri pre-main-sequence star
+- Asymptotic giant branch
+- Hydrogen-burning main sequence
+- Core-helium horizontal branch
+- Hydrogen-shell red giant branch
 
-**33. A small galaxy passes through the center of a larger disk. What pattern can follow?**
+### B29. Roughly what percentage of stars lie outside the main sequence?
 
-A. A ring of star formation · B. A smooth elliptical halo · C. A central radio jet · D. A regular undisturbed spiral
+- A. 99%
+- B. 10%
+- C. 50%
+- D. 90%
 
-**34. Which messenger is NOT a photon?**
+### B30. Which named open cluster has the lowest main-sequence turnoff on the graph?
 
-A. Ultraviolet ray · B. Neutrino · C. Gamma ray · D. Radio wave
+![Color–magnitude diagram with named clusters and main-sequence turnoffs.](evidence/figures/returned-2-17.jpg)
 
-**35. Which layer lies immediately above the Sun's visible surface?**
+- A. Hyades
+- B. M67
+- C. Pleiades
+- D. M3
 
-A. Chromosphere · B. Radiative zone · C. Core · D. Convection zone
+### B31. What supports a white dwarf against gravity?
 
-**36. Which feature makes a galaxy elliptical rather than spiral in a photograph?**
+- A. Core hydrogen fusion
+- B. Neutron degeneracy pressure
+- C. Chemical burning
+- D. Electron degeneracy pressure
 
-A. A long central stellar bar · B. Dust lanes tracing arms · C. A smooth oval without arms · D. Two bright spiral arms
+### B32. A supernova spectrum has strong hydrogen lines. Which type is it?
 
-**37. An exploding star's spectrum has strong hydrogen lines. Which classification fits?**
+- A. Type Ic
+- B. Type Ib
+- C. Type II
+- D. Type Ia
 
-A. Type II · B. Type Ia · C. Type Ic · D. Type Ib
+### B33. The time between pulses from a pulsar mainly measures its:
 
-**38. Select an opaque dust lane cutting across the glowing gas.**
+- A. Rotation period
+- B. Expansion time
+- C. Planetary orbital period
+- D. Helium-burning lifetime
 
-![A nebular field with pink gas, dark lanes and a blue reflection region.](focus-figures/print-nebula.jpg)
+### B34. Which event does NOT involve mass transfer from a companion?
 
-**39. A thermal source doubles its temperature. How does its peak wavelength change? Hint: λpeak ∝ 1/T.**
+- A. Iron-core collapse in a single massive star
+- B. A neutron-star surface burst
+- C. A classical nova
+- D. An accreting-white-dwarf Type Ia
 
-A. It doubles · B. It stays constant · C. It halves · D. It quadruples
+### B35. Shapley used which objects to locate the Galactic center?
 
-**40. Which pair permits a direct stellar mass estimate using orbital motion?**
+- A. Sunspots
+- B. Nearby planets
+- C. Globular clusters
+- D. Planetary nebulae
 
-A. A star's color and magnitude · B. A line's width and depth · C. A cluster's age and color · D. A binary's size and period
+### B36. Why are Type II supernovae most likely in the Galactic disk?
 
-**41. Which material is visible in X-rays between colliding galaxy clusters?**
+- A. Only the disk has gravity
+- B. Globular clusters contain no stars
+- C. The disk contains young massive stars that live briefly before exploding
+- D. The disk is the coldest part of every star
 
-A. Neutral molecular clouds · B. Cold dust · C. Hot plasma · D. Dark energy
+### B37. The central black hole of the Milky Way has a mass of about:
 
-**42. A Chandra image pinpoints a new source. Which property would make gas bright there?**
+- A. 4 Suns
+- B. 400 Suns
+- C. 4 billion Suns
+- D. 4 million Suns
 
-A. Neutral hydrogen at rest · B. Large dust grains · C. Very low temperature · D. Very high temperature
+### B38. Which pictured elliptical galaxy is closer to type E0?
 
-**43. Order these colors from lowest to highest frequency.**
+![Original class figure: elliptical galaxy A on the left and galaxy B on the right.](focus-figures/print-remake-b-38.png)
 
-Arrange these · Yellow · Red · Violet · Blue
+Select the labeled target in the figure.
 
-**44. During solar hydrogen fusion, which quantity increases in the core over time?**
+### B39. Which feature is NOT typical of an elliptical galaxy?
 
-A. Hydrogen abundance · B. Iron abundance from silicon burning · C. Carbon abundance from triple-alpha · D. Helium abundance
+- A. Little organized rotation
+- B. Mostly old stars
+- C. Little gas and dust
+- D. Abundant ongoing star formation
 
-**45. Which change moves a star straight upward on an H–R diagram?**
+### B40. A galaxy is three times farther away. How does Hubble’s law compare its recession speed? Hint: v = H₀d.
 
-A. Increasing temperature at constant luminosity · B. Decreasing temperature at constant luminosity · C. Decreasing luminosity at constant temperature · D. Increasing luminosity at constant temperature
+- A. One third as fast
+- B. Three times as fast
+- C. Nine times as fast
+- D. The same speed
 
-**46. Match the physical setup to its spectrum.**
+### B41. What did Hubble’s Cepheid distance to Andromeda demonstrate?
 
-Word bank · Emission lines · Continuous spectrum · Absorption lines
+- A. Andromeda is inside the Solar System
+- B. Andromeda is a nearby open cluster
+- C. Andromeda is the center of the universe
+- D. Andromeda is a separate galaxy beyond the Milky Way
 
-- Hot dense source
-- Hot thin gas
-- Cool gas before a hot source
+### B42. Why is dark matter difficult to observe directly?
 
-**47. A cluster retains hot blue main-sequence stars. What does that imply about its age?**
+- A. It interacts very weakly with light
+- B. It is all inside the Sun
+- C. It is the same as dark nebulae
+- D. It has no gravity
 
-A. Equal to the Sun's age · B. Longer than all stellar lifetimes · C. Older than typical globular clusters · D. Shorter than those stars' lifetimes
+### B43. Which observations can reveal the mass of a galaxy cluster?
 
-**48. An energy packet changes direction again and again inside the Sun. Which transport process is this?**
+- A. The motions of its galaxies
+- B. Its hot X-ray gas
+- C. Gravitational lensing
+- D. All of the above
 
-A. Mass ejection · B. Gravitational settling · C. Convection · D. Radiative diffusion
+### B44. The large redshift of a quasar’s spectrum indicates that it is:
 
-**49. A cloud fragment contracts. What happens to its central temperature?**
+- A. Very distant
+- B. A nearby cloud of dust
+- C. A cool red dwarf
+- D. Inside the Solar System
 
-A. It rises · B. It falls · C. It stays constant
+### B45. Earth sees a blazar 900 million light-years away. Observers in nearby Andromeda would most likely see:
 
-**50. A flash repeats on an accreting neutron star. Which event best fits?**
+- A. A Seyfert II galaxy
+- B. A planetary nebula
+- C. A blazar too
+- D. A normal galaxy
 
-A. An X-ray burst · B. A planetary nebula · C. A Type Ia supernova · D. A classical nova
+### B46. Arrange these events from earliest to latest.
+
+Arrange this shuffled list:
+
+- The hot universe contains free electrons
+- Neutral atoms form and light travels freely
+- The Solar System forms
+- The first galaxies form
+
+### B47. A universe at the critical total density has which geometry?
+
+- A. Closed
+- B. Flat
+- C. Open
+
+### B48. Which observations provided evidence for accelerated cosmic expansion?
+
+- A. Distances to Type Ia supernovae
+- B. The solar sunspot cycle
+- C. The Moon’s phases
+- D. The temperature of sunspots
+
+### B49. Which Drake-equation factor is hardest to estimate?
+
+- A. The rate at which stars form
+- B. How long technological civilizations last
+- C. The fraction of stars with planets
+
+### B50. A spacecraft is one light-day away. How long does a radio message and immediate reply take? Hint: one light-day takes light one day.
+
+- A. One year
+- B. Twelve hours
+- C. Two days
+- D. One day
 
 ## Form C
 
-[Start this form in the lab](index.html#/topic/test/final-form-c)
+[Start this revised form](index.html#/topic/test/final-form-c)
 
-**1. Which product carries no electric charge out of the Sun's fusion reactions?**
+### C1. Two atoms have equal proton counts but different neutron counts. They are:
 
-A. Positrons · B. Protons · C. Neutrinos · D. Helium nuclei
+- A. Positrons
+- B. Identical nuclei
+- C. Isotopes of one element
+- D. Different elements
 
-**2. A cool dust cloud glows faintly while nearby stars shine visibly. Which band favors the dust?**
+### C2. A scientific theory becomes a scientific law after enough successful tests.
 
-A. Gamma ray · B. Infrared · C. X-ray · D. Ultraviolet
+- A. False
+- B. True
 
-**3. A cold globule blocks the light of background stars. What creates its dark silhouette?**
+### C3. What connects the stars drawn into a constellation?
 
-A. Dust extinction · B. Strong visible reflection · C. Thermal X-ray emission · D. Hydrogen line emission
+- A. Their orbit around one another
+- B. Their shared formation time
+- C. Their apparent pattern in Earth’s sky
+- D. Their common distance
 
-**4. Which observation does NOT chiefly trace the Sun's magnetic activity?**
+### C4. Rank all seven bands from highest to lowest photon energy.
 
-A. Sunspot groups · B. Routine photospheric granulation · C. Prominence loops · D. Coronal mass ejections
+Arrange this shuffled list:
 
-**5. Two Cepheids have equal periods. Which appears fainter in the absence of dust?**
+- Radio
+- X-rays
+- Infrared
+- Ultraviolet
+- Microwaves
+- Visible
+- Gamma rays
 
-A. Both must appear equally bright · B. The more distant Cepheid · C. The nearer Cepheid
+### C5. Which star has the shorter peak wavelength?
 
-**6. Solar wind particles entering Earth's upper atmosphere can trigger which display?**
+- A. Both must have the same peak
+- B. The cooler star
+- C. The hotter star
 
-A. Limb darkening · B. A lunar eclipse · C. Solar granulation · D. Aurora
+### C6. A surface emits sixteen times more energy per area after heating. By what factor did its temperature rise? Hint: F ∝ T⁴.
 
-**7. Why has light from some distant regions never reached us?**
+- A. 16
+- B. 4
+- C. 2
+- D. 8
 
-A. The universe has a finite age · B. All distant stars emit radio only · C. Light slows steadily in a vacuum · D. Every line of sight ends in dust
-
-**8. Star X has magnitude 1 and star Y has magnitude 4. Which sends more visible light to Earth?**
-
-A. Both send the same flux · B. Star X · C. Star Y
-
-**9. Order these products by when their central burning stages occur in a massive star.**
-
-Arrange these · Iron-group nuclei from silicon burning · Carbon from helium · Neon and magnesium from carbon burning · Helium from hydrogen
-
-**10. Which event marks a protostar becoming a main-sequence star?**
-
-A. The end of core helium fusion · B. Its first visible jet · C. Sustained core hydrogen fusion · D. The loss of a companion
-
-**11. A satellite spots the first high-energy flash of a gamma-ray burst. Which mission was designed for this?**
-
-A. GALEX · B. JWST · C. Hipparcos · D. Swift
-
-**12. A main-sequence star radiates much more energy per unit mass than the Sun. How does its lifetime compare?**
-
-A. Longer · B. Shorter · C. The same
-
-**13. What central feature distinguishes the two spiral branches of Hubble's tuning fork?**
-
-A. Direction of recession · B. Age of the universe · C. Presence of a bar · D. Presence of any stars
-
-**14. A red giant has an inert helium core. Where is its main hydrogen-burning region?**
-
-A. Throughout the envelope · B. At the photosphere · C. A shell around the core · D. Inside the inert core
-
-**15. Two atoms contain the same number of protons but different numbers of neutrons. What are they?**
-
-A. Different elements · B. An electron pair · C. Isotopes · D. Ions of opposite charge
-
-**16. A claimed pattern disappears in every independent observation. Which response follows the scientific method?**
-
-A. Ignore the new observations · B. Treat the pattern as a law · C. Reconsider the explanation · D. Count only the first report
-
-**17. What makes a distant Type Ia supernova useful in testing cosmic acceleration?**
-
-A. Its calibrated peak luminosity · B. Its host's spiral direction · C. Its pulsar period · D. Its angular size
-
-**18. A red supergiant outshines a hotter dwarf. Which difference explains how?**
-
-A. Much smaller radius · B. Much lower surface area · C. Much larger surface area · D. Much shorter peak wavelength
-
-**19. In a binary, one star's lines move redward as the other's move blueward. What is happening?**
-
-A. Their elements are changing · B. Both are cooling uniformly · C. Both are moving toward us · D. They orbit their common center
-
-**20. What will a Sun-like star's exposed core chiefly contain after helium burning?**
-
-A. Silicon and nickel · B. Hydrogen and iron · C. Carbon and oxygen · D. Helium and uranium
-
-**21. Which stellar pair has the greatest temperature difference by spectral class?**
-
-A. F and G · B. A and F · C. O and M · D. G and K
-
-**22. A star recedes to twice its distance. How does received flux change? Hint: F ∝ 1/d².**
-
-A. Stays constant · B. Rises fourfold · C. Falls to one half · D. Falls to one quarter
-
-**23. Which event destroys a white dwarf in a thermonuclear explosion?**
-
-A. Classical nova · B. Type Ia supernova · C. Neutron-star surface burst · D. Type II supernova
-
-**24. Which quantity does NOT enter Wien's relation between peak wavelength and temperature?**
-
-A. Luminosity · B. Peak wavelength · C. Surface temperature
-
-**25. What transports energy across the solar radiative zone between successive interactions?**
-
-A. Rising gas blobs · B. Dust grains · C. Photons · D. Sound waves only
-
-**26. Which strip contains a continuous source seen through cooler gas?**
+### C7. Which pictured strip is an absorption-line spectrum?
 
 ![Three spectra labeled A, B and C, ordered from shorter to longer wavelength.](focus-figures/spectra.jpg)
 
-A. Strip C · B. Strip A · C. Strip B
+- A. Strip B
+- B. Strip C
+- C. Strip A
 
-**27. Select a region containing stars hotter than the Sun but much less luminous.**
+### C8. Which band is NOT blocked by Earth’s atmosphere?
 
-![Hertzsprung–Russell diagram with temperature and luminosity axes.](focus-figures/print-hr-white.jpg)
+- A. Radio waves
+- B. Gamma rays
+- C. X-rays
 
-**28. Arrange these observing bands from shortest to longest wavelength.**
+### C9. A spectral line appears at a longer wavelength than its laboratory value. The star is moving:
 
-Arrange these · Ultraviolet · Visible · Microwaves · Gamma rays
+- A. Toward Earth
+- B. Only across the sky
+- C. Away from Earth
 
-**29. The angular shift was measured from January to July. What length separates Earth's observing positions?**
+### C10. Why do solar neutrinos reach us more promptly than energy carried through the Sun by photons?
 
-A. Two astronomical units · B. One astronomical unit · C. One parsec · D. Two parsecs
+- A. Neutrinos pass through solar matter with very few interactions, while photons repeatedly interact and change direction
+- B. Neutrinos travel faster than light
+- C. Photons cannot leave any star
+- D. Neutrinos are made at the photosphere
 
-**30. Why does the visible limb of the Sun look dimmer than its center?**
+### C11. About how many neutrinos does the Sun’s fusion produce each second?
 
-A. We see deeper along the limb · B. We see cooler higher gas · C. We see hotter deeper gas · D. We see the core at disk center
+- A. 10³⁸
+- B. 100
+- C. 1
+- D. 10
 
-**31. Select the region well above the disk where an old globular cluster could orbit.**
+### C12. Click the zone immediately outside the core where energy travels by radiative diffusion.
 
-![Edge-on galaxy showing a thin disk, central bulge, and surrounding halo.](focus-figures/print-galaxy-edge.jpg)
+![A cross-section of the Sun with four lettered pointer lines ending in different layers.](focus-figures/print-remake-c-12.png)
 
-**32. Where does transferred gas usually collect before falling onto a compact companion?**
+Select the labeled target in the figure.
 
-A. Accretion disk · B. Convection zone · C. Magnetic pole cap only · D. Dark halo
+### C13. Why are the centers of solar granules brighter than their edges?
 
-**33. Select Betelgeuse, the red star on Orion's shoulder.**
+- A. Hot gas rises in the centers, while cooler gas sinks along the edges
+- B. Dust darkens every edge
+- C. The centers are holes into the core
+- D. The centers contain more planets
 
-![The Orion star field, including both shoulders, the belt and the feet.](focus-figures/print-orion.jpg)
+### C14. The number of sunspots rises and falls over a cycle of about:
 
-**34. Two entangled particles are measured far apart. What relationship can their results show?**
+- A. Eleven years
+- B. One day
+- C. One million years
+- D. One year
 
-A. Independent random results · B. Correlated results · C. A delay set by light travel · D. A controllable instant message
+### C15. As a blackbody becomes hotter, its emitted energy per area increases:
 
-**35. Which pair of observing bands can reach ground-based telescopes?**
+- A. At no wavelength
+- B. Only at the old peak wavelength
+- C. At every wavelength
+- D. Only at visible wavelengths
 
-A. Gamma ray and ultraviolet · B. X-ray and extreme ultraviolet · C. X-ray and gamma ray · D. Visible and radio
+### C16. Which is NOT part of the Sun’s atmosphere?
 
-**36. Why did early star-count maps place the Sun near the apparent center?**
+- A. Radiative zone
+- B. Photosphere
+- C. Chromosphere
+- D. Corona
 
-A. All stars circle the Sun · B. The Sun lies inside the nucleus · C. Old stars emit no visible light · D. Dust restricted the visible sample
+### C17. What helps twist and stretch the Sun’s magnetic field?
 
-**37. Why can a star cluster test stellar evolution better than unrelated field stars?**
+- A. The absence of convection
+- B. Different rotation speeds at different latitudes
+- C. The Sun having no charged particles
+- D. All latitudes rotating at exactly the same rate
 
-A. Its stars all spin equally fast · B. Its stars formed together · C. Its stars all have one mass · D. Its stars all have one color
+### C18. A star’s annual parallax is 0.05 arcsecond. How far away is it? Hint: d = 1/p, in parsecs.
 
-**38. Which observation favors nearly flat large-scale space?**
+- A. 50 parsecs
+- B. 5 parsecs
+- C. 200 parsecs
+- D. 20 parsecs
 
-A. The ellipticity of a galaxy · B. The Milky Way's disk shape · C. CMB fluctuation sizes · D. The tilt of nearby spirals
+### C19. Star A has absolute magnitude −1 and star B has +4. Which is intrinsically brighter?
 
-**39. Why could a bright quasar hide the starlight of its host?**
+- A. Star B
+- B. Star A
+- C. They have equal luminosity
 
-A. The host's light arrives much later · B. The nucleus outshines the host · C. The host has no stars · D. The host has a larger redshift
+### C20. Find the star whose temperature is 4000 K and luminosity is 1000 Suns.
 
-**40. The small central spiral in the Galactic radio map traces what kind of structure?**
+![H–R diagram with numbered temperature and luminosity axes and four labeled stars.](focus-figures/print-remake-c-20.png)
 
-A. An expanding supernova shell · B. A chain of distant galaxies · C. Rotating gas near the nucleus · D. The Sun's orbit in the disk
+Select the labeled target in the figure.
 
-**41. The spectrum of a distant galaxy shifts uniformly to longer wavelengths. What is measured directly?**
+### C21. A star at 3000 K shines with 1000 solar luminosities. Which category fits?
 
-A. Redshift · B. Stellar age · C. Absolute luminosity · D. Dark matter fraction
+- A. Cool main-sequence dwarf
+- B. Hot blue dwarf
+- C. Red giant
+- D. White dwarf
 
-**42. Order these spatial geometries from lowest to highest total density.**
+### C22. Arrange stars A, B and C from the smallest radius to the largest.
 
-Arrange these · Closed · Open · Flat
+![H–R diagram showing three stars on numbered temperature and luminosity axes.](focus-figures/hr-radii-c.svg)
 
-**43. A neutron star can deflect light from a background star passing close to it.**
+Arrange this shuffled list:
 
-A. True · B. False
+- A
+- C
+- B
 
-**44. Which claim about the tuning fork is NOT supported by the diagram?**
+### C23. Which pair lists the hottest and coolest main spectral classes?
 
-A. Ellipticals evolve along it into spirals · B. It groups galaxies by shape · C. It organizes elliptical shapes · D. It distinguishes barred spirals
+- A. B and G
+- B. O and M
+- C. A and F
+- D. G and K
 
-**45. Rank these destinations by radio travel time from Earth, shortest first.**
+### C24. Before hydrogen fusion begins, what heats a protostar’s interior?
 
-Arrange these · Proxima Centauri · The Moon · The Galactic center · Voyager 1
+- A. Gravitational contraction
+- B. Core helium burning
+- C. Radioactive iron decay
+- D. Chemical burning
 
-**46. Select the blue region where dust redirects light from nearby stars.**
+### C25. Small dense dark clouds that can form stars are called:
 
-![A nebular field with pink gas, dark lanes and a blue reflection region.](focus-figures/print-neb-blue.jpg)
+- A. Planetary nebulae
+- B. White dwarfs
+- C. Radio lobes
+- D. Bok globules
 
-**47. Trace solar energy outward through these layers.**
+### C26. A star has 8 solar masses and 8000 solar luminosities. How long does it live relative to the Sun? Hint: t = M/L.
 
-Arrange these · Radiative zone · Photosphere · Core · Convective zone
+- A. One thousandth as long
+- B. One eighth as long
+- C. One hundredth as long
+- D. One thousand times as long
 
-**48. Select a mass peak displaced from the colliding hot gas in this cluster model.**
+### C27. Arrange the reactions from greatest to least temperature sensitivity.
 
-![Cluster collision model with lensing mass in blue and hot gas in coral.](focus-figures/print-cluster-mass.jpg)
+Arrange this shuffled list:
 
-**49. What can radio lobes reveal about an active galaxy's past?**
+- Proton–proton chain
+- Silicon burning
+- CNO cycle
+- Triple-alpha
 
-A. The distribution of its cold dust · B. The age of its globular clusters · C. The direction of its jets · D. The orbital speed of its stars
+### C28. Match each stellar stage with its principal energy source.
 
-**50. Which proposed dark matter candidate is an ordinary compact object?**
+Match each item to one choice:
 
-A. An axion · B. A WIMP · C. A neutrino · D. A faint brown dwarf
+- Protostar
+- Main sequence
+- Red giant branch
+- Horizontal branch
+- Asymptotic giant branch
+- White dwarf
+
+- A. Hydrogen and helium fusion in shells
+- B. Helium fusion in the core
+- C. Hydrogen fusion in a shell
+- D. Release of stored heat as it cools
+- E. Hydrogen fusion in the core
+- F. Gravitational contraction
+
+### C29. Which of the four marked clusters has the youngest stars?
+
+![Color–magnitude diagram with named clusters and main-sequence turnoffs.](focus-figures/print-remake-c-29.png)
+
+Select the labeled target in the figure.
+
+### C30. Why can a low-mass red star live longer than the Sun?
+
+- A. It never produces light
+- B. Its core fuses iron
+- C. It consumes its smaller fuel supply much more slowly
+- D. It contains more fuel than every massive star
+
+### C31. The maximum mass of a white dwarf is approximately:
+
+- A. 100 solar masses
+- B. 1.4 solar masses
+- C. 10 solar masses
+- D. 0.08 solar mass
+
+### C32. Which objects can gravitationally deflect light?
+
+- A. The Sun
+- B. A neutron star
+- C. A galaxy cluster
+- D. All of the above
+
+### C33. Which detection supported core collapse in SN 1987A?
+
+- A. A drop in Earth’s temperature
+- B. A new sunspot cycle
+- C. A burst of neutrinos
+- D. A planetary transit
+
+### C34. Hydrogen ignites on the surface of an accreting white dwarf. Which event results?
+
+- A. A planetary nebula
+- B. A classical nova
+- C. A Type II supernova
+- D. A neutron-star X-ray burst
+
+### C35. Which light best reveals stars behind dust in the Galactic plane?
+
+- A. Near infrared
+- B. Ultraviolet
+- C. Blue visible light
+- D. Violet visible light
+
+### C36. The 21-centimeter radio line is used to map:
+
+- A. Solar neutrinos
+- B. Dark energy
+- C. Only hot helium cores
+- D. Neutral hydrogen gas
+
+### C37. Why do fast stellar orbits near Sagittarius A* indicate a massive central object?
+
+- A. Fast motion means gravity is absent
+- B. The stars must be orbiting Earth
+- C. Only dust can accelerate stars
+- D. Strong gravity is needed to hold the rapidly orbiting stars near the center
+
+### C38. Select the barred spiral galaxy with loosely wound arms, type SBc.
+
+![Original classwork figure: galaxy A on the left and galaxy B on the right.](focus-figures/print-remake-c-38.png)
+
+Select the labeled target in the figure.
+
+### C39. Which features are common in spiral galaxies?
+
+- A. A rotating disk
+- B. Gas and dust
+- C. Ongoing star formation
+- D. All of the above
+
+### C40. Put these distance-ladder methods in calibration order, starting nearest.
+
+Arrange this shuffled list:
+
+- Spectroscopic parallax
+- Type Ia supernovae
+- Annual parallax
+- Cepheid variables
+
+### C41. A galaxy recedes at 14,400 km/s. How far away is it? Hint: v = H₀d; H₀ = 72 km/s/Mpc.
+
+- A. 20 Mpc
+- B. 200 Mpc
+- C. 14,400 Mpc
+- D. 2000 Mpc
+
+### C42. Which is NOT a candidate for the unseen dark matter?
+
+- A. An axion
+- B. An ordinary dark nebula
+- C. A faint brown dwarf
+- D. A white dwarf
+
+### C43. An active nucleus is viewed edge-on through its torus. Which type is expected?
+
+- A. An open cluster
+- B. A face-on Seyfert I
+- C. A blazar
+- D. A Seyfert II galaxy
+
+### C44. Why can we not see light from before the universe became transparent?
+
+- A. Free electrons repeatedly scattered the light in the early hot plasma
+- B. All stars were behind the Milky Way
+- C. No matter existed anywhere
+- D. Light traveled infinitely slowly
+
+### C45. Which geometry corresponds to a density below the critical value?
+
+- A. Flat
+- B. Open
+- C. Closed
+
+### C46. The universe is approximately how old?
+
+- A. 380,000 years
+- B. 13.8 billion years
+- C. 4.6 billion years
+- D. 13.8 million years
+
+### C47. Why does the night sky not contain starlight in every direction?
+
+- A. The universe contains no stars beyond the Milky Way
+- B. Every galaxy is hidden by nearby dust
+- C. The universe has a finite age, so light from sufficiently distant regions has not had time to reach us
+- D. All distant stars are cold
+
+### C48. In the Drake equation, longer broadcasting lifetimes would produce:
+
+- A. Fewer communicating civilizations
+- B. No change in the expected number
+- C. More communicating civilizations at one time
+
+### C49. What can entanglement produce between distant particles?
+
+- A. A shared electric charge of zero in every case
+- B. Correlated measurement outcomes
+- C. A physical wire between them
+- D. Controllable messages faster than light
+
+### C50. What is Fermi’s paradox?
+
+- A. The Sun has no hydrogen
+- B. All galaxies are younger than Earth
+- C. Many potentially habitable worlds exist, yet we have found no evidence of other civilizations
+- D. Radio waves cannot cross space
 
 ## Answer keys
 
 ### Form A answers
 
-1. **The cluster's gravity**. Gravitational lensing traces the intervening mass.
-2. **Young Population I stars**. The arms contain gas and ongoing star formation.
-3. **Infrared dust → JWST, Ultraviolet stars → GALEX, X-ray gas → Chandra, Gamma-ray bursts → Swift**. Each instrument detects the band emitted by the specified source.
-4. **Andromeda lies beyond the Milky Way**. The measured distance places Andromeda outside our Galaxy.
-5. **Sputnik launches → Humans land on the Moon → Voyager 1 launches → James Webb launches**. The milestones occurred in 1957, 1969, 1977 and 2021.
-6. **Cold dense cloud core**. High density strengthens gravity and low temperature reduces thermal support.
-7. **True**. New observations can reveal a limit of a previously successful model.
-8. **It sinks**. Gas cools near the surface and sinks in the darker lanes.
-9. **An accretion disk**. Gravitational energy is released by accretion near a supermassive black hole.
-10. **Infrared image**. Infrared light passes through the surrounding dust more easily.
-11. **Bright hydrogen lines**. Excited atoms emit at specific wavelengths.
-12. **Neutrino**. Most of the collapse energy escaped in neutrinos.
-13. **X-ray survey of remnants**. Earth's atmosphere absorbs incoming X-rays.
-14. **Approach toward Earth**. Approach shortens the observed wavelength.
-15. **Small radius**. A small emitting area can keep a hot star faint.
-16. **Protons**. The proton count identifies the element even when an atom gains or loses electrons.
-17. **It cooled**. A cooler surface has a longer peak wavelength.
-18. **Electrons scatter light in an opaque universe → Neutral atoms form and light travels freely → The first galaxies form → The solar system forms**. Last scattering precedes galaxies, which formed before the solar system.
-19. **Direction in the sky**. The map records directions as seen from Earth.
-20. **D**. Temperature decreases to the right and luminosity decreases downward.
-21. **They escape with little interaction**. Light energy diffuses outward through countless interactions. Most neutrinos escape directly.
-22. **Greater apparent flux**. Equal light output spreads over a smaller area at the nearer observer.
-23. **Its spectral line shift**. The displacement of spectral lines measures motion along the line of sight.
-24. **Core hydrogen runs out → A hydrogen-burning shell forms → Core helium burning starts → The envelope is lost**. A Sun-like star leaves the main sequence, burns hydrogen in a shell, ignites helium and eventually sheds its envelope.
-25. **C**. The radiative zone surrounds the energy-producing core.
-26. **Distance from Earth**. The diagram compares intrinsic brightness and temperature.
-27. **0.025 arcsecond**. The reciprocal of forty is 0.025.
-28. **E7**. Larger E numbers correspond to greater apparent elongation.
-29. **Momentum transferred by light**. Light carries momentum that can be transferred to the sail.
-30. **Sunspots on the disk**. Sunspots become more numerous during the active part of the cycle.
-31. **Material enriched by helium fusion**. Helium burning produced carbon that was carried out in the envelope.
-32. **Expansion of space**. Expansion lengthens the wavelengths of freely traveling photons.
-33. **Proton–proton chain**. The pp chain has the weakest temperature dependence of these choices.
-34. **Main-sequence turnoff**. The turnoff tracks which stellar masses still burn hydrogen in their cores.
-35. **C**. The bright elongated structure runs through the center before joining the curved arm.
-36. **A prominence**. Magnetic fields guide gas in a prominence.
-37. **Contraction**. Gravity pulls material inward when the outward pressure gradient becomes too small.
-38. **On a white dwarf's surface**. Transferred hydrogen accumulates on the white dwarf and ignites at its surface.
-39. **C**. The observed outer speeds stay high where the visible-matter prediction falls.
-40. **Flat**. The critical density marks the flat case in the course's geometry comparison.
-41. **The Galactic nucleus**. The orbit constrains the mass inside it.
-42. **Rotation of the remnant**. A pulsar's beam turns with its neutron star.
-43. **The color of one foreground star**. The foreground star's color measures the star's own properties.
-44. **It is released as energy**. The products carry energy corresponding to the mass difference.
-45. **X-ray**. Shock-heated gas emits X-rays, while the optical picture can emphasize filaments.
-46. **Strip B**. The middle strip has bright lines on a dark background.
-47. **Dust in the disk**. Dust blocked the light from more distant disk stars.
-48. **One quarter**. Two divided by eight is one quarter of the solar lifetime.
-49. **F**. The temperature sequence is O, B, A, F, G, K, M.
-50. **Infrared → Red light → Violet light → Ultraviolet**. Photon energy rises as wavelength decreases.
+1. **Proton.** The number of protons is the atomic number. (Lecture 3, p. 7)
+
+2. **Revise the theory to explain the new evidence.** Scientific explanations can be revised when reliable new evidence disagrees with their predictions. (Lectures 1–2, scientific method)
+
+3. **B.** Sirius is the bright star below and to the left of Orion in this field. (Lecture 3, star identification)
+
+4. **Radio → Microwaves → Infrared → Visible → Ultraviolet → X-rays → Gamma rays.** Frequency increases from radio to gamma rays; wavelength decreases in the same direction. (Lecture 4, electromagnetic spectrum)
+
+5. **Hotter.** Wien’s law relates a shorter peak wavelength to a higher surface temperature. (Lecture 5, pp. 16–22)
+
+6. **Sixteen times as much.** 2⁴ = 16, so each unit of surface area emits sixteen times as much energy. (Lecture 6, pp. 4–6)
+
+7. **Wien’s law → Temperature and peak wavelength; Stefan–Boltzmann law → Temperature and total emitted energy per area; Kirchhoff’s first law → Hot dense matter produces a continuous spectrum; Kirchhoff’s second law → Hot thin gas produces emission lines; Kirchhoff’s third law → Cool gas in front of a hot source produces absorption lines.** Wien locates the thermal peak; Stefan–Boltzmann gives total surface emission. Kirchhoff’s laws describe continuous, emission-line and absorption-line spectra. (Lectures 5–6, thermal radiation and spectral laws)
+
+8. **X-ray telescope.** Earth’s atmosphere absorbs X-rays, so an X-ray telescope must be placed above it. (Lecture 7, pp. 8–10)
+
+9. **Blueshifted.** Motion toward us shifts spectral lines toward shorter, bluer wavelengths. (Lecture 8, pp. 5–15)
+
+10. **Helium.** Hydrogen fusion converts hydrogen nuclei into helium nuclei. (Lecture 9, pp. 6–14)
+
+11. **Some mass is converted into energy during fusion.** The mass difference is released as energy, following E = mc². (Lecture 9, pp. 6–14)
+
+12. **They repeatedly interact with matter and change direction before reaching the surface.** Repeated interactions make the outward journey a random walk, even though light travels rapidly between interactions. (Lecture 10, pp. 5–8)
+
+13. **Rising hot gas.** Hot gas rises at the bright centers; cooler gas sinks along the darker edges. (Lecture 10, pp. 13–20)
+
+14. **False.** The corona is much hotter than the photosphere. (Lecture 11, solar atmosphere)
+
+15. **Conduction.** The major interior transport processes are radiative diffusion and convection. (Lecture 10, solar energy transport)
+
+16. **Gravitational waves.** Gravitational waves are disturbances of spacetime, not electromagnetic waves. (Lecture 4, electromagnetic spectrum)
+
+17. **Electron.** The chain produces helium, positrons, neutrinos and energy; an electron is not one of its listed products. (Lecture 9, proton–proton chain)
+
+18. **A is twice as far away.** Distance and parallax are inversely related: half the angle means twice the distance. (Lecture 13, pp. 13–16)
+
+19. **10 parsecs.** Absolute magnitude places the star at a standard distance of 10 parsecs. (Lecture 14, pp. 9–15)
+
+20. **C.** Star C lies at 15,000 K on the horizontal axis and 0.01 solar luminosity on the vertical axis. (Lecture 16, pp. 11–14)
+
+21. **White dwarf.** A hot but very faint star lies in the white-dwarf region of the H–R diagram. (Lecture 16, pp. 11–14)
+
+22. **A → C → B.** The stars have equal luminosity. The hotter star needs less surface area: A is smallest, then C, then B. (Lecture 16, pp. 13–14)
+
+23. **C.** The blue region reflects and scatters light from nearby stars. (Lecture 18, p. 14)
+
+24. **All of the above.** Each event can compress gas, helping gravity start the collapse that forms stars. (Lecture 19, star-formation triggers)
+
+25. **Main sequence.** Most stars spend most of their lives on the main sequence, which contains about 90% of stars. (Lecture 16, main-sequence population)
+
+26. **One tenth.** 4/40 = 1/10 of the Sun’s main-sequence lifetime. (Lecture 19, pp. 15–19)
+
+27. **Proton–proton chain → CNO cycle → Triple-alpha → Silicon burning.** The four-reaction order is pp, CNO, triple-alpha, then silicon burning. (Returned Exam 2, Q14; Lecture 20, pp. 10–16)
+
+28. **T Tauri star → Main sequence → Red giant branch → Horizontal branch → Asymptotic giant branch → Planetary nebula → White dwarf.** A Sun-like star forms, burns hydrogen on the main sequence, passes through red-giant, horizontal-branch and AGB stages, sheds a planetary nebula and leaves a white dwarf. (Lecture 22, pp. 7–23)
+
+29. **B.** M67 has the lowest open-cluster main-sequence turnoff in this plot. M3 is a globular cluster. (Lecture 21, p. 10)
+
+30. **Globular clusters.** Globular clusters generally contain older stars than open clusters. (Lecture 21, pp. 19–22)
+
+31. **Its magnetic beam sweeps past Earth because its magnetic and rotation axes point in different directions.** The misaligned magnetic beam acts like a lighthouse as the neutron star rotates. (Lecture 25, pp. 13–26)
+
+32. **Supernova explosions.** Elements heavier than iron are produced in supernova explosions. (Lecture 23, pp. 17–20)
+
+33. **All of the above.** Gravity from all three types curves spacetime and bends passing light. (Lecture 26, pp. 6–9)
+
+34. **A 40-solar-mass star.** The most massive progenitor in this list is the likely black-hole progenitor. (Lecture 23, pp. 18–20)
+
+35. **Dust hid distant stars, leaving only our local neighborhood visible.** Dust blocked distant stars in the disk, so the visible sample was centered on our own neighborhood. (Lecture 31, pp. 10–11)
+
+36. **The disk.** The disk contains gas, active star formation and young Population I stars. (Lecture 32, pp. 9–10)
+
+37. **By measuring nearby stellar orbits and calculating the mass needed to produce those motions.** The motions of stars orbiting the Galactic center reveal its central mass. (Lecture 33, pp. 10,25)
+
+38. **E7.** Increasing E number indicates a more elongated projected elliptical shape; E7 is the largest listed number. (Lecture 33, pp. 16–18)
+
+39. **Galaxy shapes.** The tuning fork sorts galaxy shapes; it is not an evolutionary path from ellipticals to spirals. (Lecture 33, pp. 16–19)
+
+40. **100 Mpc.** d = v/H₀ = 7200/72 = 100 Mpc. (Lecture 34, p. 28)
+
+41. **Luminosity.** The period–luminosity relation provides the Cepheid’s luminosity for distance measurements. (Lecture 34, pp. 17–18)
+
+42. **More mass than the visible matter accounts for.** The outer orbital speeds require additional gravitating mass beyond the visible stars and gas. (Lecture 35, pp. 9–15)
+
+43. **Gravitational lensing.** Gravitational lensing maps the mass; X-rays locate the hot gas. (Lecture 35, p. 14)
+
+44. **Matter falling toward a supermassive black hole.** Accretion onto the central supermassive black hole releases the energy that powers the quasar. (Lecture 36, p. 14)
+
+45. **Blazar.** A blazar is an active nucleus viewed nearly along its jet. (Lecture 36, pp. 20–23)
+
+46. **The early hot universe.** The CMB is radiation from the early universe, stretched to microwave wavelengths as space expanded. (Lecture 37, pp. 10–12)
+
+47. **Dark energy.** Dark energy is associated with the acceleration of cosmic expansion. (Lecture 37, pp. 20–21)
+
+48. **50 km/s/Mpc.** A smaller Hubble constant gives a larger inverse and therefore an older estimated age. (Lecture 37, pp. 26,31)
+
+49. **Voyager 1.** Voyager 1 is the farthest human-made spacecraft in the lecture. (Lecture 38, pp. 21,31)
+
+50. **The particles share a quantum state, so their measured outcomes are correlated even when they are far apart.** Entangled particles have correlated outcomes. Entanglement does not provide faster-than-light messaging. (Lecture 38, pp. 13,31)
 
 ### Form B answers
 
-1. **An observed spectrum**. A measurement can distinguish predictions.
-2. **Space became transparent to light**. Removing most free electrons allowed photons to travel freely.
-3. **Dark matter interacts weakly with light**. Its gravitational effects are much easier to measure than its light.
-4. **Across the line of sight**. Only the radial component contributes to the shift.
-5. **Globular clusters**. Shapley mapped the distribution of globular clusters using their distances.
-6. **Electrical repulsion**. The two positive charges repel each other. High temperature increases collision energies.
-7. **B**. Cooler gas sinks along the narrow dark boundaries between brighter granules.
-8. **Star P**. For the same baseline a smaller angular displacement indicates greater distance.
-9. **The viewing direction**. A new viewpoint changes how stars at different distances line up.
-10. **Large spectral redshift**. Identifying strongly shifted spectral lines gives the quasar's redshift.
-11. **True**. Spreading the same light over a larger area reduces its apparent brightness.
-12. **A difference in gravitational pull**. The near and far sides feel different accelerations.
-13. **An O star**. Massive O stars have especially high luminosity relative to their mass.
-14. **An apparent outward weight**. Rotation presses occupants against the outer wall, providing artificial gravity.
-15. **The Sun's eleven-year activity cycle**. Solar activity follows the Sun's magnetic cycle.
-16. **Carbon**. The triple-alpha reaction combines helium nuclei into carbon.
-17. **Equally bright**. Absolute magnitude is the apparent magnitude at ten parsecs.
-18. **Equatorial spots lap high-latitude spots**. Different latitudes rotate at different angular speeds.
-19. **Iron-core collapse in a single star**. A massive single star can build an iron core and collapse. The other events listed need material from a companion.
-20. **Neutral Galactic gas**. Neutral atomic hydrogen traces gas in the disk at radio wavelengths.
-21. **Sagittarius A***. The orbits surround the compact central source Sagittarius A*.
-22. **Longer broadcasting lifetimes**. Longer lifetimes let more communicating civilizations overlap in time.
-23. **Annual parallax → Calibration of nearby Cepheids → Cepheids in other galaxies → Type Ia supernovae in distant galaxies**. Each calibrated rung extends the distance scale to more distant objects.
-24. **Microwave afterglow → Hot early universe, Distant Type Ia brightness → Accelerating expansion, Galaxy recession trend → Expanding universe**. The observations test different parts of cosmic history.
-25. **Four years**. A light-year is the distance light travels in one year.
-26. **Twice as fast**. Hubble's relation is linear.
-27. **Contracting protostar → Hydrogen-fusing core → Helium-fusing core → Cooling carbon–oxygen remnant**. Contraction precedes fusion. Helium burning follows hydrogen burning and leaves a white dwarf.
-28. **Less water vapor above it**. Water vapor absorbs infrared light. A high flight reduces that absorption.
-29. **A sunspot**. Sunspots are cooler than the surrounding surface and therefore look dark.
-30. **C**. Jets carry energy away from the compact nucleus into the outer lobes.
-31. **A passing supernova shock**. A shock can compress the cloud until gravity wins.
-32. **A jet striking nearby gas**. A young star's outflow shocks surrounding material.
-33. **A ring of star formation**. The passage sends a disturbance outward that can trigger a ring of new stars.
-34. **Neutrino**. A neutrino is a particle distinct from electromagnetic radiation.
-35. **Chromosphere**. The chromosphere lies above the photosphere and beneath the extended corona.
-36. **A smooth oval without arms**. Ellipticals have smooth projected light profiles with no spiral arms.
-37. **Type II**. Type II supernova spectra contain hydrogen.
-38. **B**. The dark lane blocks background light within the same nebular field.
-39. **It halves**. Peak wavelength is inversely proportional to temperature.
-40. **A binary's size and period**. Newton's form of Kepler's law relates orbital size and period to total mass.
-41. **Hot plasma**. Colliding cluster gas heats and emits X-rays.
-42. **Very high temperature**. Chandra detects X-rays from very hot gas.
-43. **Red → Yellow → Blue → Violet**. Frequency increases from red toward violet.
-44. **Helium abundance**. Fusion converts hydrogen into helium.
-45. **Increasing luminosity at constant temperature**. Upward is more luminous, and the horizontal coordinate stays fixed.
-46. **Hot dense source → Continuous spectrum, Hot thin gas → Emission lines, Cool gas before a hot source → Absorption lines**. Dense matter gives a continuum. Thin gas emits lines, and cooler foreground gas absorbs them.
-47. **Shorter than those stars' lifetimes**. Massive hot members would already have left the main sequence in an old cluster.
-48. **Radiative diffusion**. Repeated interactions make the energy follow a random walk through the radiative interior.
-49. **It rises**. Gravitational contraction converts energy into heat.
-50. **An X-ray burst**. Accreted material can burn explosively on the neutron star's surface.
+1. **Its number of protons.** Losing an electron changes charge but does not change the nucleus or the number of protons. (Lecture 3, p. 7)
+
+2. **A repeated observation that checks its prediction.** Scientific explanations are tested by observations and experiments that check their predictions. (Lectures 1–2, scientific method)
+
+3. **False.** A constellation is a pattern seen from Earth; its stars can be at very different distances. (Lecture 3, constellations)
+
+4. **Gamma rays → X-rays → Ultraviolet → Visible → Infrared → Microwaves → Radio.** Gamma rays have the shortest wavelengths; radio waves have the longest. (Lecture 4, electromagnetic spectrum)
+
+5. **Violet.** Higher frequency means higher photon energy; violet has the highest frequency among these colors. (Lecture 4, visible-light frequencies)
+
+6. **It falls to one sixteenth.** (1/2)⁴ = 1/16 of the original emission per unit surface area. (Lecture 6, pp. 4–6)
+
+7. **Chandra → X-rays; GALEX → Ultraviolet; James Webb → Infrared; Swift burst detector → Gamma rays.** Chandra observes X-rays, GALEX ultraviolet, Webb infrared, and Swift detects gamma-ray bursts. (Lecture 7, pp. 14–21)
+
+8. **Visible light and radio.** The atmosphere transmits visible light and radio waves through major observing windows. (Lecture 7, pp. 8–10)
+
+9. **No shift.** Sideways motion has no toward-or-away component and produces no ordinary radial Doppler shift. (Lecture 8, pp. 5–15)
+
+10. **Hydrogen fusion into helium.** Hydrogen fusion in the core releases energy as hydrogen is converted into helium. (Lecture 9, pp. 6–14)
+
+11. **All of the above.** The proton–proton chain produces helium, positrons, neutrinos and released energy. (Lecture 9, proton–proton chain)
+
+12. **Convection.** Circulating gas carries energy through the convection zone in the outer interior. (Lecture 10, solar energy transport)
+
+13. **B.** The dark edges of granules contain cooler gas sinking back into the Sun. (Lecture 10, pp. 13–20)
+
+14. **The chromosphere.** The chromosphere lies above the photosphere; the corona extends farther outward. (Lecture 11, solar atmosphere)
+
+15. **Equatorial sunspots move around faster than high-latitude sunspots.** Solar rotation is faster near the equator than near the poles. (Lecture 12, pp. 12–21)
+
+16. **Ordinary granulation.** Granulation is the visible pattern of convection; sunspots, prominences and flares are magnetic phenomena. (Lectures 10–12, granulation and activity)
+
+17. **Absorption lines.** The cooler foreground gas absorbs particular wavelengths from the continuous source. (Lecture 6, pp. 11–16)
+
+18. **Star A.** Smaller, more negative apparent magnitudes indicate brighter-looking objects. (Lecture 14, magnitude scale)
+
+19. **B.** The temperature sequence is O, B, A, F, G, K, M. O is absent, so B is hottest here. (Lecture 15, spectral classes)
+
+20. **D.** Star D is at 6000 K and luminosity 1 in solar units. (Lecture 16, pp. 11–14)
+
+21. **Main sequence.** A star with approximately the Sun’s temperature and luminosity lies on the main sequence. (Lecture 16, H–R diagram)
+
+22. **A → B → C.** All three stars have the same temperature. Greater luminosity requires greater surface area, so A is largest and C is smallest. (Lecture 16, pp. 13–14)
+
+23. **B.** Opaque dust in the dark lane blocks the visible light behind it. (Lecture 18, p. 14)
+
+24. **Cold and dense.** Cold, dense gas has weaker pressure support and stronger gravitational attraction, favoring collapse. (Lecture 18, pp. 12–13)
+
+25. **Their stronger gravity produces faster nuclear burning, so their greater luminosity uses the fuel much more rapidly.** Their much faster fuel consumption outweighs the extra fuel supplied by their greater mass. (Lecture 19, pp. 15–19)
+
+26. **1/100.** 6/600 = 1/100 of the Sun’s main-sequence lifetime. (Lecture 19, pp. 15–19)
+
+27. **In a shell around the core.** Hydrogen burns in a shell around the inert helium core on the red giant branch. (Lecture 20, pp. 17–25)
+
+28. **T Tauri pre-main-sequence star → Hydrogen-burning main sequence → Hydrogen-shell red giant branch → Core-helium horizontal branch → Asymptotic giant branch → Ejected planetary nebula → Cooling white dwarf.** The horizontal branch follows the red giant branch and precedes the AGB. Envelope ejection leaves a white dwarf. (Lecture 22, pp. 7–23)
+
+29. **10%.** The remaining fraction is 100% − 90% = 10%. (Lecture 16, main-sequence population)
+
+30. **M67.** M67 has the lowest turnoff among the listed open clusters. M3 is a globular cluster. (Lecture 21, p. 10)
+
+31. **Electron degeneracy pressure.** White dwarfs are supported by electron degeneracy pressure. (Lecture 25, pp. 8–10)
+
+32. **Type II.** Type II supernova spectra contain hydrogen lines. (Lecture 24, pp. 29–37)
+
+33. **Rotation period.** The beam returns as the neutron star rotates, so the pulse interval traces rotation. (Lecture 25, pp. 13–26)
+
+34. **Iron-core collapse in a single massive star.** A single massive star can undergo iron-core collapse; the other listed events involve transferred material. (Lectures 27–28, interacting binaries)
+
+35. **Globular clusters.** Globular clusters lie above and below the dusty disk and revealed a distribution centered away from the Sun. (Lecture 32, p. 30)
+
+36. **The disk contains young massive stars that live briefly before exploding.** Short-lived massive stars are associated with the young, star-forming disk population. (Lecture 32, pp. 9–10)
+
+37. **4 million Suns.** The lecture gives a mass of about four million solar masses for Sagittarius A*. (Lecture 33, pp. 8–10)
+
+38. **B.** Galaxy B looks more nearly circular; galaxy A is the more elongated E7 example. (Lecture 33, p. 24)
+
+39. **Abundant ongoing star formation.** Ellipticals generally have little gas and dust and no active star formation in this course classification. (Lecture 33, pp. 17–19)
+
+40. **Three times as fast.** Recession speed is proportional to distance, so tripling distance triples the speed. (Lecture 34, p. 22)
+
+41. **Andromeda is a separate galaxy beyond the Milky Way.** Its large measured distance established that Andromeda is a galaxy beyond the Milky Way. (Lecture 34, pp. 15–18)
+
+42. **It interacts very weakly with light.** Dark matter is detected mainly through gravitational effects because it does not interact appreciably with light. (Lecture 35, pp. 12,20)
+
+43. **All of the above.** Galaxy motions, pressure of the hot gas and lensing each provide evidence about the cluster’s mass. (Lecture 35, p. 16)
+
+44. **Very distant.** The large cosmological redshift places the quasar at a large distance. (Lecture 36, pp. 11–13)
+
+45. **A blazar too.** Andromeda is only about two million light-years from us, small compared with the blazar’s distance. Both observers look nearly along the same jet. (Lecture 36, p. 24)
+
+46. **The hot universe contains free electrons → Neutral atoms form and light travels freely → The first galaxies form → The Solar System forms.** The early plasma scatters light; neutral atoms allow light to travel freely, followed later by galaxies and the Solar System. (Lecture 37, pp. 11–15)
+
+47. **Flat.** Critical total density corresponds to flat geometry. (Lecture 37, pp. 16–18)
+
+48. **Distances to Type Ia supernovae.** Type Ia supernova distances supplied evidence for accelerated expansion. (Lecture 37, pp. 20–21)
+
+49. **How long technological civilizations last.** The typical lifetime of a technological civilization is much less constrained than stellar formation rates or planet occurrence. (Lecture 38, pp. 8–9)
+
+50. **Two days.** The message takes one day outward and one day back, for a two-day round trip. (Lecture 38, p. 21)
 
 ### Form C answers
 
-1. **Neutrinos**. Neutrinos are electrically neutral and escape the Sun readily.
-2. **Infrared**. Cool material emits much of its thermal radiation in the infrared.
-3. **Dust extinction**. Dust removes visible light from the line of sight.
-4. **Routine photospheric granulation**. Granulation is the surface pattern of convection.
-5. **The more distant Cepheid**. Equal periods imply comparable luminosities, so distance changes apparent brightness.
-6. **Aurora**. Charged particles excite atmospheric gas, which emits light.
-7. **The universe has a finite age**. Light can only travel a finite distance in the time available.
-8. **Star X**. The smaller apparent magnitude indicates greater apparent brightness.
-9. **Helium from hydrogen → Carbon from helium → Neon and magnesium from carbon burning → Iron-group nuclei from silicon burning**. Successive burning stages use heavier fuels as the core temperature rises.
-10. **Sustained core hydrogen fusion**. Stable hydrogen fusion supplies the energy of a main-sequence star.
-11. **Swift**. Swift was designed to detect gamma-ray bursts and follow them up.
-12. **Shorter**. Its fuel supply per unit of energy emitted is smaller.
-13. **Presence of a bar**. The two spiral branches divide ordinary spirals from barred spirals.
-14. **A shell around the core**. Core hydrogen has run out, while shell hydrogen fusion continues.
-15. **Isotopes**. The proton count fixes the element. Neutron count distinguishes isotopes.
-16. **Reconsider the explanation**. Repeatability helps distinguish a physical effect from a chance pattern.
-17. **Its calibrated peak luminosity**. Its brightness gives a distance to compare with the redshift.
-18. **Much larger surface area**. High total luminosity can come from a vast emitting surface.
-19. **They orbit their common center**. Opposite radial velocities shift the two line patterns in opposite directions.
-20. **Carbon and oxygen**. Helium burning builds carbon and oxygen in the core.
-21. **O and M**. O and M lie at opposite ends of the usual stellar temperature sequence.
-22. **Falls to one quarter**. The light spreads over four times as much area.
-23. **Type Ia supernova**. A Type Ia explosion disrupts the white dwarf.
-24. **Luminosity**. The peak wavelength varies inversely with temperature.
-25. **Photons**. Photons carry the energy during the radiative random walk.
-26. **Strip C**. The bottom strip has dark lines cut into a bright continuous background.
-27. **B**. The white-dwarf region is hot and faint. A small radius explains that combination.
-28. **Gamma rays → Ultraviolet → Visible → Microwaves**. Wavelength increases toward the radio end of the spectrum.
-29. **Two astronomical units**. Opposite points on Earth's orbit are separated by the orbit's diameter.
-30. **We see cooler higher gas**. An oblique view samples higher, cooler photospheric layers.
-31. **C**. Globular clusters populate the roughly spherical halo around the main disk.
-32. **Accretion disk**. Gas carrying angular momentum can form a disk around the accretor.
-33. **B**. Betelgeuse is the reddish shoulder star. Rigel is the blue star toward the opposite foot.
-34. **Correlated results**. The results are correlated, but usable messages still obey the speed-of-light limit.
-35. **Visible and radio**. The atmosphere has major observing windows in visible light and radio.
-36. **Dust restricted the visible sample**. Extinction hid distant disk stars and left a misleading local sample.
-37. **Its stars formed together**. Common age makes different stellar masses easier to compare.
-38. **CMB fluctuation sizes**. The angular scale of CMB fluctuations tests cosmic geometry.
-39. **The nucleus outshines the host**. An active nucleus can emit more power than its host galaxy's stars.
-40. **Rotating gas near the nucleus**. Radio observations reveal gas circling near Sagittarius A*.
-41. **Redshift**. Redshift is the fractional displacement of wavelengths from their rest values.
-42. **Open → Flat → Closed**. Open space has density below the critical value. Flat space is at that value and closed space is above it.
-43. **True**. Light follows curved spacetime near any sufficiently concentrated mass.
-44. **Ellipticals evolve along it into spirals**. The tuning fork classifies morphology and does not trace an evolutionary path.
-45. **The Moon → Voyager 1 → Proxima Centauri → The Galactic center**. Light reaches the Moon in seconds, Voyager in about a day, Proxima in a few years, and the Galactic center in thousands of years.
-46. **C**. A blue reflection region scatters starlight. Adjacent red emission and dark lanes have different origins.
-47. **Core → Radiative zone → Convective zone → Photosphere**. Energy is generated in the core, diffuses through the radiative interior, and is carried by gas before escaping the visible surface.
-48. **C**. The lensing peak follows the concentrated gravitating matter rather than the gas between the clusters.
-49. **The direction of its jets**. Jets deposit energy in lobes along their direction of propagation.
-50. **A faint brown dwarf**. Brown dwarfs are compact objects made of ordinary matter.
+1. **Isotopes of one element.** The proton count fixes the element; different neutron counts create its isotopes. (Lecture 3, p. 7)
+
+2. **False.** A theory is an explanation, while a law describes a relationship; a theory does not graduate into a law. (Lectures 1–2, scientific method)
+
+3. **Their apparent pattern in Earth’s sky.** Constellations are apparent patterns viewed from Earth, not necessarily physical groups. (Lecture 3, constellations)
+
+4. **Gamma rays → X-rays → Ultraviolet → Visible → Infrared → Microwaves → Radio.** Photon energy rises with frequency. Gamma rays have the most energy and radio photons the least. (Lecture 4, electromagnetic spectrum)
+
+5. **The hotter star.** A higher surface temperature produces a shorter thermal peak wavelength. (Lecture 5, pp. 16–22)
+
+6. **2.** 2⁴ = 16, so the temperature doubled. (Lecture 6, pp. 4–6)
+
+7. **Strip C.** Dark lines interrupting a continuous background identify an absorption spectrum. (Lecture 6, pp. 11–16)
+
+8. **Radio waves.** Radio waves pass through an atmospheric observing window; X-rays and gamma rays are absorbed. (Lecture 7, pp. 8–10)
+
+9. **Away from Earth.** A longer observed wavelength is a redshift, indicating motion away from us. (Lecture 8, pp. 5–15)
+
+10. **Neutrinos pass through solar matter with very few interactions, while photons repeatedly interact and change direction.** Neutrinos escape the core readily, while photon energy takes a long random-walk journey through the interior. (Lecture 10, pp. 5–8)
+
+11. **10³⁸.** Solar nuclear reactions produce about 10³⁸ neutrinos per second. (Returned Exam 1, Q18; Lecture 9, solar fusion)
+
+12. **C.** The radiative zone surrounds the core and carries energy outward through repeated photon interactions. (Lecture 10, solar interior)
+
+13. **Hot gas rises in the centers, while cooler gas sinks along the edges.** Convection produces hot rising centers and cooler sinking edges. (Lecture 10, pp. 13–20)
+
+14. **Eleven years.** The sunspot activity cycle is approximately eleven years. (Lecture 12, solar activity)
+
+15. **At every wavelength.** A hotter blackbody emits more energy per unit area at every wavelength, and its peak moves to a shorter wavelength. (Lecture 6, thermal spectra)
+
+16. **Radiative zone.** The radiative zone is inside the Sun; the other three are atmospheric layers. (Lectures 10–11, solar layers)
+
+17. **Different rotation speeds at different latitudes.** Differential rotation winds and stretches magnetic field lines, contributing to solar activity. (Lecture 12, pp. 12–21)
+
+18. **20 parsecs.** 1/0.05 = 20 parsecs. (Lecture 13, pp. 13–16)
+
+19. **Star A.** The smaller absolute magnitude identifies the intrinsically brighter star. (Lecture 14, absolute magnitude)
+
+20. **A.** Star A lies at 4000 K and 1000 solar luminosities, in the cool luminous part of the plot. (Lecture 16, pp. 11–14)
+
+21. **Red giant.** Low temperature and high luminosity place the star in the red-giant region. (Lecture 16, pp. 11–14)
+
+22. **C → A → B.** At the same temperature, luminosity increases with surface area. C is faintest and smallest; B is brightest and largest. (Lecture 16, pp. 13–14)
+
+23. **O and M.** The full sequence from hottest to coolest is O, B, A, F, G, K, M. (Lecture 15, spectral classes)
+
+24. **Gravitational contraction.** Gravitational contraction converts gravitational energy into internal heat. (Lecture 18, pp. 12–20)
+
+25. **Bok globules.** Bok globules are small dense dark clouds associated with star formation. (Lecture 18, star formation)
+
+26. **One thousandth as long.** 8/8000 = 1/1000 of the Sun’s main-sequence lifetime. (Lecture 19, pp. 15–19)
+
+27. **Silicon burning → Triple-alpha → CNO cycle → Proton–proton chain.** Silicon burning is most sensitive among these four, followed by triple-alpha, CNO and the pp chain. (Returned Exam 2, Q14; Lecture 20, pp. 10–16)
+
+28. **Protostar → Gravitational contraction; Main sequence → Hydrogen fusion in the core; Red giant branch → Hydrogen fusion in a shell; Horizontal branch → Helium fusion in the core; Asymptotic giant branch → Hydrogen and helium fusion in shells; White dwarf → Release of stored heat as it cools.** The energy source changes with stage: contraction, core hydrogen, shell hydrogen, core helium, double-shell burning, then cooling. (Homework 9, Q1; Lectures 20–22, Sun-like evolution)
+
+29. **D.** NGC 2362 has the highest main-sequence turnoff among the marked clusters, showing that its most massive stars are still on the main sequence. (Lecture 21, p. 10)
+
+30. **It consumes its smaller fuel supply much more slowly.** Low-mass stars have low luminosities and consume fuel slowly, giving them long main-sequence lifetimes. (Lecture 19, pp. 15–19)
+
+31. **1.4 solar masses.** The white-dwarf mass limit is approximately 1.4 solar masses. (Lecture 25, pp. 8–10)
+
+32. **All of the above.** All these objects have mass and can bend light through gravity. (Lecture 26, pp. 6–9; Lecture 35, p. 17)
+
+33. **A burst of neutrinos.** The neutrino burst was direct evidence associated with the collapsing stellar core. (Lecture 24, pp. 24,29–37)
+
+34. **A classical nova.** A classical nova is a thermonuclear event in accumulated hydrogen on a white dwarf’s surface. (Lecture 27, pp. 6–16)
+
+35. **Near infrared.** Longer wavelengths are less affected by dust, and near infrared reveals the obscured stars. (Lecture 31, p. 19)
+
+36. **Neutral hydrogen gas.** Cold neutral hydrogen produces the 21-centimeter spin-flip line used to map Galactic gas. (Lecture 32, pp. 11–13)
+
+37. **Strong gravity is needed to hold the rapidly orbiting stars near the center.** The orbital speeds and distances determine the central mass needed to keep the stars in those orbits. (Lecture 33, pp. 8–10)
+
+38. **B.** Galaxy B combines a central bar with loosely wound arms, the SBc example. (Lecture 33, p. 26)
+
+39. **All of the above.** Spirals have rotating disks with gas, dust and continuing star formation. (Lecture 33, p. 17)
+
+40. **Annual parallax → Spectroscopic parallax → Cepheid variables → Type Ia supernovae.** Nearby geometric parallaxes calibrate stellar luminosities, which calibrate Cepheids and then Type Ia supernova distances. (Lecture 35, p. 8)
+
+41. **200 Mpc.** 14,400/72 = 200 Mpc. (Lecture 34, pp. 22–28)
+
+42. **An ordinary dark nebula.** A dark nebula is ordinary gas and dust that can be seen in other wavelengths; it does not explain the missing mass. (Homework 13, Q1; Lecture 35, p. 12)
+
+43. **A Seyfert II galaxy.** An edge-on view through the obscuring torus corresponds to Seyfert II or radio-galaxy viewing geometry. (Lecture 36, pp. 20–23)
+
+44. **Free electrons repeatedly scattered the light in the early hot plasma.** Before neutral atoms formed, abundant free electrons scattered light and made the universe opaque. (Lecture 37, pp. 11–13)
+
+45. **Open.** A low-density universe has open geometry; critical density is flat and high density is closed. (Lecture 37, pp. 16–18)
+
+46. **13.8 billion years.** The lecture gives an age of approximately 13.8 billion years. (Lecture 37, p. 30)
+
+47. **The universe has a finite age, so light from sufficiently distant regions has not had time to reach us.** The finite age of the universe limits the region whose light can reach us, resolving the central problem in Olbers’ paradox. (Lecture 37, pp. 27–30)
+
+48. **More communicating civilizations at one time.** The lifetime factor L multiplies the other factors, so increasing it raises the expected number. (Lecture 38, p. 8)
+
+49. **Correlated measurement outcomes.** Entanglement produces correlated outcomes; it does not let us send a controllable signal faster than light. (Lecture 38, pp. 13,31)
+
+50. **Many potentially habitable worlds exist, yet we have found no evidence of other civilizations.** Fermi’s paradox contrasts the abundance and age of possible homes for life with the absence of observed extraterrestrial civilizations. (Lecture 38, pp. 10–11)

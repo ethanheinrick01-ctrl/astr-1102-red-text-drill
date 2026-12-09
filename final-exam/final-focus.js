@@ -121,11 +121,12 @@
   }
   function mocks(id) {
     const {page,header}=ctx,f=data.forms.find(x=>x.id===id);
-    if(f){ctx.start({kind:'simulator',origin:'focus',bank:'mock',formId:f.id,title:'Comprehensive final · Form '+f.label,autoStart:false});return;}
+    if(f){ctx.start({kind:'simulator',origin:'focus',bank:'mock',formId:f.id,title:'Comprehensive final · Form '+f.label+(f.edition?' · '+f.edition:''),autoStart:false});return;}
     const runs=ctx.records().filter(r=>r.mode==='simulator');
-    page.innerHTML=back()+header('Mock exams','Three comprehensive final forms · 50 questions each.')+
+    page.innerHTML=back()+header('Mock exams','Revised December 8 · Three comprehensive forms · 50 questions each.')+
+      '<p>Start a new attempt for the revised questions. Earlier saved attempts keep their original questions and scores.</p>'+
       '<details class="shared-disclosure"><summary>Exam format &amp; scoring</summary><p>Each form draws from all three course blocks. Answer one question at a time, choose confidence and check it. Each first response is worth one point. Matching and ordering require the whole answer. You can choose the two-hour clock or work untimed.</p></details><div class="mock-form-grid">'+
-      data.forms.map(f=>{const a=runs.filter(r=>r.selection?.formId===f.id);return '<article class="card"><h2>Form '+f.label+'</h2><p>50 questions · 50 points.</p><p>'+esc(mix(f))+'</p><p>'+a.length+' saved attempt'+(a.length===1?'':'s')+'.</p>'+link('test/'+f.id,'Start form '+f.label,'btn primary')+a.map(r=>'<div class="ledger-row">'+link('run/simulator/'+r.id,r.submittedAt?'Review saved run':'Resume saved run')+'</div>').join('')+'</article>';}).join('')+
+      data.forms.map(f=>{const a=runs.filter(r=>r.selection?.formId===f.id);return '<article class="card"><h2>Form '+f.label+'</h2><p>50 questions · 50 points.</p><p>'+esc(mix(f))+'</p><p>'+a.length+' saved attempt'+(a.length===1?'':'s')+'.</p>'+link('test/'+f.id,'Start form '+f.label,'btn primary')+a.map(r=>'<div class="ledger-row">'+link('run/simulator/'+r.id,(r.submittedAt?'Review saved run':'Resume saved run')+(r.questions?.[0]?.bankVersion!==data.mockVersion?' · earlier questions':''))+'</div>').join('')+'</article>';}).join('')+
       '</div><a class="btn" href="FINAL-EXAM.md" download>Download the final exam study guide</a>';
   }
   function mix(form){const fm=form.formats;return [ ['single','multiple choice'],['true-false','true/false'],['match','matching'],['order','ordering'],['target','picture targets'] ].filter(([key])=>fm[key]).map(([key,label])=>fm[key]+' '+label).join(' · ');}

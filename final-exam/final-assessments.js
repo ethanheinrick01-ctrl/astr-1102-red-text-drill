@@ -1,4 +1,4 @@
-window.ASTRFinalCourse={
+window.ASTRFinalCourse = {
   "units": [
     {
       "id": "band-views",
@@ -3953,717 +3953,364 @@ window.ASTRFinalCourse={
       "id": "final-form-a",
       "label": "A",
       "itemIds": [
-        "final-exam-item-mock-a-43",
-        "final-exam-item-mock-a-37",
-        "final-exam-item-mock-a-08",
-        "final-exam-item-mock-a-40",
-        "final-exam-item-mock-a-49",
-        "final-exam-item-mock-a-24",
+        "final-exam-item-mock-a-01",
+        "final-exam-item-mock-a-02",
         "final-exam-item-mock-a-03",
+        "final-exam-item-mock-a-04",
+        "final-exam-item-mock-a-05",
+        "final-exam-item-mock-a-06",
+        "final-exam-item-mock-a-07",
+        "final-exam-item-mock-a-08",
+        "final-exam-item-mock-a-09",
+        "final-exam-item-mock-a-10",
+        "final-exam-item-mock-a-11",
+        "final-exam-item-mock-a-12",
         "final-exam-item-mock-a-13",
-        "final-exam-item-mock-a-44",
+        "final-exam-item-mock-a-14",
+        "final-exam-item-mock-a-15",
+        "final-exam-item-mock-a-16",
+        "final-exam-item-mock-a-17",
+        "final-exam-item-mock-a-18",
+        "final-exam-item-mock-a-19",
+        "final-exam-item-mock-a-20",
+        "final-exam-item-mock-a-21",
+        "final-exam-item-mock-a-22",
+        "final-exam-item-mock-a-23",
+        "final-exam-item-mock-a-24",
         "final-exam-item-mock-a-25",
         "final-exam-item-mock-a-26",
-        "final-exam-item-mock-a-34",
-        "final-exam-item-mock-a-10",
-        "final-exam-item-mock-a-09",
-        "final-exam-item-mock-a-22",
-        "final-exam-item-mock-a-02",
-        "final-exam-item-mock-a-05",
-        "final-exam-item-mock-a-46",
-        "final-exam-item-mock-a-01",
-        "final-exam-item-mock-a-19",
-        "final-exam-item-mock-a-15",
-        "final-exam-item-mock-a-21",
-        "final-exam-item-mock-a-41",
-        "final-exam-item-mock-a-28",
-        "final-exam-item-mock-a-11",
-        "final-exam-item-mock-a-23",
-        "final-exam-item-mock-a-18",
-        "final-exam-item-mock-a-39",
-        "final-exam-item-mock-a-50",
-        "final-exam-item-mock-a-16",
-        "final-exam-item-mock-a-29",
-        "final-exam-item-mock-a-47",
         "final-exam-item-mock-a-27",
+        "final-exam-item-mock-a-28",
+        "final-exam-item-mock-a-29",
         "final-exam-item-mock-a-30",
-        "final-exam-item-mock-a-38",
-        "final-exam-item-mock-a-14",
-        "final-exam-item-mock-a-17",
-        "final-exam-item-mock-a-33",
-        "final-exam-item-mock-a-42",
-        "final-exam-item-mock-a-48",
-        "final-exam-item-mock-a-36",
-        "final-exam-item-mock-a-32",
-        "final-exam-item-mock-a-45",
-        "final-exam-item-mock-a-12",
-        "final-exam-item-mock-a-04",
-        "final-exam-item-mock-a-06",
-        "final-exam-item-mock-a-35",
         "final-exam-item-mock-a-31",
-        "final-exam-item-mock-a-20",
-        "final-exam-item-mock-a-07"
+        "final-exam-item-mock-a-32",
+        "final-exam-item-mock-a-33",
+        "final-exam-item-mock-a-34",
+        "final-exam-item-mock-a-35",
+        "final-exam-item-mock-a-36",
+        "final-exam-item-mock-a-37",
+        "final-exam-item-mock-a-38",
+        "final-exam-item-mock-a-39",
+        "final-exam-item-mock-a-40",
+        "final-exam-item-mock-a-41",
+        "final-exam-item-mock-a-42",
+        "final-exam-item-mock-a-43",
+        "final-exam-item-mock-a-44",
+        "final-exam-item-mock-a-45",
+        "final-exam-item-mock-a-46",
+        "final-exam-item-mock-a-47",
+        "final-exam-item-mock-a-48",
+        "final-exam-item-mock-a-49",
+        "final-exam-item-mock-a-50"
       ],
       "formats": {
         "single": 40,
-        "match": 1,
+        "target": 4,
         "order": 4,
-        "true-false": 1,
-        "target": 4
+        "match": 1,
+        "true-false": 1
       },
       "blocks": {
-        "A1": 3,
-        "A2": 7,
-        "A3": 7,
-        "B1": 6,
-        "B2": 3,
-        "B3": 5,
-        "B4": 3,
-        "C1": 3,
-        "C2": 4,
-        "C3": 4,
-        "C4": 3,
-        "C5": 2
-      }
+        "A": 17,
+        "B": 17,
+        "C": 16
+      },
+      "edition": "December 8 revision"
     },
     {
       "id": "final-form-b",
       "label": "B",
       "itemIds": [
-        "final-exam-item-mock-b-02",
-        "final-exam-item-mock-b-46",
-        "final-exam-item-mock-b-42",
-        "final-exam-item-mock-b-07",
-        "final-exam-item-mock-b-34",
-        "final-exam-item-mock-b-16",
-        "final-exam-item-mock-b-11",
-        "final-exam-item-mock-b-21",
         "final-exam-item-mock-b-01",
-        "final-exam-item-mock-b-43",
-        "final-exam-item-mock-b-18",
-        "final-exam-item-mock-b-36",
-        "final-exam-item-mock-b-28",
-        "final-exam-item-mock-b-50",
-        "final-exam-item-mock-b-47",
-        "final-exam-item-mock-b-29",
-        "final-exam-item-mock-b-19",
-        "final-exam-item-mock-b-17",
-        "final-exam-item-mock-b-33",
-        "final-exam-item-mock-b-09",
-        "final-exam-item-mock-b-35",
-        "final-exam-item-mock-b-48",
-        "final-exam-item-mock-b-37",
-        "final-exam-item-mock-b-45",
-        "final-exam-item-mock-b-49",
-        "final-exam-item-mock-b-39",
-        "final-exam-item-mock-b-27",
-        "final-exam-item-mock-b-08",
-        "final-exam-item-mock-b-15",
-        "final-exam-item-mock-b-41",
-        "final-exam-item-mock-b-26",
-        "final-exam-item-mock-b-24",
-        "final-exam-item-mock-b-40",
-        "final-exam-item-mock-b-10",
-        "final-exam-item-mock-b-14",
-        "final-exam-item-mock-b-38",
-        "final-exam-item-mock-b-32",
-        "final-exam-item-mock-b-23",
-        "final-exam-item-mock-b-06",
-        "final-exam-item-mock-b-22",
-        "final-exam-item-mock-b-44",
-        "final-exam-item-mock-b-05",
-        "final-exam-item-mock-b-04",
-        "final-exam-item-mock-b-13",
-        "final-exam-item-mock-b-20",
+        "final-exam-item-mock-b-02",
         "final-exam-item-mock-b-03",
-        "final-exam-item-mock-b-30",
+        "final-exam-item-mock-b-04",
+        "final-exam-item-mock-b-05",
+        "final-exam-item-mock-b-06",
+        "final-exam-item-mock-b-07",
+        "final-exam-item-mock-b-08",
+        "final-exam-item-mock-b-09",
+        "final-exam-item-mock-b-10",
+        "final-exam-item-mock-b-11",
         "final-exam-item-mock-b-12",
+        "final-exam-item-mock-b-13",
+        "final-exam-item-mock-b-14",
+        "final-exam-item-mock-b-15",
+        "final-exam-item-mock-b-16",
+        "final-exam-item-mock-b-17",
+        "final-exam-item-mock-b-18",
+        "final-exam-item-mock-b-19",
+        "final-exam-item-mock-b-20",
+        "final-exam-item-mock-b-21",
+        "final-exam-item-mock-b-22",
+        "final-exam-item-mock-b-23",
+        "final-exam-item-mock-b-24",
         "final-exam-item-mock-b-25",
-        "final-exam-item-mock-b-31"
+        "final-exam-item-mock-b-26",
+        "final-exam-item-mock-b-27",
+        "final-exam-item-mock-b-28",
+        "final-exam-item-mock-b-29",
+        "final-exam-item-mock-b-30",
+        "final-exam-item-mock-b-31",
+        "final-exam-item-mock-b-32",
+        "final-exam-item-mock-b-33",
+        "final-exam-item-mock-b-34",
+        "final-exam-item-mock-b-35",
+        "final-exam-item-mock-b-36",
+        "final-exam-item-mock-b-37",
+        "final-exam-item-mock-b-38",
+        "final-exam-item-mock-b-39",
+        "final-exam-item-mock-b-40",
+        "final-exam-item-mock-b-41",
+        "final-exam-item-mock-b-42",
+        "final-exam-item-mock-b-43",
+        "final-exam-item-mock-b-44",
+        "final-exam-item-mock-b-45",
+        "final-exam-item-mock-b-46",
+        "final-exam-item-mock-b-47",
+        "final-exam-item-mock-b-48",
+        "final-exam-item-mock-b-49",
+        "final-exam-item-mock-b-50"
       ],
       "formats": {
-        "single": 41,
-        "target": 3,
+        "single": 40,
         "true-false": 1,
-        "order": 3,
-        "match": 2
+        "order": 4,
+        "match": 1,
+        "target": 4
       },
       "blocks": {
-        "A1": 2,
-        "A2": 8,
-        "A3": 7,
-        "B1": 5,
-        "B2": 4,
-        "B3": 4,
-        "B4": 3,
-        "C1": 3,
-        "C2": 4,
-        "C3": 4,
-        "C4": 3,
-        "C5": 3
-      }
+        "A": 17,
+        "B": 17,
+        "C": 16
+      },
+      "edition": "December 8 revision"
     },
     {
       "id": "final-form-c",
       "label": "C",
       "itemIds": [
-        "final-exam-item-mock-c-12",
-        "final-exam-item-mock-c-09",
-        "final-exam-item-mock-c-24",
-        "final-exam-item-mock-c-14",
-        "final-exam-item-mock-c-39",
-        "final-exam-item-mock-c-16",
-        "final-exam-item-mock-c-48",
-        "final-exam-item-mock-c-19",
-        "final-exam-item-mock-c-26",
-        "final-exam-item-mock-c-25",
-        "final-exam-item-mock-c-07",
-        "final-exam-item-mock-c-30",
-        "final-exam-item-mock-c-37",
-        "final-exam-item-mock-c-27",
+        "final-exam-item-mock-c-01",
         "final-exam-item-mock-c-02",
         "final-exam-item-mock-c-03",
-        "final-exam-item-mock-c-47",
-        "final-exam-item-mock-c-21",
-        "final-exam-item-mock-c-06",
-        "final-exam-item-mock-c-28",
-        "final-exam-item-mock-c-22",
-        "final-exam-item-mock-c-20",
-        "final-exam-item-mock-c-32",
-        "final-exam-item-mock-c-08",
-        "final-exam-item-mock-c-15",
-        "final-exam-item-mock-c-05",
-        "final-exam-item-mock-c-17",
         "final-exam-item-mock-c-04",
-        "final-exam-item-mock-c-18",
-        "final-exam-item-mock-c-13",
-        "final-exam-item-mock-c-34",
-        "final-exam-item-mock-c-33",
-        "final-exam-item-mock-c-01",
-        "final-exam-item-mock-c-50",
+        "final-exam-item-mock-c-05",
+        "final-exam-item-mock-c-06",
+        "final-exam-item-mock-c-07",
+        "final-exam-item-mock-c-08",
+        "final-exam-item-mock-c-09",
         "final-exam-item-mock-c-10",
-        "final-exam-item-mock-c-36",
-        "final-exam-item-mock-c-29",
-        "final-exam-item-mock-c-46",
-        "final-exam-item-mock-c-44",
-        "final-exam-item-mock-c-35",
-        "final-exam-item-mock-c-38",
-        "final-exam-item-mock-c-45",
-        "final-exam-item-mock-c-31",
-        "final-exam-item-mock-c-40",
-        "final-exam-item-mock-c-49",
-        "final-exam-item-mock-c-23",
         "final-exam-item-mock-c-11",
+        "final-exam-item-mock-c-12",
+        "final-exam-item-mock-c-13",
+        "final-exam-item-mock-c-14",
+        "final-exam-item-mock-c-15",
+        "final-exam-item-mock-c-16",
+        "final-exam-item-mock-c-17",
+        "final-exam-item-mock-c-18",
+        "final-exam-item-mock-c-19",
+        "final-exam-item-mock-c-20",
+        "final-exam-item-mock-c-21",
+        "final-exam-item-mock-c-22",
+        "final-exam-item-mock-c-23",
+        "final-exam-item-mock-c-24",
+        "final-exam-item-mock-c-25",
+        "final-exam-item-mock-c-26",
+        "final-exam-item-mock-c-27",
+        "final-exam-item-mock-c-28",
+        "final-exam-item-mock-c-29",
+        "final-exam-item-mock-c-30",
+        "final-exam-item-mock-c-31",
+        "final-exam-item-mock-c-32",
+        "final-exam-item-mock-c-33",
+        "final-exam-item-mock-c-34",
+        "final-exam-item-mock-c-35",
+        "final-exam-item-mock-c-36",
+        "final-exam-item-mock-c-37",
+        "final-exam-item-mock-c-38",
+        "final-exam-item-mock-c-39",
+        "final-exam-item-mock-c-40",
         "final-exam-item-mock-c-41",
         "final-exam-item-mock-c-42",
-        "final-exam-item-mock-c-43"
+        "final-exam-item-mock-c-43",
+        "final-exam-item-mock-c-44",
+        "final-exam-item-mock-c-45",
+        "final-exam-item-mock-c-46",
+        "final-exam-item-mock-c-47",
+        "final-exam-item-mock-c-48",
+        "final-exam-item-mock-c-49",
+        "final-exam-item-mock-c-50"
       ],
       "formats": {
-        "single": 39,
-        "order": 5,
-        "target": 5,
-        "true-false": 1
+        "single": 40,
+        "true-false": 1,
+        "order": 4,
+        "target": 4,
+        "match": 1
       },
       "blocks": {
-        "A1": 3,
-        "A2": 7,
-        "A3": 6,
-        "B1": 6,
-        "B2": 3,
-        "B3": 5,
-        "B4": 3,
-        "C1": 3,
-        "C2": 4,
-        "C3": 4,
-        "C4": 4,
-        "C5": 2
-      }
+        "A": 17,
+        "B": 17,
+        "C": 16
+      },
+      "edition": "December 8 revision"
     }
   ],
   "mocks": [
     {
-      "id": "final-exam-item-mock-a-43",
-      "rootId": "final-exam-item-mock-a-43",
-      "moduleId": "final-focus-dark",
-      "conceptId": "final-exam-concept-focus-dark",
-      "focusUnitIds": [
-        "dark"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Two background galaxies appear stretched around a foreground cluster. What does the distortion measure?",
-      "explanation": "Gravitational lensing traces the intervening mass.",
-      "source": "Lecture 35, pp. 9–20,24–25",
-      "sourceUrl": "#/topic/focus/dark",
-      "sourcePassage": "Galaxy speeds, gravitational lensing and merging clusters reveal mass beyond the luminous matter. In the Bullet Cluster the hot gas and lensing mass peak in different places. Dark matter's gravity helped structure grow.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Its distance from redshift",
-        "Its gas temperature",
-        "Its gas abundance",
-        "The cluster's gravity"
-      ],
-      "answer": 3,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-a-37",
-      "rootId": "final-exam-item-mock-a-37",
-      "moduleId": "final-focus-populations",
-      "conceptId": "final-exam-concept-focus-populations",
-      "focusUnitIds": [
-        "populations"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which stars are most typical of the Milky Way's spiral arms?",
-      "explanation": "The arms contain gas and ongoing star formation.",
-      "source": "Lecture 32, pp. 8–10 · Lecture 33, pp. 17",
-      "sourceUrl": "#/topic/focus/populations",
-      "sourcePassage": "Young, metal-rich Population I stars are concentrated in the disk. The halo and bulge contain older Population II stars. Short-lived massive stars and core-collapse explosions trace recent star formation.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Young Population I stars",
-        "Metal-poor globular clusters",
-        "Old Population II giants"
-      ],
-      "answer": 0,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-a-08",
-      "rootId": "final-exam-item-mock-a-08",
-      "moduleId": "final-focus-observatories",
-      "conceptId": "final-exam-concept-focus-observatories",
-      "focusUnitIds": [
-        "observatories"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Match each observation with the instrument best suited to it.",
-      "explanation": "Each instrument detects the band emitted by the specified source.",
-      "source": "Lecture 7, pp. 14–21",
-      "sourceUrl": "#/topic/focus/observatories",
-      "sourcePassage": "Webb observes infrared light, GALEX recorded ultraviolet light, Chandra observes X-rays, and Swift detects gamma-ray bursts. Start with the radiation the object produces.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "match",
-      "type": "match",
-      "rows": [
-        {
-          "label": "Infrared dust"
-        },
-        {
-          "label": "Ultraviolet stars"
-        },
-        {
-          "label": "X-ray gas"
-        },
-        {
-          "label": "Gamma-ray bursts"
-        }
-      ],
-      "choices": [
-        "Chandra",
-        "JWST",
-        "Swift",
-        "GALEX"
-      ],
-      "answer": [
-        1,
-        3,
-        0,
-        2
-      ],
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-a-40",
-      "rootId": "final-exam-item-mock-a-40",
-      "moduleId": "final-focus-ladder",
-      "conceptId": "final-exam-concept-focus-ladder",
-      "focusUnitIds": [
-        "ladder"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Hubble found a Cepheid in Andromeda. What did its distance establish?",
-      "explanation": "The measured distance places Andromeda outside our Galaxy.",
-      "source": "Lecture 34, pp. 14–26 · Lecture 35, pp. 6–8",
-      "sourceUrl": "#/topic/focus/ladder",
-      "sourcePassage": "A Cepheid's period gives its luminosity. Comparing that luminosity with its apparent brightness gives distance. Calibrated Type Ia supernovae extend the ladder. In the Hubble flow, recession speed increases with distance according to v = H₀d.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Andromeda is a nearby nebula",
-        "Andromeda lies beyond the Milky Way",
-        "Andromeda orbits the Sun",
-        "Andromeda is a globular cluster"
-      ],
-      "answer": 1,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-a-49",
-      "rootId": "final-exam-item-mock-a-49",
-      "moduleId": "final-focus-signals",
-      "conceptId": "final-exam-concept-focus-signals",
-      "focusUnitIds": [
-        "signals"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Order these milestones from earliest to latest.",
-      "explanation": "The milestones occurred in 1957, 1969, 1977 and 2021.",
-      "source": "Lecture 38, pp. 6–14,20–29,31",
-      "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Sputnik launches",
-        "Voyager 1 launches",
-        "James Webb launches",
-        "Humans land on the Moon"
-      ],
-      "answer": [
-        0,
-        3,
-        1,
-        2
-      ],
-      "block": "C5"
-    },
-    {
-      "id": "final-exam-item-mock-a-24",
-      "rootId": "final-exam-item-mock-a-24",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Where would gravity most easily overcome gas pressure?",
-      "explanation": "High density strengthens gravity and low temperature reduces thermal support.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Hot sparse cloud edge",
-        "Cold dense cloud core",
-        "Warm thin gas",
-        "Hot diffuse plasma"
-      ],
-      "answer": 1,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-a-03",
-      "rootId": "final-exam-item-mock-a-03",
-      "moduleId": "final-focus-science",
-      "conceptId": "final-exam-concept-focus-science",
-      "focusUnitIds": [
-        "science"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A scientific model can be revised after years of successful predictions.",
-      "explanation": "New observations can reveal a limit of a previously successful model.",
-      "source": "Lecture 1, pp. 5–7,13 · Lecture 2, pp. 13–14",
-      "sourceUrl": "#/topic/focus/science",
-      "sourcePassage": "Astronomy is a natural science. Astronomers use physical laws and observations to test explanations of the sky. Repeated tests can lead them to revise a model.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "true-false",
-      "type": "true-false",
-      "choices": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "block": "A1"
-    },
-    {
-      "id": "final-exam-item-mock-a-13",
-      "rootId": "final-exam-item-mock-a-13",
-      "moduleId": "final-focus-solar-surface",
-      "conceptId": "final-exam-concept-focus-solar-surface",
-      "focusUnitIds": [
-        "solar-surface"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What happens to gas along the dark edges of solar granules?",
-      "explanation": "Gas cools near the surface and sinks in the darker lanes.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
-      "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "It flows outward with the wind",
-        "It floats at the same depth",
-        "It sinks",
-        "It rises"
-      ],
-      "answer": 2,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-a-44",
-      "rootId": "final-exam-item-mock-a-44",
-      "moduleId": "final-focus-agn",
-      "conceptId": "final-exam-concept-focus-agn",
-      "focusUnitIds": [
-        "agn"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which component supplies a quasar's energy as gas spirals inward?",
-      "explanation": "Gravitational energy is released by accretion near a supermassive black hole.",
-      "source": "Lecture 36, pp. 7–24",
-      "sourceUrl": "#/topic/focus/agn",
-      "sourcePassage": "Accretion onto a supermassive black hole powers an active galactic nucleus. Jets can feed radio lobes far from the nucleus. A blazar has a jet aimed toward us. Quasar light can outshine the host galaxy.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A globular cluster",
-        "An accretion disk",
-        "A radio lobe",
-        "A spiral arm"
-      ],
-      "answer": 1,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-a-25",
-      "rootId": "final-exam-item-mock-a-25",
-      "moduleId": "final-focus-eagle",
-      "conceptId": "final-exam-concept-focus-eagle",
-      "focusUnitIds": [
-        "eagle"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A young star is hidden inside a dusty pillar. Which observation could reveal it?",
-      "explanation": "Infrared light passes through the surrounding dust more easily.",
-      "source": "Lecture 1, pp. 19 · Lecture 18, pp. 7–10",
-      "sourceUrl": "#/topic/focus/eagle",
-      "sourcePassage": "The Eagle Nebula contains star-forming gas and dust. Its dark pillars stand against glowing gas. Dense regions can contract into new stars.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Visible star chart",
-        "Ultraviolet image",
-        "Blue photograph",
-        "Infrared image"
-      ],
-      "answer": 3,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-a-26",
-      "rootId": "final-exam-item-mock-a-26",
-      "moduleId": "final-focus-gas-spectra",
-      "conceptId": "final-exam-concept-focus-gas-spectra",
-      "focusUnitIds": [
-        "gas-spectra"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Hot stars excite hydrogen in a nearby cloud. What will the cloud add to a spectrum?",
-      "explanation": "Excited atoms emit at specific wavelengths.",
-      "source": "Lecture 6, pp. 11–16 · Lecture 22, pp. 22–23",
-      "sourceUrl": "#/topic/focus/gas-spectra",
-      "sourcePassage": "A dense hot source gives a continuous spectrum. Hot thin gas gives bright emission lines. Cooler gas in front of a bright continuous source produces dark absorption lines. Planetary-nebula gas glows in emission.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "An orbital redshift",
-        "Dark molecular bands only",
-        "Bright hydrogen lines",
-        "A featureless continuum"
-      ],
-      "answer": 2,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-a-34",
-      "rootId": "final-exam-item-mock-a-34",
-      "moduleId": "final-focus-remnants",
-      "conceptId": "final-exam-concept-focus-remnants",
-      "focusUnitIds": [
-        "remnants"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which particle carried away most of the energy when the core of SN 1987A collapsed?",
-      "explanation": "Most of the collapse energy escaped in neutrinos.",
-      "source": "Lecture 24, pp. 7–11,24,29–37 · Lecture 25, pp. 13–26 · Lecture 29, pp. 9–12",
-      "sourceUrl": "#/topic/focus/remnants",
-      "sourcePassage": "A massive star can undergo core collapse and release most of the collapse energy in neutrinos. A pulsar is a rotating neutron star whose beam sweeps across us. Type II spectra show hydrogen. In a very massive oxygen-rich core, creation of electron–positron pairs reduces radiation pressure and can trigger explosive burning.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Neutrino",
-        "Visible photon",
-        "Radio photon",
-        "Neutron"
-      ],
-      "answer": 0,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-a-10",
-      "rootId": "final-exam-item-mock-a-10",
-      "moduleId": "final-focus-placement",
-      "conceptId": "final-exam-concept-focus-placement",
-      "focusUnitIds": [
-        "placement"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observing program would NOT work from the ground?",
-      "explanation": "Earth's atmosphere absorbs incoming X-rays.",
-      "source": "Lecture 7, pp. 8–10",
-      "sourceUrl": "#/topic/focus/placement",
-      "sourcePassage": "Visible light and many radio wavelengths reach the ground. Water vapor absorbs much infrared light, so a high dry site helps. Earth's atmosphere blocks astronomical X-rays, so an X-ray telescope goes into space.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "X-ray survey of remnants",
-        "Optical study of binaries",
-        "Visible-light star counts",
-        "Radio map of hydrogen"
-      ],
-      "answer": 0,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-a-09",
-      "rootId": "final-exam-item-mock-a-09",
-      "moduleId": "final-focus-doppler",
-      "conceptId": "final-exam-concept-focus-doppler",
-      "focusUnitIds": [
-        "doppler"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A hydrogen line shifts toward blue during half a binary orbit. Which motion produces this?",
-      "explanation": "Approach shortens the observed wavelength.",
-      "source": "Lecture 8, pp. 5–15",
-      "sourceUrl": "#/topic/focus/doppler",
-      "sourcePassage": "For a source moving away, the whole pattern of spectral lines shifts to longer wavelengths. Motion toward us shifts the pattern blueward. Sideways motion has no radial component.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Approach toward Earth",
-        "Motion across the sky",
-        "Recession from Earth"
-      ],
-      "answer": 0,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-a-22",
-      "rootId": "final-exam-item-mock-a-22",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
-      "focusUnitIds": [
-        "hr"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A star is hot and faint. Which property explains its position?",
-      "explanation": "A small emitting area can keep a hot star faint.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Low surface temperature",
-        "Small radius",
-        "High luminosity",
-        "Large radius"
-      ],
-      "answer": 1,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-a-02",
-      "rootId": "final-exam-item-mock-a-02",
+      "id": "final-exam-item-mock-a-01",
+      "rootId": "final-exam-item-mock-a-01",
       "moduleId": "final-focus-matter",
       "conceptId": "final-exam-concept-focus-matter",
       "focusUnitIds": [
         "matter"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "An atom gains one electron. Which particle count stays equal to its atomic number?",
-      "explanation": "The proton count identifies the element even when an atom gains or loses electrons.",
-      "source": "Lecture 2, pp. 15–17 · Lecture 3, pp. 7 · Lecture 4, pp. 20–23",
+      "prompt": "Which particle determines the atomic number of an element?",
+      "choices": [
+        "Electron",
+        "Neutron",
+        "Proton",
+        "Photon"
+      ],
+      "answer": 2,
+      "explanation": "The number of protons is the atomic number.",
+      "source": "Lecture 3, p. 7",
       "sourceUrl": "#/topic/focus/matter",
-      "sourcePassage": "Protons and neutrons occupy the nucleus. Electrons lie outside it. Electromagnetic waves carry energy without moving matter from the source to the observer.",
+      "sourcePassage": "The number of protons is the atomic number.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Protons",
-        "Neutrons",
-        "Electrons",
-        "Photons"
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-a-02",
+      "rootId": "final-exam-item-mock-a-02",
+      "moduleId": "final-focus-science",
+      "conceptId": "final-exam-concept-focus-science",
+      "focusUnitIds": [
+        "science"
       ],
-      "answer": 0,
-      "block": "A1"
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A well-tested theory disagrees with repeated new observations. What should scientists do?",
+      "choices": [
+        "Ignore the observations",
+        "Revise the theory to explain the new evidence",
+        "Call the theory a law",
+        "Stop making observations"
+      ],
+      "answer": 1,
+      "explanation": "Scientific explanations can be revised when reliable new evidence disagrees with their predictions.",
+      "source": "Lectures 1–2, scientific method",
+      "sourceUrl": "#/topic/focus/science",
+      "sourcePassage": "Scientific explanations can be revised when reliable new evidence disagrees with their predictions.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-a-03",
+      "rootId": "final-exam-item-mock-a-03",
+      "moduleId": "final-focus-sky",
+      "conceptId": "final-exam-concept-focus-sky",
+      "focusUnitIds": [
+        "sky"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Select the brightest star in this field, Sirius.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "Sirius is the bright star below and to the left of Orion in this field.",
+      "source": "Lecture 3, star identification",
+      "sourceUrl": "#/topic/focus/sky",
+      "sourcePassage": "Sirius is the bright star below and to the left of Orion in this field.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "A",
+      "media": {
+        "src": "evidence/figures/returned-1-7.jpg",
+        "alt": "Original star field from Exam 1, Q7.",
+        "caption": "Original star field from Exam 1, Q7."
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 74.5,
+          "y": 64.5
+        },
+        {
+          "label": "B",
+          "x": 24.5,
+          "y": 56.7
+        },
+        {
+          "label": "C",
+          "x": 71.5,
+          "y": 36
+        },
+        {
+          "label": "D",
+          "x": 72,
+          "y": 5.5
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-a-04",
+      "rootId": "final-exam-item-mock-a-04",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
+      "focusUnitIds": [
+        "light"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Arrange all seven bands from lowest to highest frequency.",
+      "choices": [
+        "Radio",
+        "Microwaves",
+        "Infrared",
+        "Visible",
+        "Ultraviolet",
+        "X-rays",
+        "Gamma rays"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "Frequency increases from radio to gamma rays; wavelength decreases in the same direction.",
+      "source": "Lecture 4, electromagnetic spectrum",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "Frequency increases from radio to gamma rays; wavelength decreases in the same direction.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-a-05",
@@ -4674,641 +4321,278 @@ window.ASTRFinalCourse={
         "light"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "A thermal spectrum peaks farther into the infrared. What happened to the emitting surface?",
-      "explanation": "A cooler surface has a longer peak wavelength.",
-      "source": "Lecture 4, pp. 17–22 · Lecture 5, pp. 16–22 · Lecture 6, pp. 4–6",
+      "prompt": "A star’s thermal peak moves to a shorter wavelength. Its surface has become:",
+      "choices": [
+        "Hotter",
+        "Cooler",
+        "The same temperature"
+      ],
+      "answer": 0,
+      "explanation": "Wien’s law relates a shorter peak wavelength to a higher surface temperature.",
+      "source": "Lecture 5, pp. 16–22",
       "sourceUrl": "#/topic/focus/light",
-      "sourcePassage": "Shorter wavelength means higher frequency and photon energy. A hotter blackbody peaks at a shorter wavelength. Its energy emitted per unit surface area rises as the fourth power of temperature.",
+      "sourcePassage": "Wien’s law relates a shorter peak wavelength to a higher surface temperature.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "It grew denser",
-        "It cooled",
-        "It moved closer",
-        "It heated up"
-      ],
-      "answer": 1,
-      "block": "A2"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-46",
-      "rootId": "final-exam-item-mock-a-46",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
+      "id": "final-exam-item-mock-a-06",
+      "rootId": "final-exam-item-mock-a-06",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
       "focusUnitIds": [
-        "cosmos"
+        "light"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Arrange these events from earliest to latest.",
-      "explanation": "Last scattering precedes galaxies, which formed before the solar system.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
+      "prompt": "A surface doubles its temperature. How does its emitted energy per unit area change? Hint: F ∝ T⁴.",
+      "choices": [
+        "Twice as much",
+        "Four times as much",
+        "Sixteen times as much",
+        "Half as much"
+      ],
+      "answer": 2,
+      "explanation": "2⁴ = 16, so each unit of surface area emits sixteen times as much energy.",
+      "source": "Lecture 6, pp. 4–6",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "2⁴ = 16, so each unit of surface area emits sixteen times as much energy.",
       "mockEligible": true,
       "original": true,
-      "responseType": "order",
-      "type": "order",
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-a-07",
+      "rootId": "final-exam-item-mock-a-07",
+      "moduleId": "final-focus-gas-spectra",
+      "conceptId": "final-exam-concept-focus-gas-spectra",
+      "focusUnitIds": [
+        "gas-spectra"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Match each law with the relationship it describes.",
       "choices": [
-        "The first galaxies form",
-        "Neutral atoms form and light travels freely",
-        "The solar system forms",
-        "Electrons scatter light in an opaque universe"
+        "Temperature and peak wavelength",
+        "Temperature and total emitted energy per area",
+        "Hot dense matter produces a continuous spectrum",
+        "Hot thin gas produces emission lines",
+        "Cool gas in front of a hot source produces absorption lines"
       ],
       "answer": [
-        3,
-        1,
         0,
-        2
+        1,
+        2,
+        3,
+        4
       ],
-      "block": "C4"
+      "explanation": "Wien locates the thermal peak; Stefan–Boltzmann gives total surface emission. Kirchhoff’s laws describe continuous, emission-line and absorption-line spectra.",
+      "source": "Lectures 5–6, thermal radiation and spectral laws",
+      "sourceUrl": "#/topic/focus/gas-spectra",
+      "sourcePassage": "Wien locates the thermal peak; Stefan–Boltzmann gives total surface emission. Kirchhoff’s laws describe continuous, emission-line and absorption-line spectra.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "match",
+      "type": "match",
+      "block": "A",
+      "rows": [
+        {
+          "label": "Wien’s law"
+        },
+        {
+          "label": "Stefan–Boltzmann law"
+        },
+        {
+          "label": "Kirchhoff’s first law"
+        },
+        {
+          "label": "Kirchhoff’s second law"
+        },
+        {
+          "label": "Kirchhoff’s third law"
+        }
+      ]
     },
     {
-      "id": "final-exam-item-mock-a-01",
-      "rootId": "final-exam-item-mock-a-01",
-      "moduleId": "final-focus-sky",
-      "conceptId": "final-exam-concept-focus-sky",
+      "id": "final-exam-item-mock-a-08",
+      "rootId": "final-exam-item-mock-a-08",
+      "moduleId": "final-focus-placement",
+      "conceptId": "final-exam-concept-focus-placement",
       "focusUnitIds": [
-        "sky"
+        "placement"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "What does outlining a constellation on a star map establish?",
-      "explanation": "The map records directions as seen from Earth.",
-      "source": "Lecture 2, pp. 15–20 · Lecture 3, pp. 12–22",
-      "sourceUrl": "#/topic/focus/sky",
-      "sourcePassage": "A constellation marks a region of sky. Its stars can lie at very different distances. Orion's belt points one way toward Sirius and the other toward Aldebaran. Stars belong to galaxies, and galaxies form clusters.",
+      "prompt": "Which telescope must operate above Earth’s atmosphere?",
+      "choices": [
+        "Visible-light telescope",
+        "Radio telescope",
+        "X-ray telescope"
+      ],
+      "answer": 2,
+      "explanation": "Earth’s atmosphere absorbs X-rays, so an X-ray telescope must be placed above it.",
+      "source": "Lecture 7, pp. 8–10",
+      "sourceUrl": "#/topic/focus/placement",
+      "sourcePassage": "Earth’s atmosphere absorbs X-rays, so an X-ray telescope must be placed above it.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Distance to each star",
-        "Direction in the sky",
-        "A common stellar age",
-        "A gravitationally bound group"
-      ],
-      "answer": 1,
-      "block": "A1"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-19",
-      "rootId": "final-exam-item-mock-a-19",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
+      "id": "final-exam-item-mock-a-09",
+      "rootId": "final-exam-item-mock-a-09",
+      "moduleId": "final-focus-doppler",
+      "conceptId": "final-exam-concept-focus-doppler",
       "focusUnitIds": [
-        "hr"
+        "doppler"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Select the main-sequence region containing cool, faint stars.",
-      "explanation": "Temperature decreases to the right and luminosity decreases downward.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
+      "prompt": "A star moves directly toward Earth. Its spectral lines are:",
+      "choices": [
+        "Redshifted",
+        "Blueshifted",
+        "Unchanged"
+      ],
+      "answer": 1,
+      "explanation": "Motion toward us shifts spectral lines toward shorter, bluer wavelengths.",
+      "source": "Lecture 8, pp. 5–15",
+      "sourceUrl": "#/topic/focus/doppler",
+      "sourcePassage": "Motion toward us shifts spectral lines toward shorter, bluer wavelengths.",
       "mockEligible": true,
       "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/hr-main.jpg",
-        "caption": "Hertzsprung–Russell diagram with temperature and luminosity axes.",
-        "alt": "Hertzsprung–Russell diagram with temperature and luminosity axes."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 74,
-          "y": 38
-        },
-        {
-          "label": "B",
-          "x": 24,
-          "y": 77
-        },
-        {
-          "label": "C",
-          "x": 25,
-          "y": 29
-        },
-        {
-          "label": "D",
-          "x": 73,
-          "y": 67
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 3,
-      "block": "B1"
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-15",
-      "rootId": "final-exam-item-mock-a-15",
+      "id": "final-exam-item-mock-a-10",
+      "rootId": "final-exam-item-mock-a-10",
       "moduleId": "final-focus-solar-core",
       "conceptId": "final-exam-concept-focus-solar-core",
       "focusUnitIds": [
         "solar-core"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "What makes solar neutrinos a more immediate probe of the core than visible sunlight?",
-      "explanation": "Light energy diffuses outward through countless interactions. Most neutrinos escape directly.",
-      "source": "Lecture 9, pp. 6–14 · Lecture 10, pp. 5–8",
+      "prompt": "What builds up in the Sun’s core as hydrogen fusion continues?",
+      "choices": [
+        "Helium",
+        "Iron",
+        "Uranium",
+        "Carbon"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen fusion converts hydrogen nuclei into helium nuclei.",
+      "source": "Lecture 9, pp. 6–14",
       "sourceUrl": "#/topic/focus/solar-core",
-      "sourcePassage": "In the Sun's core, hydrogen nuclei ultimately form helium. A little mass becomes energy. Neutrinos escape readily and provide direct evidence of reactions in the core.",
+      "sourcePassage": "Hydrogen fusion converts hydrogen nuclei into helium nuclei.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "They originate at the surface",
-        "They travel faster than light",
-        "They escape with little interaction",
-        "They follow convection cells"
-      ],
-      "answer": 2,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-a-21",
-      "rootId": "final-exam-item-mock-a-21",
-      "moduleId": "final-focus-brightness",
-      "conceptId": "final-exam-concept-focus-brightness",
-      "focusUnitIds": [
-        "brightness"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Two stars have equal luminosities. Which observation picks out the nearer one?",
-      "explanation": "Equal light output spreads over a smaller area at the nearer observer.",
-      "source": "Lecture 13, pp. 5–6,19–23",
-      "sourceUrl": "#/topic/focus/brightness",
-      "sourcePassage": "Apparent brightness depends on luminosity and distance. Two equally luminous stars look different when one is farther away. At the same distance the more luminous star looks brighter.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Larger absolute magnitude",
-        "Longer peak wavelength",
-        "Greater apparent flux",
-        "Shorter rotation period"
-      ],
-      "answer": 2,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-a-41",
-      "rootId": "final-exam-item-mock-a-41",
-      "moduleId": "final-focus-ladder",
-      "conceptId": "final-exam-concept-focus-ladder",
-      "focusUnitIds": [
-        "ladder"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observation gives a galaxy's recession speed through the Doppler effect?",
-      "explanation": "The displacement of spectral lines measures motion along the line of sight.",
-      "source": "Lecture 34, pp. 14–26 · Lecture 35, pp. 6–8",
-      "sourceUrl": "#/topic/focus/ladder",
-      "sourcePassage": "A Cepheid's period gives its luminosity. Comparing that luminosity with its apparent brightness gives distance. Calibrated Type Ia supernovae extend the ladder. In the Hubble flow, recession speed increases with distance according to v = H₀d.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Its apparent shape",
-        "Its spectral line shift",
-        "Its Cepheid count",
-        "Its angular diameter"
-      ],
-      "answer": 1,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-a-28",
-      "rootId": "final-exam-item-mock-a-28",
-      "moduleId": "final-focus-stages",
-      "conceptId": "final-exam-concept-focus-stages",
-      "focusUnitIds": [
-        "stages"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Put these events in a Sun-like star's life in time order.",
-      "explanation": "A Sun-like star leaves the main sequence, burns hydrogen in a shell, ignites helium and eventually sheds its envelope.",
-      "source": "Lecture 20, pp. 17–25 · Lecture 22, pp. 7–23",
-      "sourceUrl": "#/topic/focus/stages",
-      "sourcePassage": "Core hydrogen burning is followed by hydrogen-shell burning on the red giant branch and core helium burning on the horizontal branch. Later shell burning and envelope loss leave a carbon–oxygen white dwarf.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Core hydrogen runs out",
-        "Core helium burning starts",
-        "The envelope is lost",
-        "A hydrogen-burning shell forms"
-      ],
-      "answer": [
-        0,
-        3,
-        1,
-        2
-      ],
-      "block": "B3"
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-a-11",
       "rootId": "final-exam-item-mock-a-11",
+      "moduleId": "final-focus-solar-core",
+      "conceptId": "final-exam-concept-focus-solar-core",
+      "focusUnitIds": [
+        "solar-core"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why is a helium nucleus lighter than the hydrogen nuclei used to make it?",
+      "choices": [
+        "Some mass is converted into energy during fusion",
+        "The missing mass becomes dust",
+        "Gravity removes the protons",
+        "Helium contains no neutrons"
+      ],
+      "answer": 0,
+      "explanation": "The mass difference is released as energy, following E = mc².",
+      "source": "Lecture 9, pp. 6–14",
+      "sourceUrl": "#/topic/focus/solar-core",
+      "sourcePassage": "The mass difference is released as energy, following E = mc².",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-a-12",
+      "rootId": "final-exam-item-mock-a-12",
       "moduleId": "final-focus-solar-transport",
       "conceptId": "final-exam-concept-focus-solar-transport",
       "focusUnitIds": [
         "solar-transport"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Select the region where solar energy first leaves the core by radiative diffusion.",
-      "explanation": "The radiative zone surrounds the energy-producing core.",
-      "source": "Lecture 9, pp. 18–25 · Lecture 10, pp. 9,18–20",
+      "prompt": "Why does energy carried by photons take so long to leave the Sun’s interior?",
+      "choices": [
+        "Photons move very slowly",
+        "They repeatedly interact with matter and change direction before reaching the surface",
+        "Photons have no energy",
+        "The Sun’s gravity stops all light"
+      ],
+      "answer": 1,
+      "explanation": "Repeated interactions make the outward journey a random walk, even though light travels rapidly between interactions.",
+      "source": "Lecture 10, pp. 5–8",
       "sourceUrl": "#/topic/focus/solar-transport",
-      "sourcePassage": "Radiation transports energy through the radiative zone. Rising hot gas and sinking cool gas carry energy through the convective zone. An outward pressure gradient balances gravity in a stable Sun.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/sun-core.jpg",
-        "caption": "Cross section through the center of the Sun, showing its nested layers.",
-        "alt": "Cross section through the center of the Sun, showing its nested layers."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "label": "B",
-          "x": 67,
-          "y": 46
-        },
-        {
-          "label": "C",
-          "x": 40,
-          "y": 50
-        },
-        {
-          "label": "D",
-          "x": 50,
-          "y": 9
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 2,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-a-23",
-      "rootId": "final-exam-item-mock-a-23",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
-      "focusUnitIds": [
-        "hr"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which quantity is NOT represented by either axis of a standard H–R diagram?",
-      "explanation": "The diagram compares intrinsic brightness and temperature.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
+      "sourcePassage": "Repeated interactions make the outward journey a random walk, even though light travels rapidly between interactions.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Distance from Earth",
-        "Surface temperature",
-        "Luminosity"
-      ],
-      "answer": 0,
-      "block": "B1"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-18",
-      "rootId": "final-exam-item-mock-a-18",
-      "moduleId": "final-focus-parsec",
-      "conceptId": "final-exam-concept-focus-parsec",
-      "focusUnitIds": [
-        "parsec"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A star is 40 parsecs away. What is its annual parallax? Hint: p = 1/d, in arcseconds and parsecs.",
-      "explanation": "The reciprocal of forty is 0.025.",
-      "source": "Lecture 13, pp. 13–16",
-      "sourceUrl": "#/topic/focus/parsec",
-      "sourcePassage": "Distance in parsecs equals one divided by parallax in arcseconds. At 0.2 arcsecond the distance is 5 parsecs. Doubling the distance halves the angle.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "0.025 arcsecond",
-        "40 arcseconds",
-        "0.25 arcsecond",
-        "4 arcseconds"
-      ],
-      "answer": 0,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-a-39",
-      "rootId": "final-exam-item-mock-a-39",
-      "moduleId": "final-focus-galaxy-types",
-      "conceptId": "final-exam-concept-focus-galaxy-types",
-      "focusUnitIds": [
-        "galaxy-types"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which galaxy would look most elongated on Hubble's elliptical sequence?",
-      "explanation": "Larger E numbers correspond to greater apparent elongation.",
-      "source": "Lecture 33, pp. 12–24,26",
-      "sourceUrl": "#/topic/focus/galaxy-types",
-      "sourcePassage": "Spirals have disks and arms. A barred spiral has a straight band of stars crossing its nucleus. The elliptical sequence runs from round E0 to elongated E7. Tidal encounters can compress gas and trigger starbursts.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "E4",
-        "E2",
-        "E7",
-        "E0"
-      ],
-      "answer": 2,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-a-50",
-      "rootId": "final-exam-item-mock-a-50",
-      "moduleId": "final-focus-signals",
-      "conceptId": "final-exam-concept-focus-signals",
-      "focusUnitIds": [
-        "signals"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What gives a light sail a push in a vacuum?",
-      "explanation": "Light carries momentum that can be transferred to the sail.",
-      "source": "Lecture 38, pp. 6–14,20–29,31",
-      "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Sound striking the sail",
-        "Fusion in the sail",
-        "Momentum transferred by light",
-        "Air flowing over the sail"
-      ],
-      "answer": 2,
-      "block": "C5"
-    },
-    {
-      "id": "final-exam-item-mock-a-16",
-      "rootId": "final-exam-item-mock-a-16",
+      "id": "final-exam-item-mock-a-13",
+      "rootId": "final-exam-item-mock-a-13",
       "moduleId": "final-focus-solar-surface",
       "conceptId": "final-exam-concept-focus-solar-surface",
       "focusUnitIds": [
         "solar-surface"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "A new solar cycle begins. Which count rises toward solar maximum?",
-      "explanation": "Sunspots become more numerous during the active part of the cycle.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
+      "prompt": "Bright granules on the Sun show:",
+      "choices": [
+        "Rising hot gas",
+        "Sinking cool gas",
+        "Dark magnetic poles",
+        "Clouds of dust"
+      ],
+      "answer": 0,
+      "explanation": "Hot gas rises at the bright centers; cooler gas sinks along the darker edges.",
+      "source": "Lecture 10, pp. 13–20",
       "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
+      "sourcePassage": "Hot gas rises at the bright centers; cooler gas sinks along the darker edges.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Layers beneath the photosphere",
-        "Facets of each granule",
-        "Sunspots on the disk",
-        "Poles of the solar field"
-      ],
-      "answer": 2,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-a-29",
-      "rootId": "final-exam-item-mock-a-29",
-      "moduleId": "final-focus-elements",
-      "conceptId": "final-exam-concept-focus-elements",
-      "focusUnitIds": [
-        "elements"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What is added to interstellar gas when a carbon-rich AGB star sheds its envelope?",
-      "explanation": "Helium burning produced carbon that was carried out in the envelope.",
-      "source": "Lecture 22, pp. 14–17,35 · Lecture 23, pp. 17–20",
-      "sourceUrl": "#/topic/focus/elements",
-      "sourcePassage": "Helium fusion makes carbon. In an AGB star, convection brings processed material toward the surface and winds return it to space. Massive stars build shells of heavier elements around an iron core.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "An exposed iron core",
-        "Only primordial hydrogen",
-        "Fresh neutron-star matter",
-        "Material enriched by helium fusion"
-      ],
-      "answer": 3,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-a-47",
-      "rootId": "final-exam-item-mock-a-47",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What stretched the light from the early hot universe into microwaves?",
-      "explanation": "Expansion lengthens the wavelengths of freely traveling photons.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Rotation of the Milky Way",
-        "Expansion of space",
-        "Absorption by Galactic dust",
-        "Cooling of the Sun"
-      ],
-      "answer": 1,
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-a-27",
-      "rootId": "final-exam-item-mock-a-27",
-      "moduleId": "final-focus-fusion",
-      "conceptId": "final-exam-concept-focus-fusion",
-      "focusUnitIds": [
-        "fusion"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which reaction is less sensitive to temperature than the CNO cycle?",
-      "explanation": "The pp chain has the weakest temperature dependence of these choices.",
-      "source": "Lecture 20, pp. 10–16 · Lecture 23, pp. 15–20",
-      "sourceUrl": "#/topic/focus/fusion",
-      "sourcePassage": "The proton–proton chain and CNO cycle turn hydrogen into helium. Triple-alpha turns helium into carbon. For the four reactions on the returned exam, sensitivity to temperature increases from pp to CNO to triple-alpha to silicon burning.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Silicon burning",
-        "Triple-alpha",
-        "Proton–proton chain"
-      ],
-      "answer": 2,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-a-30",
-      "rootId": "final-exam-item-mock-a-30",
-      "moduleId": "final-focus-cluster-color",
-      "conceptId": "final-exam-concept-focus-cluster-color",
-      "focusUnitIds": [
-        "cluster-color"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which measurement on the cluster graph would you use to compare stellar ages?",
-      "explanation": "The turnoff tracks which stellar masses still burn hydrogen in their cores.",
-      "source": "Lecture 21, pp. 8–10,19–21,32",
-      "sourceUrl": "#/topic/focus/cluster-color",
-      "sourcePassage": "A young cluster still has massive blue main-sequence stars. They burn their fuel rapidly and leave the main sequence first. An older cluster's turnoff lies at a cooler temperature.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "media": {
-        "src": "focus-figures/cluster.jpg",
-        "caption": "Main-sequence turnoffs plotted for several named star clusters.",
-        "alt": "Main-sequence turnoffs plotted for several named star clusters."
-      },
-      "choices": [
-        "Lower main-sequence slope",
-        "Main-sequence turnoff",
-        "Width of the giant branch",
-        "Color of the faintest star"
-      ],
-      "answer": 1,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-a-38",
-      "rootId": "final-exam-item-mock-a-38",
-      "moduleId": "final-focus-galaxy-types",
-      "conceptId": "final-exam-concept-focus-galaxy-types",
-      "focusUnitIds": [
-        "galaxy-types"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select the stellar bar just to the right of this galaxy's bright nucleus.",
-      "explanation": "The bright elongated structure runs through the center before joining the curved arm.",
-      "source": "Lecture 33, pp. 12–24,26",
-      "sourceUrl": "#/topic/focus/galaxy-types",
-      "sourcePassage": "Spirals have disks and arms. A barred spiral has a straight band of stars crossing its nucleus. The elliptical sequence runs from round E0 to elongated E7. Tidal encounters can compress gas and trigger starbursts.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/bar.jpg",
-        "caption": "Face-on barred spiral galaxy with candidate regions. Lecture 33.",
-        "alt": "Face-on barred spiral galaxy with candidate regions. Lecture 33."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 35,
-          "y": 27
-        },
-        {
-          "label": "B",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "label": "C",
-          "x": 57,
-          "y": 53
-        },
-        {
-          "label": "D",
-          "x": 82,
-          "y": 22
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 2,
-      "block": "C2"
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-a-14",
@@ -5319,402 +4603,167 @@ window.ASTRFinalCourse={
         "solar-surface"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which solar feature follows a curved magnetic loop above the limb?",
-      "explanation": "Magnetic fields guide gas in a prominence.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
+      "prompt": "The corona is cooler than the photosphere.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The corona is much hotter than the photosphere.",
+      "source": "Lecture 11, solar atmosphere",
       "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
+      "sourcePassage": "The corona is much hotter than the photosphere.",
       "mockEligible": true,
       "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A prominence",
-        "A spicule",
-        "A sunspot",
-        "A granule"
-      ],
-      "answer": 0,
-      "block": "A3"
+      "responseType": "true-false",
+      "type": "true-false",
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-17",
-      "rootId": "final-exam-item-mock-a-17",
+      "id": "final-exam-item-mock-a-15",
+      "rootId": "final-exam-item-mock-a-15",
       "moduleId": "final-focus-solar-transport",
       "conceptId": "final-exam-concept-focus-solar-transport",
       "focusUnitIds": [
         "solar-transport"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Pressure support drops inside a star. Which change does gravity produce first?",
-      "explanation": "Gravity pulls material inward when the outward pressure gradient becomes too small.",
-      "source": "Lecture 9, pp. 18–25 · Lecture 10, pp. 9,18–20",
+      "prompt": "Which process is NOT a major way energy travels through the Sun’s interior?",
+      "choices": [
+        "Radiative diffusion",
+        "Convection",
+        "Conduction"
+      ],
+      "answer": 2,
+      "explanation": "The major interior transport processes are radiative diffusion and convection.",
+      "source": "Lecture 10, solar energy transport",
       "sourceUrl": "#/topic/focus/solar-transport",
-      "sourcePassage": "Radiation transports energy through the radiative zone. Rising hot gas and sinking cool gas carry energy through the convective zone. An outward pressure gradient balances gravity in a stable Sun.",
+      "sourcePassage": "The major interior transport processes are radiative diffusion and convection.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Contraction",
-        "Unchanged size",
-        "Expansion"
-      ],
-      "answer": 0,
-      "block": "A3"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-33",
-      "rootId": "final-exam-item-mock-a-33",
-      "moduleId": "final-focus-binaries",
-      "conceptId": "final-exam-concept-focus-binaries",
+      "id": "final-exam-item-mock-a-16",
+      "rootId": "final-exam-item-mock-a-16",
+      "moduleId": "final-focus-matter",
+      "conceptId": "final-exam-concept-focus-matter",
       "focusUnitIds": [
-        "binaries"
+        "matter"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "In a classical nova, where does the fuel ignite?",
-      "explanation": "Transferred hydrogen accumulates on the white dwarf and ignites at its surface.",
-      "source": "Lecture 26, pp. 6–9,14–23 · Lecture 27, pp. 6–16 · Lecture 28, pp. 4–13",
-      "sourceUrl": "#/topic/focus/binaries",
-      "sourcePassage": "Mass curves the path of passing light, including near a white dwarf or neutron star. In a close binary, material can flow through the inner Lagrangian point into a disk. In a classical nova, surface fuel ignites on a white dwarf. A Type Ia explosion disrupts a white dwarf. Surface bursts on a neutron star emit X-rays. Short gamma-ray bursts can follow a merger of compact stars.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
+      "prompt": "Which signal is NOT electromagnetic radiation?",
       "choices": [
-        "Inside an event horizon",
-        "Throughout an iron core",
-        "In the donor's outer wind",
-        "On a white dwarf's surface"
-      ],
-      "answer": 3,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-a-42",
-      "rootId": "final-exam-item-mock-a-42",
-      "moduleId": "final-focus-rotation",
-      "conceptId": "final-exam-concept-focus-rotation",
-      "focusUnitIds": [
-        "rotation"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select the outer measured speed that supports an extended dark halo.",
-      "explanation": "The observed outer speeds stay high where the visible-matter prediction falls.",
-      "source": "Lecture 32, pp. 18–21 · Lecture 35, pp. 9,15",
-      "sourceUrl": "#/topic/focus/rotation",
-      "sourcePassage": "Far out in the disk, stars orbit faster than the visible matter predicts. The roughly flat rotation curve points to additional mass extending beyond the bright disk.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/rotation.jpg",
-        "caption": "Orbital speed against galactic radius, with measured speeds and a visible-matter prediction.",
-        "alt": "Orbital speed against galactic radius, with measured speeds and a visible-matter prediction."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 82,
-          "y": 53
-        },
-        {
-          "label": "B",
-          "x": 22,
-          "y": 52
-        },
-        {
-          "label": "C",
-          "x": 82,
-          "y": 25
-        },
-        {
-          "label": "D",
-          "x": 15,
-          "y": 76
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "Radio waves",
+        "X-rays",
+        "Gravitational waves",
+        "Gamma rays"
       ],
       "answer": 2,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-a-48",
-      "rootId": "final-exam-item-mock-a-48",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which geometry fits a universe with the critical total density?",
-      "explanation": "The critical density marks the flat case in the course's geometry comparison.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
+      "explanation": "Gravitational waves are disturbances of spacetime, not electromagnetic waves.",
+      "source": "Lecture 4, electromagnetic spectrum",
+      "sourceUrl": "#/topic/focus/matter",
+      "sourcePassage": "Gravitational waves are disturbances of spacetime, not electromagnetic waves.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Closed",
-        "Open",
-        "Flat"
-      ],
-      "answer": 2,
-      "block": "C4"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-a-36",
-      "rootId": "final-exam-item-mock-a-36",
-      "moduleId": "final-focus-central-orbits",
-      "conceptId": "final-exam-concept-focus-central-orbits",
-      "focusUnitIds": [
-        "central-orbits"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A star traces a tight ellipse around Sagittarius A*. What does that ellipse help weigh?",
-      "explanation": "The orbit constrains the mass inside it.",
-      "source": "Lecture 33, pp. 9–10,25",
-      "sourceUrl": "#/topic/focus/central-orbits",
-      "sourcePassage": "Positions and Doppler measurements trace the central stars' orbits. Their speeds and orbital sizes reveal the mass enclosed inside those orbits. This measures the central black hole.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "The Galactic nucleus",
-        "The stellar disk",
-        "The entire dark halo",
-        "The Local Group"
-      ],
-      "answer": 0,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-a-32",
-      "rootId": "final-exam-item-mock-a-32",
-      "moduleId": "final-focus-remnants",
-      "conceptId": "final-exam-concept-focus-remnants",
-      "focusUnitIds": [
-        "remnants"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A remnant pulses as a narrow beam sweeps past Earth. What sets the interval between sweeps?",
-      "explanation": "A pulsar's beam turns with its neutron star.",
-      "source": "Lecture 24, pp. 7–11,24,29–37 · Lecture 25, pp. 13–26 · Lecture 29, pp. 9–12",
-      "sourceUrl": "#/topic/focus/remnants",
-      "sourcePassage": "A massive star can undergo core collapse and release most of the collapse energy in neutrinos. A pulsar is a rotating neutron star whose beam sweeps across us. Type II spectra show hydrogen. In a very massive oxygen-rich core, creation of electron–positron pairs reduces radiation pressure and can trigger explosive burning.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Rotation of the remnant",
-        "Pulsation of a Cepheid",
-        "Fusion in a companion",
-        "Expansion of its shell"
-      ],
-      "answer": 0,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-a-45",
-      "rootId": "final-exam-item-mock-a-45",
-      "moduleId": "final-focus-dark",
-      "conceptId": "final-exam-concept-focus-dark",
-      "focusUnitIds": [
-        "dark"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observation does NOT trace extra gravitating mass in a galaxy cluster?",
-      "explanation": "The foreground star's color measures the star's own properties.",
-      "source": "Lecture 35, pp. 9–20,24–25",
-      "sourceUrl": "#/topic/focus/dark",
-      "sourcePassage": "Galaxy speeds, gravitational lensing and merging clusters reveal mass beyond the luminous matter. In the Bullet Cluster the hot gas and lensing mass peak in different places. Dark matter's gravity helped structure grow.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Fast cluster galaxy motions",
-        "The temperature of trapped gas",
-        "The color of one foreground star",
-        "Lensing of background galaxies"
-      ],
-      "answer": 2,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-a-12",
-      "rootId": "final-exam-item-mock-a-12",
+      "id": "final-exam-item-mock-a-17",
+      "rootId": "final-exam-item-mock-a-17",
       "moduleId": "final-focus-solar-core",
       "conceptId": "final-exam-concept-focus-solar-core",
       "focusUnitIds": [
         "solar-core"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "When hydrogen fuses into helium, what becomes of the missing mass?",
-      "explanation": "The products carry energy corresponding to the mass difference.",
-      "source": "Lecture 9, pp. 6–14 · Lecture 10, pp. 5–8",
+      "prompt": "Which particle is NOT a product of the proton–proton chain?",
+      "choices": [
+        "Positron",
+        "Neutrino",
+        "Electron",
+        "Helium nucleus"
+      ],
+      "answer": 2,
+      "explanation": "The chain produces helium, positrons, neutrinos and energy; an electron is not one of its listed products.",
+      "source": "Lecture 9, proton–proton chain",
       "sourceUrl": "#/topic/focus/solar-core",
-      "sourcePassage": "In the Sun's core, hydrogen nuclei ultimately form helium. A little mass becomes energy. Neutrinos escape readily and provide direct evidence of reactions in the core.",
+      "sourcePassage": "The chain produces helium, positrons, neutrinos and energy; an electron is not one of its listed products.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-a-18",
+      "rootId": "final-exam-item-mock-a-18",
+      "moduleId": "final-focus-parallax",
+      "conceptId": "final-exam-concept-focus-parallax",
+      "focusUnitIds": [
+        "parallax"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Star A has half the parallax of star B. How do their distances compare? Hint: d = 1/p.",
       "choices": [
-        "It stays in unfused hydrogen",
-        "It is released as energy",
-        "It becomes additional electrons",
-        "It remains as helium mass"
+        "A is twice as far away",
+        "B is twice as far away",
+        "They are equally distant",
+        "A is four times as far away"
+      ],
+      "answer": 0,
+      "explanation": "Distance and parallax are inversely related: half the angle means twice the distance.",
+      "source": "Lecture 13, pp. 13–16",
+      "sourceUrl": "#/topic/focus/parallax",
+      "sourcePassage": "Distance and parallax are inversely related: half the angle means twice the distance.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-19",
+      "rootId": "final-exam-item-mock-a-19",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Absolute magnitude is the brightness a star would have at:",
+      "choices": [
+        "1 parsec",
+        "10 parsecs",
+        "100 parsecs",
+        "1000 parsecs"
       ],
       "answer": 1,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-a-04",
-      "rootId": "final-exam-item-mock-a-04",
-      "moduleId": "final-focus-band-target",
-      "conceptId": "final-exam-concept-focus-band-target",
-      "focusUnitIds": [
-        "band-target"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which band best reveals the very hot gas inside a supernova remnant?",
-      "explanation": "Shock-heated gas emits X-rays, while the optical picture can emphasize filaments.",
-      "source": "Lecture 7, pp. 12–22",
-      "sourceUrl": "#/topic/focus/band-target",
-      "sourcePassage": "Cool dust radiates in the infrared. Very hot plasma radiates X-rays. Massive young stars are bright in the ultraviolet. Radio observations can trace cold neutral hydrogen.",
+      "explanation": "Absolute magnitude places the star at a standard distance of 10 parsecs.",
+      "source": "Lecture 14, pp. 9–15",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "Absolute magnitude places the star at a standard distance of 10 parsecs.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Visible",
-        "Radio",
-        "Infrared",
-        "X-ray"
-      ],
-      "answer": 3,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-a-06",
-      "rootId": "final-exam-item-mock-a-06",
-      "moduleId": "final-focus-gas-spectra",
-      "conceptId": "final-exam-concept-focus-gas-spectra",
-      "focusUnitIds": [
-        "gas-spectra"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which strip shows light from hot gas viewed against a dark background?",
-      "explanation": "The middle strip has bright lines on a dark background.",
-      "source": "Lecture 6, pp. 11–16 · Lecture 22, pp. 22–23",
-      "sourceUrl": "#/topic/focus/gas-spectra",
-      "sourcePassage": "A dense hot source gives a continuous spectrum. Hot thin gas gives bright emission lines. Cooler gas in front of a bright continuous source produces dark absorption lines. Planetary-nebula gas glows in emission.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "media": {
-        "src": "focus-figures/spectra.jpg",
-        "caption": "Three spectra labeled A, B and C, ordered from shorter to longer wavelength.",
-        "alt": "Three spectra labeled A, B and C, ordered from shorter to longer wavelength."
-      },
-      "choices": [
-        "Strip A",
-        "Strip B",
-        "Strip C"
-      ],
-      "answer": 1,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-a-35",
-      "rootId": "final-exam-item-mock-a-35",
-      "moduleId": "final-focus-mw-dust",
-      "conceptId": "final-exam-concept-focus-mw-dust",
-      "focusUnitIds": [
-        "mw-dust"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What hid the Galaxy's true extent from early visible-light star counts?",
-      "explanation": "Dust blocked the light from more distant disk stars.",
-      "source": "Lecture 31, pp. 10–11,17–19",
-      "sourceUrl": "#/topic/focus/mw-dust",
-      "sourcePassage": "Dust in the Galactic plane hides distant stars in visible light. Near-infrared observations reveal stars behind the dust. Far-infrared observations trace the emission of the dust itself.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Expansion of the universe",
-        "The central black hole",
-        "A lack of nearby stars",
-        "Dust in the disk"
-      ],
-      "answer": 3,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-a-31",
-      "rootId": "final-exam-item-mock-a-31",
-      "moduleId": "final-focus-lifetime",
-      "conceptId": "final-exam-concept-focus-lifetime",
-      "focusUnitIds": [
-        "lifetime"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A star has twice the Sun's mass and eight times its luminosity. What is its relative lifetime? Hint: t = M/L.",
-      "explanation": "Two divided by eight is one quarter of the solar lifetime.",
-      "source": "Lecture 19, pp. 15–19 · Lecture 20, pp. 4–6",
-      "sourceUrl": "#/topic/focus/lifetime",
-      "sourcePassage": "Fuel supply scales with mass and its use scales with luminosity. In solar units, lifetime relative to the Sun equals mass divided by luminosity. For 20 solar masses and 2,000 solar luminosities, the result is one hundredth of the Sun's lifetime.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "One half",
-        "Four times",
-        "Sixteen times",
-        "One quarter"
-      ],
-      "answer": 3,
-      "block": "B3"
+      "block": "B"
     },
     {
       "id": "final-exam-item-mock-a-20",
@@ -5725,59 +4774,1033 @@ window.ASTRFinalCourse={
         "hr"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which listed spectral class is immediately hotter than G?",
-      "explanation": "The temperature sequence is O, B, A, F, G, K, M.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
+      "prompt": "Select the star at 15,000 K and 0.01 times the Sun’s luminosity.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "Star C lies at 15,000 K on the horizontal axis and 0.01 solar luminosity on the vertical axis.",
+      "source": "Lecture 16, pp. 11–14",
       "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
+      "sourcePassage": "Star C lies at 15,000 K on the horizontal axis and 0.01 solar luminosity on the vertical axis.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "B",
+      "hrTask": "plot",
+      "media": {
+        "src": "focus-figures/hr-remake-a.svg",
+        "alt": "H–R diagram with numbered temperature and luminosity axes and four labeled stars.",
+        "caption": "H–R diagram · luminosity in solar units"
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 38.98511,
+          "y": 27.29258,
+          "temperatureK": 15000,
+          "luminositySolar": 100
+        },
+        {
+          "label": "B",
+          "x": 82.93438,
+          "y": 27.29258,
+          "temperatureK": 4000,
+          "luminositySolar": 100
+        },
+        {
+          "label": "C",
+          "x": 38.98511,
+          "y": 62.22707,
+          "temperatureK": 15000,
+          "luminositySolar": 0.01
+        },
+        {
+          "label": "D",
+          "x": 82.93438,
+          "y": 62.22707,
+          "temperatureK": 4000,
+          "luminositySolar": 0.01
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-a-21",
+      "rootId": "final-exam-item-mock-a-21",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A star has a temperature of 20,000 K and luminosity of 0.001 Suns. What type is it?",
+      "choices": [
+        "Red giant",
+        "White dwarf",
+        "Red supergiant",
+        "Cool main-sequence star"
+      ],
+      "answer": 1,
+      "explanation": "A hot but very faint star lies in the white-dwarf region of the H–R diagram.",
+      "source": "Lecture 16, pp. 11–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "A hot but very faint star lies in the white-dwarf region of the H–R diagram.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "F",
-        "M",
-        "K",
-        "A"
-      ],
-      "answer": 0,
-      "block": "B1"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-a-07",
-      "rootId": "final-exam-item-mock-a-07",
-      "moduleId": "final-focus-light",
-      "conceptId": "final-exam-concept-focus-light",
+      "id": "final-exam-item-mock-a-22",
+      "rootId": "final-exam-item-mock-a-22",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
       "focusUnitIds": [
-        "light"
+        "hr"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Arrange these photons from lowest to highest energy.",
-      "explanation": "Photon energy rises as wavelength decreases.",
-      "source": "Lecture 4, pp. 17–22 · Lecture 5, pp. 16–22 · Lecture 6, pp. 4–6",
-      "sourceUrl": "#/topic/focus/light",
-      "sourcePassage": "Shorter wavelength means higher frequency and photon energy. A hotter blackbody peaks at a shorter wavelength. Its energy emitted per unit surface area rises as the fourth power of temperature.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
+      "prompt": "Order the plotted stars from smallest to largest radius.",
       "choices": [
-        "Red light",
-        "Violet light",
-        "Ultraviolet",
-        "Infrared"
+        "A",
+        "C",
+        "B"
       ],
       "answer": [
-        3,
         0,
         1,
         2
       ],
-      "block": "A2"
+      "explanation": "The stars have equal luminosity. The hotter star needs less surface area: A is smallest, then C, then B.",
+      "source": "Lecture 16, pp. 13–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "The stars have equal luminosity. The hotter star needs less surface area: A is smallest, then C, then B.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "B",
+      "hrTask": "radius-order",
+      "media": {
+        "src": "focus-figures/hr-radii-a.svg",
+        "alt": "H–R diagram showing three stars on numbered temperature and luminosity axes.",
+        "caption": "Compare the plotted stars."
+      }
+    },
+    {
+      "id": "final-exam-item-mock-a-23",
+      "rootId": "final-exam-item-mock-a-23",
+      "moduleId": "final-focus-clouds",
+      "conceptId": "final-exam-concept-focus-clouds",
+      "focusUnitIds": [
+        "clouds"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Select the reflection nebula in this photograph.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "The blue region reflects and scatters light from nearby stars.",
+      "source": "Lecture 18, p. 14",
+      "sourceUrl": "#/topic/focus/clouds",
+      "sourcePassage": "The blue region reflects and scatters light from nearby stars.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "B",
+      "media": {
+        "src": "focus-figures/neb-blue.jpg",
+        "caption": "A nebular field with pink gas, dark lanes and a blue reflection region.",
+        "alt": "A nebular field with pink gas, dark lanes and a blue reflection region."
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 65,
+          "y": 78
+        },
+        {
+          "label": "B",
+          "x": 56,
+          "y": 58
+        },
+        {
+          "label": "C",
+          "x": 42,
+          "y": 27
+        },
+        {
+          "label": "D",
+          "x": 88,
+          "y": 88
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-a-24",
+      "rootId": "final-exam-item-mock-a-24",
+      "moduleId": "final-focus-clouds",
+      "conceptId": "final-exam-concept-focus-clouds",
+      "focusUnitIds": [
+        "clouds"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which events can compress gas and trigger star formation?",
+      "choices": [
+        "A nearby supernova shock",
+        "Colliding molecular clouds",
+        "Colliding galaxies",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Each event can compress gas, helping gravity start the collapse that forms stars.",
+      "source": "Lecture 19, star-formation triggers",
+      "sourceUrl": "#/topic/focus/clouds",
+      "sourcePassage": "Each event can compress gas, helping gravity start the collapse that forms stars.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-25",
+      "rootId": "final-exam-item-mock-a-25",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "About 90% of stars occupy which part of the H–R diagram?",
+      "choices": [
+        "Main sequence",
+        "White-dwarf region",
+        "Giant region",
+        "Supergiant region"
+      ],
+      "answer": 0,
+      "explanation": "Most stars spend most of their lives on the main sequence, which contains about 90% of stars.",
+      "source": "Lecture 16, main-sequence population",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "Most stars spend most of their lives on the main sequence, which contains about 90% of stars.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-26",
+      "rootId": "final-exam-item-mock-a-26",
+      "moduleId": "final-focus-lifetime",
+      "conceptId": "final-exam-concept-focus-lifetime",
+      "focusUnitIds": [
+        "lifetime"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A star has 4 solar masses and 40 solar luminosities. What is its lifetime relative to the Sun? Hint: t = M/L.",
+      "choices": [
+        "One tenth",
+        "One hundredth",
+        "Ten times",
+        "Forty times"
+      ],
+      "answer": 0,
+      "explanation": "4/40 = 1/10 of the Sun’s main-sequence lifetime.",
+      "source": "Lecture 19, pp. 15–19",
+      "sourceUrl": "#/topic/focus/lifetime",
+      "sourcePassage": "4/40 = 1/10 of the Sun’s main-sequence lifetime.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-27",
+      "rootId": "final-exam-item-mock-a-27",
+      "moduleId": "final-focus-fusion",
+      "conceptId": "final-exam-concept-focus-fusion",
+      "focusUnitIds": [
+        "fusion"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Order these reactions from least to most sensitive to temperature.",
+      "choices": [
+        "Proton–proton chain",
+        "CNO cycle",
+        "Triple-alpha",
+        "Silicon burning"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The four-reaction order is pp, CNO, triple-alpha, then silicon burning.",
+      "source": "Returned Exam 2, Q14; Lecture 20, pp. 10–16",
+      "sourceUrl": "#/topic/focus/fusion",
+      "sourcePassage": "The four-reaction order is pp, CNO, triple-alpha, then silicon burning.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-28",
+      "rootId": "final-exam-item-mock-a-28",
+      "moduleId": "final-focus-stages",
+      "conceptId": "final-exam-concept-focus-stages",
+      "focusUnitIds": [
+        "stages"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Put all seven stages of a Sun-like star in time order.",
+      "choices": [
+        "T Tauri star",
+        "Main sequence",
+        "Red giant branch",
+        "Horizontal branch",
+        "Asymptotic giant branch",
+        "Planetary nebula",
+        "White dwarf"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "A Sun-like star forms, burns hydrogen on the main sequence, passes through red-giant, horizontal-branch and AGB stages, sheds a planetary nebula and leaves a white dwarf.",
+      "source": "Lecture 22, pp. 7–23",
+      "sourceUrl": "#/topic/focus/stages",
+      "sourcePassage": "A Sun-like star forms, burns hydrogen on the main sequence, passes through red-giant, horizontal-branch and AGB stages, sheds a planetary nebula and leaves a white dwarf.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-29",
+      "rootId": "final-exam-item-mock-a-29",
+      "moduleId": "final-focus-cluster-color",
+      "conceptId": "final-exam-concept-focus-cluster-color",
+      "focusUnitIds": [
+        "cluster-color"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Select the name of the oldest open cluster on this H–R diagram.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "M67 has the lowest open-cluster main-sequence turnoff in this plot. M3 is a globular cluster.",
+      "source": "Lecture 21, p. 10",
+      "sourceUrl": "#/topic/focus/cluster-color",
+      "sourcePassage": "M67 has the lowest open-cluster main-sequence turnoff in this plot. M3 is a globular cluster.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "B",
+      "media": {
+        "src": "evidence/figures/returned-2-17.jpg",
+        "alt": "Color–magnitude diagram with named clusters and main-sequence turnoffs.",
+        "caption": "Cluster color–magnitude diagram. Use the letter beside a cluster name."
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 64,
+          "y": 31
+        },
+        {
+          "label": "B",
+          "x": 83,
+          "y": 51.5
+        },
+        {
+          "label": "C",
+          "x": 45,
+          "y": 34.8
+        },
+        {
+          "label": "D",
+          "x": 40,
+          "y": 9
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-a-30",
+      "rootId": "final-exam-item-mock-a-30",
+      "moduleId": "final-focus-cluster-color",
+      "conceptId": "final-exam-concept-focus-cluster-color",
+      "focusUnitIds": [
+        "cluster-color"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which group generally contains the older stars?",
+      "choices": [
+        "Open clusters",
+        "Globular clusters"
+      ],
+      "answer": 1,
+      "explanation": "Globular clusters generally contain older stars than open clusters.",
+      "source": "Lecture 21, pp. 19–22",
+      "sourceUrl": "#/topic/focus/cluster-color",
+      "sourcePassage": "Globular clusters generally contain older stars than open clusters.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-31",
+      "rootId": "final-exam-item-mock-a-31",
+      "moduleId": "final-focus-remnants",
+      "conceptId": "final-exam-concept-focus-remnants",
+      "focusUnitIds": [
+        "remnants"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why can a rotating neutron star appear to flash repeatedly?",
+      "choices": [
+        "It expands and contracts",
+        "Its magnetic beam sweeps past Earth because its magnetic and rotation axes point in different directions",
+        "Its core explodes each rotation"
+      ],
+      "answer": 1,
+      "explanation": "The misaligned magnetic beam acts like a lighthouse as the neutron star rotates.",
+      "source": "Lecture 25, pp. 13–26",
+      "sourceUrl": "#/topic/focus/remnants",
+      "sourcePassage": "The misaligned magnetic beam acts like a lighthouse as the neutron star rotates.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-32",
+      "rootId": "final-exam-item-mock-a-32",
+      "moduleId": "final-focus-elements",
+      "conceptId": "final-exam-concept-focus-elements",
+      "focusUnitIds": [
+        "elements"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Elements such as uranium are produced during:",
+      "choices": [
+        "The Big Bang",
+        "Low-mass stellar cores",
+        "Supernova explosions",
+        "Planetary atmospheres"
+      ],
+      "answer": 2,
+      "explanation": "Elements heavier than iron are produced in supernova explosions.",
+      "source": "Lecture 23, pp. 17–20",
+      "sourceUrl": "#/topic/focus/elements",
+      "sourcePassage": "Elements heavier than iron are produced in supernova explosions.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-33",
+      "rootId": "final-exam-item-mock-a-33",
+      "moduleId": "final-focus-binaries",
+      "conceptId": "final-exam-concept-focus-binaries",
+      "focusUnitIds": [
+        "binaries"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which compact objects can bend passing light through gravity?",
+      "choices": [
+        "White dwarfs",
+        "Neutron stars",
+        "Black holes",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Gravity from all three types curves spacetime and bends passing light.",
+      "source": "Lecture 26, pp. 6–9",
+      "sourceUrl": "#/topic/focus/binaries",
+      "sourcePassage": "Gravity from all three types curves spacetime and bends passing light.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-34",
+      "rootId": "final-exam-item-mock-a-34",
+      "moduleId": "final-focus-remnants",
+      "conceptId": "final-exam-concept-focus-remnants",
+      "focusUnitIds": [
+        "remnants"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which star is most likely to leave a black hole?",
+      "choices": [
+        "A 1-solar-mass star",
+        "A 2-solar-mass star",
+        "A 6-solar-mass star",
+        "A 40-solar-mass star"
+      ],
+      "answer": 3,
+      "explanation": "The most massive progenitor in this list is the likely black-hole progenitor.",
+      "source": "Lecture 23, pp. 18–20",
+      "sourceUrl": "#/topic/focus/remnants",
+      "sourcePassage": "The most massive progenitor in this list is the likely black-hole progenitor.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-a-35",
+      "rootId": "final-exam-item-mock-a-35",
+      "moduleId": "final-focus-mw-dust",
+      "conceptId": "final-exam-concept-focus-mw-dust",
+      "focusUnitIds": [
+        "mw-dust"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why did early star counts make the Sun appear near the Galaxy’s center?",
+      "choices": [
+        "Dust hid distant stars, leaving only our local neighborhood visible",
+        "All stars orbit the Sun",
+        "The Milky Way has no disk",
+        "Nearby stars emit no light"
+      ],
+      "answer": 0,
+      "explanation": "Dust blocked distant stars in the disk, so the visible sample was centered on our own neighborhood.",
+      "source": "Lecture 31, pp. 10–11",
+      "sourceUrl": "#/topic/focus/mw-dust",
+      "sourcePassage": "Dust blocked distant stars in the disk, so the visible sample was centered on our own neighborhood.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-36",
+      "rootId": "final-exam-item-mock-a-36",
+      "moduleId": "final-focus-populations",
+      "conceptId": "final-exam-concept-focus-populations",
+      "focusUnitIds": [
+        "populations"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Where are young Population I stars most common in the Milky Way?",
+      "choices": [
+        "The disk",
+        "Old globular clusters",
+        "The outer halo"
+      ],
+      "answer": 0,
+      "explanation": "The disk contains gas, active star formation and young Population I stars.",
+      "source": "Lecture 32, pp. 9–10",
+      "sourceUrl": "#/topic/focus/populations",
+      "sourcePassage": "The disk contains gas, active star formation and young Population I stars.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-37",
+      "rootId": "final-exam-item-mock-a-37",
+      "moduleId": "final-focus-central-orbits",
+      "conceptId": "final-exam-concept-focus-central-orbits",
+      "focusUnitIds": [
+        "central-orbits"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "How do astronomers measure the mass of Sagittarius A*?",
+      "choices": [
+        "By counting its visible sunspots",
+        "By measuring nearby stellar orbits and calculating the mass needed to produce those motions",
+        "By measuring its surface temperature",
+        "By counting spiral arms"
+      ],
+      "answer": 1,
+      "explanation": "The motions of stars orbiting the Galactic center reveal its central mass.",
+      "source": "Lecture 33, pp. 10,25",
+      "sourceUrl": "#/topic/focus/central-orbits",
+      "sourcePassage": "The motions of stars orbiting the Galactic center reveal its central mass.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-38",
+      "rootId": "final-exam-item-mock-a-38",
+      "moduleId": "final-focus-galaxy-types",
+      "conceptId": "final-exam-concept-focus-galaxy-types",
+      "focusUnitIds": [
+        "galaxy-types"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which elliptical-galaxy label describes the most elongated shape?",
+      "choices": [
+        "E0",
+        "E2",
+        "E4",
+        "E7"
+      ],
+      "answer": 3,
+      "explanation": "Increasing E number indicates a more elongated projected elliptical shape; E7 is the largest listed number.",
+      "source": "Lecture 33, pp. 16–18",
+      "sourceUrl": "#/topic/focus/galaxy-types",
+      "sourcePassage": "Increasing E number indicates a more elongated projected elliptical shape; E7 is the largest listed number.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-39",
+      "rootId": "final-exam-item-mock-a-39",
+      "moduleId": "final-focus-galaxy-types",
+      "conceptId": "final-exam-concept-focus-galaxy-types",
+      "focusUnitIds": [
+        "galaxy-types"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "What does Hubble’s tuning fork classify?",
+      "choices": [
+        "The evolution of every galaxy",
+        "Galaxy shapes",
+        "The ages of stars",
+        "The sizes of planetary systems"
+      ],
+      "answer": 1,
+      "explanation": "The tuning fork sorts galaxy shapes; it is not an evolutionary path from ellipticals to spirals.",
+      "source": "Lecture 33, pp. 16–19",
+      "sourceUrl": "#/topic/focus/galaxy-types",
+      "sourcePassage": "The tuning fork sorts galaxy shapes; it is not an evolutionary path from ellipticals to spirals.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-40",
+      "rootId": "final-exam-item-mock-a-40",
+      "moduleId": "final-focus-ladder",
+      "conceptId": "final-exam-concept-focus-ladder",
+      "focusUnitIds": [
+        "ladder"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A galaxy recedes at 7200 km/s. What is its distance? Hint: v = H₀d; H₀ = 72 km/s/Mpc.",
+      "choices": [
+        "10 Mpc",
+        "100 Mpc",
+        "1000 Mpc",
+        "7200 Mpc"
+      ],
+      "answer": 1,
+      "explanation": "d = v/H₀ = 7200/72 = 100 Mpc.",
+      "source": "Lecture 34, p. 28",
+      "sourceUrl": "#/topic/focus/ladder",
+      "sourcePassage": "d = v/H₀ = 7200/72 = 100 Mpc.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-41",
+      "rootId": "final-exam-item-mock-a-41",
+      "moduleId": "final-focus-ladder",
+      "conceptId": "final-exam-concept-focus-ladder",
+      "focusUnitIds": [
+        "ladder"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A Cepheid’s pulsation period lets astronomers determine its:",
+      "choices": [
+        "Luminosity",
+        "Chemical age",
+        "Rotation speed",
+        "Number of planets"
+      ],
+      "answer": 0,
+      "explanation": "The period–luminosity relation provides the Cepheid’s luminosity for distance measurements.",
+      "source": "Lecture 34, pp. 17–18",
+      "sourceUrl": "#/topic/focus/ladder",
+      "sourcePassage": "The period–luminosity relation provides the Cepheid’s luminosity for distance measurements.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-42",
+      "rootId": "final-exam-item-mock-a-42",
+      "moduleId": "final-focus-rotation",
+      "conceptId": "final-exam-concept-focus-rotation",
+      "focusUnitIds": [
+        "rotation"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Fast rotation in the outer parts of a galaxy indicates:",
+      "choices": [
+        "More mass than the visible matter accounts for",
+        "No gravity in the disk",
+        "All mass is at the center",
+        "The galaxy is not rotating"
+      ],
+      "answer": 0,
+      "explanation": "The outer orbital speeds require additional gravitating mass beyond the visible stars and gas.",
+      "source": "Lecture 35, pp. 9–15",
+      "sourceUrl": "#/topic/focus/rotation",
+      "sourcePassage": "The outer orbital speeds require additional gravitating mass beyond the visible stars and gas.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-43",
+      "rootId": "final-exam-item-mock-a-43",
+      "moduleId": "final-focus-dark",
+      "conceptId": "final-exam-concept-focus-dark",
+      "focusUnitIds": [
+        "dark"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The blue mass map of the Bullet Cluster is obtained from:",
+      "choices": [
+        "Gravitational lensing",
+        "Visible color alone",
+        "Sunspot counts",
+        "Cepheid periods"
+      ],
+      "answer": 0,
+      "explanation": "Gravitational lensing maps the mass; X-rays locate the hot gas.",
+      "source": "Lecture 35, p. 14",
+      "sourceUrl": "#/topic/focus/dark",
+      "sourcePassage": "Gravitational lensing maps the mass; X-rays locate the hot gas.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-44",
+      "rootId": "final-exam-item-mock-a-44",
+      "moduleId": "final-focus-agn",
+      "conceptId": "final-exam-concept-focus-agn",
+      "focusUnitIds": [
+        "agn"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "What supplies most of a quasar’s energy?",
+      "choices": [
+        "Hydrogen fusion throughout the galaxy",
+        "Matter falling toward a supermassive black hole",
+        "Reflected sunlight",
+        "Radioactive planets"
+      ],
+      "answer": 1,
+      "explanation": "Accretion onto the central supermassive black hole releases the energy that powers the quasar.",
+      "source": "Lecture 36, p. 14",
+      "sourceUrl": "#/topic/focus/agn",
+      "sourcePassage": "Accretion onto the central supermassive black hole releases the energy that powers the quasar.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-45",
+      "rootId": "final-exam-item-mock-a-45",
+      "moduleId": "final-focus-agn",
+      "conceptId": "final-exam-concept-focus-agn",
+      "focusUnitIds": [
+        "agn"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "An active galaxy’s jet points almost directly toward Earth. It appears as a:",
+      "choices": [
+        "Blazar",
+        "Planetary nebula",
+        "Type II supernova",
+        "Globular cluster"
+      ],
+      "answer": 0,
+      "explanation": "A blazar is an active nucleus viewed nearly along its jet.",
+      "source": "Lecture 36, pp. 20–23",
+      "sourceUrl": "#/topic/focus/agn",
+      "sourcePassage": "A blazar is an active nucleus viewed nearly along its jet.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-46",
+      "rootId": "final-exam-item-mock-a-46",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The cosmic microwave background is light left over from:",
+      "choices": [
+        "The early hot universe",
+        "The Sun’s atmosphere",
+        "A nearby supernova",
+        "The Galactic center"
+      ],
+      "answer": 0,
+      "explanation": "The CMB is radiation from the early universe, stretched to microwave wavelengths as space expanded.",
+      "source": "Lecture 37, pp. 10–12",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "The CMB is radiation from the early universe, stretched to microwave wavelengths as space expanded.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-47",
+      "rootId": "final-exam-item-mock-a-47",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "What is associated with the accelerated expansion of the universe?",
+      "choices": [
+        "Dark energy",
+        "Interstellar dust",
+        "Solar wind",
+        "Neutrino cooling of stars"
+      ],
+      "answer": 0,
+      "explanation": "Dark energy is associated with the acceleration of cosmic expansion.",
+      "source": "Lecture 37, pp. 20–21",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "Dark energy is associated with the acceleration of cosmic expansion.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-48",
+      "rootId": "final-exam-item-mock-a-48",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which Hubble constant gives the older estimated universe? Hint: age ∝ 1/H₀.",
+      "choices": [
+        "50 km/s/Mpc",
+        "100 km/s/Mpc",
+        "Both give the same age"
+      ],
+      "answer": 0,
+      "explanation": "A smaller Hubble constant gives a larger inverse and therefore an older estimated age.",
+      "source": "Lecture 37, pp. 26,31",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "A smaller Hubble constant gives a larger inverse and therefore an older estimated age.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-49",
+      "rootId": "final-exam-item-mock-a-49",
+      "moduleId": "final-focus-signals",
+      "conceptId": "final-exam-concept-focus-signals",
+      "focusUnitIds": [
+        "signals"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which spacecraft has traveled farthest from Earth?",
+      "choices": [
+        "Cassini",
+        "New Horizons",
+        "Voyager 1",
+        "Apollo 11"
+      ],
+      "answer": 2,
+      "explanation": "Voyager 1 is the farthest human-made spacecraft in the lecture.",
+      "source": "Lecture 38, pp. 21,31",
+      "sourceUrl": "#/topic/focus/signals",
+      "sourcePassage": "Voyager 1 is the farthest human-made spacecraft in the lecture.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-a-50",
+      "rootId": "final-exam-item-mock-a-50",
+      "moduleId": "final-focus-signals",
+      "conceptId": "final-exam-concept-focus-signals",
+      "focusUnitIds": [
+        "signals"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which statement describes quantum entanglement?",
+      "choices": [
+        "It sends controllable messages faster than light",
+        "The particles share a quantum state, so their measured outcomes are correlated even when they are far apart",
+        "It works only inside a star",
+        "It has never been observed"
+      ],
+      "answer": 1,
+      "explanation": "Entangled particles have correlated outcomes. Entanglement does not provide faster-than-light messaging.",
+      "source": "Lecture 38, pp. 13,31",
+      "sourceUrl": "#/topic/focus/signals",
+      "sourcePassage": "Entangled particles have correlated outcomes. Entanglement does not provide faster-than-light messaging.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-01",
+      "rootId": "final-exam-item-mock-b-01",
+      "moduleId": "final-focus-matter",
+      "conceptId": "final-exam-concept-focus-matter",
+      "focusUnitIds": [
+        "matter"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "An atom loses an electron. Which quantity stays unchanged?",
+      "choices": [
+        "Its number of protons",
+        "Its electric charge",
+        "Its number of electrons"
+      ],
+      "answer": 0,
+      "explanation": "Losing an electron changes charge but does not change the nucleus or the number of protons.",
+      "source": "Lecture 3, p. 7",
+      "sourceUrl": "#/topic/focus/matter",
+      "sourcePassage": "Losing an electron changes charge but does not change the nucleus or the number of protons.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-b-02",
@@ -5788,190 +5811,371 @@ window.ASTRFinalCourse={
         "science"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Two models predict different spectra. Which result would help choose between them?",
-      "explanation": "A measurement can distinguish predictions.",
-      "source": "Lecture 1, pp. 5–7,13 · Lecture 2, pp. 13–14",
-      "sourceUrl": "#/topic/focus/science",
-      "sourcePassage": "Astronomy is a natural science. Astronomers use physical laws and observations to test explanations of the sky. Repeated tests can lead them to revise a model.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
+      "prompt": "Which result provides the strongest test of a scientific explanation?",
       "choices": [
-        "The date of the prediction",
-        "A second theoretical sketch",
-        "A vote among observers",
-        "An observed spectrum"
-      ],
-      "answer": 3,
-      "block": "A1"
-    },
-    {
-      "id": "final-exam-item-mock-b-46",
-      "rootId": "final-exam-item-mock-b-46",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What changed when electrons joined nuclei in the early universe?",
-      "explanation": "Removing most free electrons allowed photons to travel freely.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Photons scattered more frequently",
-        "Space became transparent to light",
-        "Hydrogen nuclei first appeared",
-        "The first heavy elements formed"
+        "A popular vote",
+        "A repeated observation that checks its prediction",
+        "A famous person’s opinion",
+        "An old tradition"
       ],
       "answer": 1,
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-b-42",
-      "rootId": "final-exam-item-mock-b-42",
-      "moduleId": "final-focus-dark",
-      "conceptId": "final-exam-concept-focus-dark",
-      "focusUnitIds": [
-        "dark"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Why does a dark-matter map often rely on gravity?",
-      "explanation": "Its gravitational effects are much easier to measure than its light.",
-      "source": "Lecture 35, pp. 9–20,24–25",
-      "sourceUrl": "#/topic/focus/dark",
-      "sourcePassage": "Galaxy speeds, gravitational lensing and merging clusters reveal mass beyond the luminous matter. In the Bullet Cluster the hot gas and lensing mass peak in different places. Dark matter's gravity helped structure grow.",
+      "explanation": "Scientific explanations are tested by observations and experiments that check their predictions.",
+      "source": "Lectures 1–2, scientific method",
+      "sourceUrl": "#/topic/focus/science",
+      "sourcePassage": "Scientific explanations are tested by observations and experiments that check their predictions.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-03",
+      "rootId": "final-exam-item-mock-b-03",
+      "moduleId": "final-focus-sky",
+      "conceptId": "final-exam-concept-focus-sky",
+      "focusUnitIds": [
+        "sky"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Stars that appear in one constellation must be at the same distance from Earth.",
       "choices": [
-        "Dark matter blocks all starlight",
-        "Dark matter emits mainly red light",
-        "Dark matter exists only inside stars",
-        "Dark matter interacts weakly with light"
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "A constellation is a pattern seen from Earth; its stars can be at very different distances.",
+      "source": "Lecture 3, constellations",
+      "sourceUrl": "#/topic/focus/sky",
+      "sourcePassage": "A constellation is a pattern seen from Earth; its stars can be at very different distances.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "true-false",
+      "type": "true-false",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-04",
+      "rootId": "final-exam-item-mock-b-04",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
+      "focusUnitIds": [
+        "light"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Order the electromagnetic bands from shortest to longest wavelength.",
+      "choices": [
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet",
+        "Visible",
+        "Infrared",
+        "Microwaves",
+        "Radio"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "Gamma rays have the shortest wavelengths; radio waves have the longest.",
+      "source": "Lecture 4, electromagnetic spectrum",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "Gamma rays have the shortest wavelengths; radio waves have the longest.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-05",
+      "rootId": "final-exam-item-mock-b-05",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
+      "focusUnitIds": [
+        "light"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which listed color has the greatest photon energy?",
+      "choices": [
+        "Red",
+        "Orange",
+        "Green",
+        "Violet"
       ],
       "answer": 3,
-      "block": "C3"
+      "explanation": "Higher frequency means higher photon energy; violet has the highest frequency among these colors.",
+      "source": "Lecture 4, visible-light frequencies",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "Higher frequency means higher photon energy; violet has the highest frequency among these colors.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-06",
+      "rootId": "final-exam-item-mock-b-06",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
+      "focusUnitIds": [
+        "light"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A surface cools to half its original temperature. What happens to its emitted energy per area? Hint: F ∝ T⁴.",
+      "choices": [
+        "It falls to one half",
+        "It falls to one quarter",
+        "It falls to one sixteenth",
+        "It stays the same"
+      ],
+      "answer": 2,
+      "explanation": "(1/2)⁴ = 1/16 of the original emission per unit surface area.",
+      "source": "Lecture 6, pp. 4–6",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "(1/2)⁴ = 1/16 of the original emission per unit surface area.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-b-07",
       "rootId": "final-exam-item-mock-b-07",
+      "moduleId": "final-focus-observatories",
+      "conceptId": "final-exam-concept-focus-observatories",
+      "focusUnitIds": [
+        "observatories"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Match each telescope with its observing band.",
+      "choices": [
+        "X-rays",
+        "Ultraviolet",
+        "Infrared",
+        "Gamma rays"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Chandra observes X-rays, GALEX ultraviolet, Webb infrared, and Swift detects gamma-ray bursts.",
+      "source": "Lecture 7, pp. 14–21",
+      "sourceUrl": "#/topic/focus/observatories",
+      "sourcePassage": "Chandra observes X-rays, GALEX ultraviolet, Webb infrared, and Swift detects gamma-ray bursts.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "match",
+      "type": "match",
+      "block": "A",
+      "rows": [
+        {
+          "label": "Chandra"
+        },
+        {
+          "label": "GALEX"
+        },
+        {
+          "label": "James Webb"
+        },
+        {
+          "label": "Swift burst detector"
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-b-08",
+      "rootId": "final-exam-item-mock-b-08",
+      "moduleId": "final-focus-placement",
+      "conceptId": "final-exam-concept-focus-placement",
+      "focusUnitIds": [
+        "placement"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which pair of bands can be observed from the ground?",
+      "choices": [
+        "Visible light and radio",
+        "X-rays and gamma rays",
+        "Gamma rays and ultraviolet",
+        "X-rays and visible light"
+      ],
+      "answer": 0,
+      "explanation": "The atmosphere transmits visible light and radio waves through major observing windows.",
+      "source": "Lecture 7, pp. 8–10",
+      "sourceUrl": "#/topic/focus/placement",
+      "sourcePassage": "The atmosphere transmits visible light and radio waves through major observing windows.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-09",
+      "rootId": "final-exam-item-mock-b-09",
       "moduleId": "final-focus-doppler",
       "conceptId": "final-exam-concept-focus-doppler",
       "focusUnitIds": [
         "doppler"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which motion gives the smallest Doppler shift at the same speed?",
-      "explanation": "Only the radial component contributes to the shift.",
+      "prompt": "A star moves across our line of sight. What Doppler shift does this motion produce?",
+      "choices": [
+        "A redshift",
+        "A blueshift",
+        "No shift"
+      ],
+      "answer": 2,
+      "explanation": "Sideways motion has no toward-or-away component and produces no ordinary radial Doppler shift.",
       "source": "Lecture 8, pp. 5–15",
       "sourceUrl": "#/topic/focus/doppler",
-      "sourcePassage": "For a source moving away, the whole pattern of spectral lines shifts to longer wavelengths. Motion toward us shifts the pattern blueward. Sideways motion has no radial component.",
+      "sourcePassage": "Sideways motion has no toward-or-away component and produces no ordinary radial Doppler shift.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Across the line of sight",
-        "Directly away from Earth",
-        "Directly toward Earth"
-      ],
-      "answer": 0,
-      "block": "A2"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-b-34",
-      "rootId": "final-exam-item-mock-b-34",
-      "moduleId": "final-focus-mw-dust",
-      "conceptId": "final-exam-concept-focus-mw-dust",
-      "focusUnitIds": [
-        "mw-dust"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which objects let Shapley map the Galactic center from above and below the dusty disk?",
-      "explanation": "Shapley mapped the distribution of globular clusters using their distances.",
-      "source": "Lecture 31, pp. 10–11,17–19",
-      "sourceUrl": "#/topic/focus/mw-dust",
-      "sourcePassage": "Dust in the Galactic plane hides distant stars in visible light. Near-infrared observations reveal stars behind the dust. Far-infrared observations trace the emission of the dust itself.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Open clusters in spiral arms",
-        "Globular clusters",
-        "Nearby disk stars",
-        "Dark clouds in the plane"
-      ],
-      "answer": 1,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-b-16",
-      "rootId": "final-exam-item-mock-b-16",
+      "id": "final-exam-item-mock-b-10",
+      "rootId": "final-exam-item-mock-b-10",
       "moduleId": "final-focus-solar-core",
       "conceptId": "final-exam-concept-focus-solar-core",
       "focusUnitIds": [
         "solar-core"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "What makes it difficult for two protons to fuse at low temperature?",
-      "explanation": "The two positive charges repel each other. High temperature increases collision energies.",
-      "source": "Lecture 9, pp. 6–14 · Lecture 10, pp. 5–8",
+      "prompt": "What powers the Sun?",
+      "choices": [
+        "Hydrogen fusion into helium",
+        "Chemical burning",
+        "Gravitational contraction throughout its life",
+        "Uranium fission"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen fusion in the core releases energy as hydrogen is converted into helium.",
+      "source": "Lecture 9, pp. 6–14",
       "sourceUrl": "#/topic/focus/solar-core",
-      "sourcePassage": "In the Sun's core, hydrogen nuclei ultimately form helium. A little mass becomes energy. Neutrinos escape readily and provide direct evidence of reactions in the core.",
+      "sourcePassage": "Hydrogen fusion in the core releases energy as hydrogen is converted into helium.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Electrical repulsion",
-        "Neutron pressure",
-        "Gravitational repulsion",
-        "Magnetic attraction"
-      ],
-      "answer": 0,
-      "block": "A3"
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-b-11",
       "rootId": "final-exam-item-mock-b-11",
+      "moduleId": "final-focus-solar-core",
+      "conceptId": "final-exam-concept-focus-solar-core",
+      "focusUnitIds": [
+        "solar-core"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which are produced by the proton–proton chain?",
+      "choices": [
+        "Helium nuclei",
+        "Positrons",
+        "Neutrinos",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "The proton–proton chain produces helium, positrons, neutrinos and released energy.",
+      "source": "Lecture 9, proton–proton chain",
+      "sourceUrl": "#/topic/focus/solar-core",
+      "sourcePassage": "The proton–proton chain produces helium, positrons, neutrinos and released energy.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-12",
+      "rootId": "final-exam-item-mock-b-12",
+      "moduleId": "final-focus-solar-transport",
+      "conceptId": "final-exam-concept-focus-solar-transport",
+      "focusUnitIds": [
+        "solar-transport"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which process carries energy through the Sun’s outer interior?",
+      "choices": [
+        "Convection",
+        "Conduction",
+        "Chemical reactions",
+        "Nuclear fission"
+      ],
+      "answer": 0,
+      "explanation": "Circulating gas carries energy through the convection zone in the outer interior.",
+      "source": "Lecture 10, solar energy transport",
+      "sourceUrl": "#/topic/focus/solar-transport",
+      "sourcePassage": "Circulating gas carries energy through the convection zone in the outer interior.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-13",
+      "rootId": "final-exam-item-mock-b-13",
       "moduleId": "final-focus-solar-surface",
       "conceptId": "final-exam-concept-focus-solar-surface",
       "focusUnitIds": [
         "solar-surface"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Select a cool sinking lane in this solar surface image.",
-      "explanation": "Cooler gas sinks along the narrow dark boundaries between brighter granules.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
+      "prompt": "Select a dark lane where cooler gas sinks between solar granules.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "The dark edges of granules contain cooler gas sinking back into the Sun.",
+      "source": "Lecture 10, pp. 13–20",
       "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
+      "sourcePassage": "The dark edges of granules contain cooler gas sinking back into the Sun.",
       "mockEligible": true,
       "original": true,
       "responseType": "target",
       "type": "target",
+      "block": "A",
       "media": {
         "src": "focus-figures/granules.jpg",
         "caption": "Magnified solar granulation with bright cells and dark intergranular lanes.",
@@ -5998,845 +6202,7 @@ window.ASTRFinalCourse={
           "x": 80.82,
           "y": 24.66
         }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 1,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-b-21",
-      "rootId": "final-exam-item-mock-b-21",
-      "moduleId": "final-focus-parallax",
-      "conceptId": "final-exam-concept-focus-parallax",
-      "focusUnitIds": [
-        "parallax"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "From Earth, star P shifts less than star Q over six months. Which is more distant?",
-      "explanation": "For the same baseline a smaller angular displacement indicates greater distance.",
-      "source": "Lecture 13, pp. 8–10",
-      "sourceUrl": "#/topic/focus/parallax",
-      "sourcePassage": "Annual parallax is an apparent shift caused by our change of viewpoint as Earth orbits the Sun. A closer star shows a larger angle.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Star P",
-        "Star Q",
-        "Both have equal distance"
-      ],
-      "answer": 0,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-b-01",
-      "rootId": "final-exam-item-mock-b-01",
-      "moduleId": "final-focus-sky",
-      "conceptId": "final-exam-concept-focus-sky",
-      "focusUnitIds": [
-        "sky"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A constellation looks different from another star system. What changed?",
-      "explanation": "A new viewpoint changes how stars at different distances line up.",
-      "source": "Lecture 2, pp. 15–20 · Lecture 3, pp. 12–22",
-      "sourceUrl": "#/topic/focus/sky",
-      "sourcePassage": "A constellation marks a region of sky. Its stars can lie at very different distances. Orion's belt points one way toward Sirius and the other toward Aldebaran. Stars belong to galaxies, and galaxies form clusters.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "The stars' nuclear fuel",
-        "The number of galaxies",
-        "The speed of light",
-        "The viewing direction"
-      ],
-      "answer": 3,
-      "block": "A1"
-    },
-    {
-      "id": "final-exam-item-mock-b-43",
-      "rootId": "final-exam-item-mock-b-43",
-      "moduleId": "final-focus-agn",
-      "conceptId": "final-exam-concept-focus-agn",
-      "focusUnitIds": [
-        "agn"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A quasar appears star-like in a small telescope. What reveals its great distance?",
-      "explanation": "Identifying strongly shifted spectral lines gives the quasar's redshift.",
-      "source": "Lecture 36, pp. 7–24",
-      "sourceUrl": "#/topic/focus/agn",
-      "sourcePassage": "Accretion onto a supermassive black hole powers an active galactic nucleus. Jets can feed radio lobes far from the nucleus. A blazar has a jet aimed toward us. Quasar light can outshine the host galaxy.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Blue stellar parallax",
-        "Short spin period",
-        "Large spectral redshift",
-        "Small photon energy"
-      ],
-      "answer": 2,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-b-18",
-      "rootId": "final-exam-item-mock-b-18",
-      "moduleId": "final-focus-distance-method",
-      "conceptId": "final-exam-concept-focus-distance-method",
-      "focusUnitIds": [
-        "distance-method"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A star's apparent brightness can change when its distance changes, even at constant luminosity.",
-      "explanation": "Spreading the same light over a larger area reduces its apparent brightness.",
-      "source": "Lecture 13, pp. 7–10",
-      "sourceUrl": "#/topic/focus/distance-method",
-      "sourcePassage": "For a nearby star, measure its change of direction against distant background stars from two places in Earth's orbit. For a star too far away for that measurement, a calibrated luminosity can give its distance.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "true-false",
-      "type": "true-false",
-      "choices": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-b-36",
-      "rootId": "final-exam-item-mock-b-36",
-      "moduleId": "final-focus-tides",
-      "conceptId": "final-exam-concept-focus-tides",
-      "focusUnitIds": [
-        "tides"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A passing star becomes a long stream near a black hole. What caused the shape?",
-      "explanation": "The near and far sides feel different accelerations.",
-      "source": "Lecture 33, pp. 10–11",
-      "sourceUrl": "#/topic/focus/tides",
-      "sourcePassage": "The side of a star nearest the black hole feels a stronger pull than the far side. This difference stretches the star along the direction of the pull and can tear it apart.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Increased hydrogen fusion",
-        "A change in stellar distance modulus",
-        "Pressure from the star's wind",
-        "A difference in gravitational pull"
-      ],
-      "answer": 3,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-b-28",
-      "rootId": "final-exam-item-mock-b-28",
-      "moduleId": "final-focus-lifetime",
-      "conceptId": "final-exam-concept-focus-lifetime",
-      "focusUnitIds": [
-        "lifetime"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which main-sequence star burns its fuel fastest per unit mass?",
-      "explanation": "Massive O stars have especially high luminosity relative to their mass.",
-      "source": "Lecture 19, pp. 15–19 · Lecture 20, pp. 4–6",
-      "sourceUrl": "#/topic/focus/lifetime",
-      "sourcePassage": "Fuel supply scales with mass and its use scales with luminosity. In solar units, lifetime relative to the Sun equals mass divided by luminosity. For 20 solar masses and 2,000 solar luminosities, the result is one hundredth of the Sun's lifetime.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "An O star",
-        "A G star",
-        "A K star",
-        "An M star"
-      ],
-      "answer": 0,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-b-50",
-      "rootId": "final-exam-item-mock-b-50",
-      "moduleId": "final-focus-signals",
-      "conceptId": "final-exam-concept-focus-signals",
-      "focusUnitIds": [
-        "signals"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What would occupants of a rotating space habitat experience near the outer wall?",
-      "explanation": "Rotation presses occupants against the outer wall, providing artificial gravity.",
-      "source": "Lecture 38, pp. 6–14,20–29,31",
-      "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "An apparent outward weight",
-        "Weightlessness at every radius",
-        "The same weight at every radius",
-        "The greatest apparent weight at the axis"
-      ],
-      "answer": 0,
-      "block": "C5"
-    },
-    {
-      "id": "final-exam-item-mock-b-47",
-      "rootId": "final-exam-item-mock-b-47",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observation is NOT evidence that the universe once had a hot dense phase?",
-      "explanation": "Solar activity follows the Sun's magnetic cycle.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "The Sun's eleven-year activity cycle",
-        "Abundances of light elements",
-        "Cosmic microwave background"
-      ],
-      "answer": 0,
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-b-29",
-      "rootId": "final-exam-item-mock-b-29",
-      "moduleId": "final-focus-fusion",
-      "conceptId": "final-exam-concept-focus-fusion",
-      "focusUnitIds": [
-        "fusion"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which product builds up when core helium burning begins?",
-      "explanation": "The triple-alpha reaction combines helium nuclei into carbon.",
-      "source": "Lecture 20, pp. 10–16 · Lecture 23, pp. 15–20",
-      "sourceUrl": "#/topic/focus/fusion",
-      "sourcePassage": "The proton–proton chain and CNO cycle turn hydrogen into helium. Triple-alpha turns helium into carbon. For the four reactions on the returned exam, sensitivity to temperature increases from pp to CNO to triple-alpha to silicon burning.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Uranium",
-        "Hydrogen",
-        "Free protons",
-        "Carbon"
-      ],
-      "answer": 3,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-b-19",
-      "rootId": "final-exam-item-mock-b-19",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
-      "focusUnitIds": [
-        "hr"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Two stars have identical absolute magnitudes. How would they look at ten parsecs?",
-      "explanation": "Absolute magnitude is the apparent magnitude at ten parsecs.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Equally bright",
-        "Their brightness cannot be compared",
-        "The hotter one always brighter",
-        "The cooler one always brighter"
-      ],
-      "answer": 0,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-b-17",
-      "rootId": "final-exam-item-mock-b-17",
-      "moduleId": "final-focus-solar-surface",
-      "conceptId": "final-exam-concept-focus-solar-surface",
-      "focusUnitIds": [
-        "solar-surface"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observation shows differential solar rotation?",
-      "explanation": "Different latitudes rotate at different angular speeds.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
-      "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Granules fade within minutes",
-        "Equatorial spots lap high-latitude spots",
-        "A prominence rises off the limb",
-        "Sunspots darken as they grow"
-      ],
-      "answer": 1,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-b-33",
-      "rootId": "final-exam-item-mock-b-33",
-      "moduleId": "final-focus-binaries",
-      "conceptId": "final-exam-concept-focus-binaries",
-      "focusUnitIds": [
-        "binaries"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which event does NOT require mass transfer from a companion?",
-      "explanation": "A massive single star can build an iron core and collapse. The other events listed need material from a companion.",
-      "source": "Lecture 26, pp. 6–9,14–23 · Lecture 27, pp. 6–16 · Lecture 28, pp. 4–13",
-      "sourceUrl": "#/topic/focus/binaries",
-      "sourcePassage": "Mass curves the path of passing light, including near a white dwarf or neutron star. In a close binary, material can flow through the inner Lagrangian point into a disk. In a classical nova, surface fuel ignites on a white dwarf. A Type Ia explosion disrupts a white dwarf. Surface bursts on a neutron star emit X-rays. Short gamma-ray bursts can follow a merger of compact stars.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A Type Ia from an accreting white dwarf",
-        "An accreting neutron-star burst",
-        "Iron-core collapse in a single star",
-        "A classical nova"
-      ],
-      "answer": 2,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-b-09",
-      "rootId": "final-exam-item-mock-b-09",
-      "moduleId": "final-focus-band-target",
-      "conceptId": "final-exam-concept-focus-band-target",
-      "focusUnitIds": [
-        "band-target"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which target is a good match for a radio dish tuned to the hydrogen line?",
-      "explanation": "Neutral atomic hydrogen traces gas in the disk at radio wavelengths.",
-      "source": "Lecture 7, pp. 12–22",
-      "sourceUrl": "#/topic/focus/band-target",
-      "sourcePassage": "Cool dust radiates in the infrared. Very hot plasma radiates X-rays. Massive young stars are bright in the ultraviolet. Radio observations can trace cold neutral hydrogen.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Neutral Galactic gas",
-        "The solar optical surface",
-        "A gamma-ray flash",
-        "Hot X-ray plasma"
-      ],
-      "answer": 0,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-b-35",
-      "rootId": "final-exam-item-mock-b-35",
-      "moduleId": "final-focus-sgr-a",
-      "conceptId": "final-exam-concept-focus-sgr-a",
-      "focusUnitIds": [
-        "sgr-a"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A bright radio knot lies at the common focus of rapid stellar orbits. What is it?",
-      "explanation": "The orbits surround the compact central source Sagittarius A*.",
-      "source": "Lecture 33, pp. 6–10",
-      "sourceUrl": "#/topic/focus/sgr-a",
-      "sourcePassage": "Sagittarius A* is the compact radio source at the center of the Milky Way. The central mass is about four million solar masses within a very small region.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "The Orion arm",
-        "Sagittarius A*",
-        "The Large Magellanic Cloud",
-        "The Galactic anticenter"
-      ],
-      "answer": 1,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-b-48",
-      "rootId": "final-exam-item-mock-b-48",
-      "moduleId": "final-focus-signals",
-      "conceptId": "final-exam-concept-focus-signals",
-      "focusUnitIds": [
-        "signals"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which Drake-equation change would raise the expected number of communicating civilizations?",
-      "explanation": "Longer lifetimes let more communicating civilizations overlap in time.",
-      "source": "Lecture 38, pp. 6–14,20–29,31",
-      "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Fewer civilizations developing radio",
-        "Fewer habitable planets",
-        "Fewer stars forming",
-        "Longer broadcasting lifetimes"
-      ],
-      "answer": 3,
-      "block": "C5"
-    },
-    {
-      "id": "final-exam-item-mock-b-37",
-      "rootId": "final-exam-item-mock-b-37",
-      "moduleId": "final-focus-ladder",
-      "conceptId": "final-exam-concept-focus-ladder",
-      "focusUnitIds": [
-        "ladder"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Order these distance methods from the nearest geometric calibration outward.",
-      "explanation": "Each calibrated rung extends the distance scale to more distant objects.",
-      "source": "Lecture 34, pp. 14–26 · Lecture 35, pp. 6–8",
-      "sourceUrl": "#/topic/focus/ladder",
-      "sourcePassage": "A Cepheid's period gives its luminosity. Comparing that luminosity with its apparent brightness gives distance. Calibrated Type Ia supernovae extend the ladder. In the Hubble flow, recession speed increases with distance according to v = H₀d.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Cepheids in other galaxies",
-        "Type Ia supernovae in distant galaxies",
-        "Annual parallax",
-        "Calibration of nearby Cepheids"
-      ],
-      "answer": [
-        2,
-        3,
-        0,
-        1
-      ],
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-b-45",
-      "rootId": "final-exam-item-mock-b-45",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Match each observation to the conclusion it supports.",
-      "explanation": "The observations test different parts of cosmic history.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "match",
-      "type": "match",
-      "rows": [
-        {
-          "label": "Microwave afterglow"
-        },
-        {
-          "label": "Distant Type Ia brightness"
-        },
-        {
-          "label": "Galaxy recession trend"
-        }
-      ],
-      "choices": [
-        "Hot early universe",
-        "Expanding universe",
-        "Accelerating expansion"
-      ],
-      "answer": [
-        0,
-        2,
-        1
-      ],
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-b-49",
-      "rootId": "final-exam-item-mock-b-49",
-      "moduleId": "final-focus-signals",
-      "conceptId": "final-exam-concept-focus-signals",
-      "focusUnitIds": [
-        "signals"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A signal crosses four light-years through space. How long does one trip take? Hint: Light travels one light-year in one year.",
-      "explanation": "A light-year is the distance light travels in one year.",
-      "source": "Lecture 38, pp. 6–14,20–29,31",
-      "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Sixteen years",
-        "Eight years",
-        "Two years",
-        "Four years"
-      ],
-      "answer": 3,
-      "block": "C5"
-    },
-    {
-      "id": "final-exam-item-mock-b-39",
-      "rootId": "final-exam-item-mock-b-39",
-      "moduleId": "final-focus-ladder",
-      "conceptId": "final-exam-concept-focus-ladder",
-      "focusUnitIds": [
-        "ladder"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A galaxy is twice as distant in the Hubble flow. How does its recession speed compare? Hint: v = H₀d.",
-      "explanation": "Hubble's relation is linear.",
-      "source": "Lecture 34, pp. 14–26 · Lecture 35, pp. 6–8",
-      "sourceUrl": "#/topic/focus/ladder",
-      "sourcePassage": "A Cepheid's period gives its luminosity. Comparing that luminosity with its apparent brightness gives distance. Calibrated Type Ia supernovae extend the ladder. In the Hubble flow, recession speed increases with distance according to v = H₀d.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Half as fast",
-        "Twice as fast",
-        "Equally fast",
-        "Four times as fast"
-      ],
-      "answer": 1,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-b-27",
-      "rootId": "final-exam-item-mock-b-27",
-      "moduleId": "final-focus-stages",
-      "conceptId": "final-exam-concept-focus-stages",
-      "focusUnitIds": [
-        "stages"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Order these central stages in the life of a Sun-like star.",
-      "explanation": "Contraction precedes fusion. Helium burning follows hydrogen burning and leaves a white dwarf.",
-      "source": "Lecture 20, pp. 17–25 · Lecture 22, pp. 7–23",
-      "sourceUrl": "#/topic/focus/stages",
-      "sourcePassage": "Core hydrogen burning is followed by hydrogen-shell burning on the red giant branch and core helium burning on the horizontal branch. Later shell burning and envelope loss leave a carbon–oxygen white dwarf.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Cooling carbon–oxygen remnant",
-        "Contracting protostar",
-        "Hydrogen-fusing core",
-        "Helium-fusing core"
-      ],
-      "answer": [
-        1,
-        2,
-        3,
-        0
-      ],
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-b-08",
-      "rootId": "final-exam-item-mock-b-08",
-      "moduleId": "final-focus-placement",
-      "conceptId": "final-exam-concept-focus-placement",
-      "focusUnitIds": [
-        "placement"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Why did an airborne infrared telescope fly above much of the atmosphere?",
-      "explanation": "Water vapor absorbs infrared light. A high flight reduces that absorption.",
-      "source": "Lecture 7, pp. 8–10",
-      "sourceUrl": "#/topic/focus/placement",
-      "sourcePassage": "Visible light and many radio wavelengths reach the ground. Water vapor absorbs much infrared light, so a high dry site helps. Earth's atmosphere blocks astronomical X-rays, so an X-ray telescope goes into space.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A shorter distance to the stars",
-        "Less incoming infrared light",
-        "More dust above it",
-        "Less water vapor above it"
-      ],
-      "answer": 3,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-b-15",
-      "rootId": "final-exam-item-mock-b-15",
-      "moduleId": "final-focus-solar-surface",
-      "conceptId": "final-exam-concept-focus-solar-surface",
-      "focusUnitIds": [
-        "solar-surface"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which solar feature is cooler than the photosphere immediately around it?",
-      "explanation": "Sunspots are cooler than the surrounding surface and therefore look dark.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
-      "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A solar flare",
-        "A coronal loop",
-        "A sunspot",
-        "The inner corona"
-      ],
-      "answer": 2,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-b-41",
-      "rootId": "final-exam-item-mock-b-41",
-      "moduleId": "final-focus-agn",
-      "conceptId": "final-exam-concept-focus-agn",
-      "focusUnitIds": [
-        "agn"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select the extended radio lobe where the jet deposits energy.",
-      "explanation": "Jets carry energy away from the compact nucleus into the outer lobes.",
-      "source": "Lecture 36, pp. 7–24",
-      "sourceUrl": "#/topic/focus/agn",
-      "sourcePassage": "Accretion onto a supermassive black hole powers an active galactic nucleus. Jets can feed radio lobes far from the nucleus. A blazar has a jet aimed toward us. Quasar light can outshine the host galaxy.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/jet.jpg",
-        "caption": "Radio map of a compact nucleus, narrow jets and two extended lobes.",
-        "alt": "Radio map of a compact nucleus, narrow jets and two extended lobes."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 50,
-          "y": 50
-        },
-        {
-          "label": "B",
-          "x": 34,
-          "y": 42
-        },
-        {
-          "label": "C",
-          "x": 83,
-          "y": 66
-        },
-        {
-          "label": "D",
-          "x": 60,
-          "y": 75
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 2,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-b-26",
-      "rootId": "final-exam-item-mock-b-26",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which event can start collapse in a neighboring gas cloud?",
-      "explanation": "A shock can compress the cloud until gravity wins.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Heating a diffuse cloud",
-        "Dispersing the cloud's gas",
-        "Increasing the cloud's internal pressure",
-        "A passing supernova shock"
-      ],
-      "answer": 3,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-b-24",
-      "rootId": "final-exam-item-mock-b-24",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observation identifies a Herbig–Haro object?",
-      "explanation": "A young star's outflow shocks surrounding material.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A jet striking nearby gas",
-        "Dust reflecting a blue star",
-        "Gas ejected by a red giant",
-        "Clouds obscuring background stars"
-      ],
-      "answer": 0,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-b-40",
-      "rootId": "final-exam-item-mock-b-40",
-      "moduleId": "final-focus-galaxy-types",
-      "conceptId": "final-exam-concept-focus-galaxy-types",
-      "focusUnitIds": [
-        "galaxy-types"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A small galaxy passes through the center of a larger disk. What pattern can follow?",
-      "explanation": "The passage sends a disturbance outward that can trigger a ring of new stars.",
-      "source": "Lecture 33, pp. 12–24,26",
-      "sourceUrl": "#/topic/focus/galaxy-types",
-      "sourcePassage": "Spirals have disks and arms. A barred spiral has a straight band of stars crossing its nucleus. The elliptical sequence runs from round E0 to elongated E7. Tidal encounters can compress gas and trigger starbursts.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "A ring of star formation",
-        "A smooth elliptical halo",
-        "A central radio jet",
-        "A regular undisturbed spiral"
-      ],
-      "answer": 0,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-b-10",
-      "rootId": "final-exam-item-mock-b-10",
-      "moduleId": "final-focus-matter",
-      "conceptId": "final-exam-concept-focus-matter",
-      "focusUnitIds": [
-        "matter"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which messenger is NOT a photon?",
-      "explanation": "A neutrino is a particle distinct from electromagnetic radiation.",
-      "source": "Lecture 2, pp. 15–17 · Lecture 3, pp. 7 · Lecture 4, pp. 20–23",
-      "sourceUrl": "#/topic/focus/matter",
-      "sourcePassage": "Protons and neutrons occupy the nucleus. Electrons lie outside it. Electromagnetic waves carry energy without moving matter from the source to the observer.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Ultraviolet ray",
-        "Neutrino",
-        "Gamma ray",
-        "Radio wave"
-      ],
-      "answer": 1,
-      "block": "A2"
+      ]
     },
     {
       "id": "final-exam-item-mock-b-14",
@@ -6847,83 +6213,300 @@ window.ASTRFinalCourse={
         "solar-surface"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which layer lies immediately above the Sun's visible surface?",
-      "explanation": "The chromosphere lies above the photosphere and beneath the extended corona.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
+      "prompt": "Which layer lies directly above the photosphere?",
+      "choices": [
+        "The core",
+        "The chromosphere",
+        "The radiative zone",
+        "The convection zone"
+      ],
+      "answer": 1,
+      "explanation": "The chromosphere lies above the photosphere; the corona extends farther outward.",
+      "source": "Lecture 11, solar atmosphere",
       "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
+      "sourcePassage": "The chromosphere lies above the photosphere; the corona extends farther outward.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Chromosphere",
-        "Radiative zone",
-        "Core",
-        "Convection zone"
-      ],
-      "answer": 0,
-      "block": "A3"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-b-38",
-      "rootId": "final-exam-item-mock-b-38",
-      "moduleId": "final-focus-galaxy-types",
-      "conceptId": "final-exam-concept-focus-galaxy-types",
+      "id": "final-exam-item-mock-b-15",
+      "rootId": "final-exam-item-mock-b-15",
+      "moduleId": "final-focus-solar-surface",
+      "conceptId": "final-exam-concept-focus-solar-surface",
       "focusUnitIds": [
-        "galaxy-types"
+        "solar-surface"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which feature makes a galaxy elliptical rather than spiral in a photograph?",
-      "explanation": "Ellipticals have smooth projected light profiles with no spiral arms.",
-      "source": "Lecture 33, pp. 12–24,26",
-      "sourceUrl": "#/topic/focus/galaxy-types",
-      "sourcePassage": "Spirals have disks and arms. A barred spiral has a straight band of stars crossing its nucleus. The elliptical sequence runs from round E0 to elongated E7. Tidal encounters can compress gas and trigger starbursts.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
+      "prompt": "Which observation shows that the Sun rotates at different rates at different latitudes?",
       "choices": [
-        "A long central stellar bar",
-        "Dust lanes tracing arms",
-        "A smooth oval without arms",
-        "Two bright spiral arms"
-      ],
-      "answer": 2,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-b-32",
-      "rootId": "final-exam-item-mock-b-32",
-      "moduleId": "final-focus-remnants",
-      "conceptId": "final-exam-concept-focus-remnants",
-      "focusUnitIds": [
-        "remnants"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "An exploding star's spectrum has strong hydrogen lines. Which classification fits?",
-      "explanation": "Type II supernova spectra contain hydrogen.",
-      "source": "Lecture 24, pp. 7–11,24,29–37 · Lecture 25, pp. 13–26 · Lecture 29, pp. 9–12",
-      "sourceUrl": "#/topic/focus/remnants",
-      "sourcePassage": "A massive star can undergo core collapse and release most of the collapse energy in neutrinos. A pulsar is a rotating neutron star whose beam sweeps across us. Type II spectra show hydrogen. In a very massive oxygen-rich core, creation of electron–positron pairs reduces radiation pressure and can trigger explosive burning.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Type II",
-        "Type Ia",
-        "Type Ic",
-        "Type Ib"
+        "Equatorial sunspots move around faster than high-latitude sunspots",
+        "All sunspots complete a turn together",
+        "The corona is hot",
+        "The Sun emits neutrinos"
       ],
       "answer": 0,
-      "block": "B4"
+      "explanation": "Solar rotation is faster near the equator than near the poles.",
+      "source": "Lecture 12, pp. 12–21",
+      "sourceUrl": "#/topic/focus/solar-surface",
+      "sourcePassage": "Solar rotation is faster near the equator than near the poles.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-16",
+      "rootId": "final-exam-item-mock-b-16",
+      "moduleId": "final-focus-solar-surface",
+      "conceptId": "final-exam-concept-focus-solar-surface",
+      "focusUnitIds": [
+        "solar-surface"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which feature is NOT primarily caused by solar magnetic activity?",
+      "choices": [
+        "Sunspots",
+        "Prominences",
+        "Flares",
+        "Ordinary granulation"
+      ],
+      "answer": 3,
+      "explanation": "Granulation is the visible pattern of convection; sunspots, prominences and flares are magnetic phenomena.",
+      "source": "Lectures 10–12, granulation and activity",
+      "sourceUrl": "#/topic/focus/solar-surface",
+      "sourcePassage": "Granulation is the visible pattern of convection; sunspots, prominences and flares are magnetic phenomena.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-17",
+      "rootId": "final-exam-item-mock-b-17",
+      "moduleId": "final-focus-gas-spectra",
+      "conceptId": "final-exam-concept-focus-gas-spectra",
+      "focusUnitIds": [
+        "gas-spectra"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A cool gas cloud in front of a hot continuous source produces:",
+      "choices": [
+        "Absorption lines",
+        "Only a continuous spectrum",
+        "Bright emission lines with no background"
+      ],
+      "answer": 0,
+      "explanation": "The cooler foreground gas absorbs particular wavelengths from the continuous source.",
+      "source": "Lecture 6, pp. 11–16",
+      "sourceUrl": "#/topic/focus/gas-spectra",
+      "sourcePassage": "The cooler foreground gas absorbs particular wavelengths from the continuous source.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-b-18",
+      "rootId": "final-exam-item-mock-b-18",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Star A has apparent magnitude −2 and star B has +3. Which looks brighter?",
+      "choices": [
+        "Star A",
+        "Star B",
+        "They look equally bright"
+      ],
+      "answer": 0,
+      "explanation": "Smaller, more negative apparent magnitudes indicate brighter-looking objects.",
+      "source": "Lecture 14, magnitude scale",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "Smaller, more negative apparent magnitudes indicate brighter-looking objects.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-b-19",
+      "rootId": "final-exam-item-mock-b-19",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which is the hottest class among these choices?",
+      "choices": [
+        "B",
+        "A",
+        "G",
+        "M"
+      ],
+      "answer": 0,
+      "explanation": "The temperature sequence is O, B, A, F, G, K, M. O is absent, so B is hottest here.",
+      "source": "Lecture 15, spectral classes",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "The temperature sequence is O, B, A, F, G, K, M. O is absent, so B is hottest here.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-b-20",
+      "rootId": "final-exam-item-mock-b-20",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which labeled star has a temperature of 6000 K and the Sun’s luminosity?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "Star D is at 6000 K and luminosity 1 in solar units.",
+      "source": "Lecture 16, pp. 11–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "Star D is at 6000 K and luminosity 1 in solar units.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "B",
+      "hrTask": "plot",
+      "media": {
+        "src": "focus-figures/hr-remake-b.svg",
+        "alt": "H–R diagram with numbered temperature and luminosity axes and four labeled stars.",
+        "caption": "H–R diagram · luminosity in solar units"
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 38.98511,
+          "y": 44.75983,
+          "temperatureK": 15000,
+          "luminositySolar": 1
+        },
+        {
+          "label": "B",
+          "x": 38.98511,
+          "y": 18.55895,
+          "temperatureK": 15000,
+          "luminositySolar": 1000
+        },
+        {
+          "label": "C",
+          "x": 69.45239,
+          "y": 18.55895,
+          "temperatureK": 6000,
+          "luminositySolar": 1000
+        },
+        {
+          "label": "D",
+          "x": 69.45239,
+          "y": 44.75983,
+          "temperatureK": 6000,
+          "luminositySolar": 1
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-b-21",
+      "rootId": "final-exam-item-mock-b-21",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A star is near 6000 K and one solar luminosity. Where does it lie?",
+      "choices": [
+        "Main sequence",
+        "White-dwarf region",
+        "Red-supergiant region",
+        "Cool-giant region"
+      ],
+      "answer": 0,
+      "explanation": "A star with approximately the Sun’s temperature and luminosity lies on the main sequence.",
+      "source": "Lecture 16, H–R diagram",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "A star with approximately the Sun’s temperature and luminosity lies on the main sequence.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-b-22",
+      "rootId": "final-exam-item-mock-b-22",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Rank the pictured stars from largest to smallest radius.",
+      "choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "All three stars have the same temperature. Greater luminosity requires greater surface area, so A is largest and C is smallest.",
+      "source": "Lecture 16, pp. 13–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "All three stars have the same temperature. Greater luminosity requires greater surface area, so A is largest and C is smallest.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "B",
+      "hrTask": "radius-order",
+      "media": {
+        "src": "focus-figures/hr-radii-b.svg",
+        "alt": "H–R diagram showing three stars on numbered temperature and luminosity axes.",
+        "caption": "Compare the plotted stars."
+      }
     },
     {
       "id": "final-exam-item-mock-b-23",
@@ -6934,17 +6517,25 @@ window.ASTRFinalCourse={
         "clouds"
       ],
       "bank": "mock",
-      "bankVersion": "final-mock-b-20261205-figure",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Select an opaque dust lane cutting across the glowing gas.",
-      "explanation": "The dark lane blocks background light within the same nebular field.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
+      "prompt": "Click the dark dust lane that blocks light from the nebula behind it.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "explanation": "Opaque dust in the dark lane blocks the visible light behind it.",
+      "source": "Lecture 18, p. 14",
       "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
+      "sourcePassage": "Opaque dust in the dark lane blocks the visible light behind it.",
       "mockEligible": true,
       "original": true,
       "responseType": "target",
       "type": "target",
+      "block": "B",
       "media": {
         "src": "focus-figures/nebula.jpg",
         "caption": "A nebular field with pink gas, dark lanes and a blue reflection region.",
@@ -6953,8 +6544,8 @@ window.ASTRFinalCourse={
       "targets": [
         {
           "label": "A",
-          "x": 57,
-          "y": 73
+          "x": 65,
+          "y": 78
         },
         {
           "label": "B",
@@ -6972,266 +6563,192 @@ window.ASTRFinalCourse={
           "y": 18
         }
       ],
+      "targetLayoutRevision": "trifid-dust-lane-3"
+    },
+    {
+      "id": "final-exam-item-mock-b-24",
+      "rootId": "final-exam-item-mock-b-24",
+      "moduleId": "final-focus-clouds",
+      "conceptId": "final-exam-concept-focus-clouds",
+      "focusUnitIds": [
+        "clouds"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Star formation most easily begins in gas that is:",
       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "Hot and diffuse",
+        "Cold and dense",
+        "Cold and diffuse",
+        "Hot and dense"
       ],
       "answer": 1,
-      "block": "B2",
-      "targetLayoutRevision": "trifid-dust-lane-2"
-    },
-    {
-      "id": "final-exam-item-mock-b-06",
-      "rootId": "final-exam-item-mock-b-06",
-      "moduleId": "final-focus-light",
-      "conceptId": "final-exam-concept-focus-light",
-      "focusUnitIds": [
-        "light"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A thermal source doubles its temperature. How does its peak wavelength change? Hint: λpeak ∝ 1/T.",
-      "explanation": "Peak wavelength is inversely proportional to temperature.",
-      "source": "Lecture 4, pp. 17–22 · Lecture 5, pp. 16–22 · Lecture 6, pp. 4–6",
-      "sourceUrl": "#/topic/focus/light",
-      "sourcePassage": "Shorter wavelength means higher frequency and photon energy. A hotter blackbody peaks at a shorter wavelength. Its energy emitted per unit surface area rises as the fourth power of temperature.",
+      "explanation": "Cold, dense gas has weaker pressure support and stronger gravitational attraction, favoring collapse.",
+      "source": "Lecture 18, pp. 12–13",
+      "sourceUrl": "#/topic/focus/clouds",
+      "sourcePassage": "Cold, dense gas has weaker pressure support and stronger gravitational attraction, favoring collapse.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "It doubles",
-        "It stays constant",
-        "It halves",
-        "It quadruples"
-      ],
-      "answer": 2,
-      "block": "A2"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-b-22",
-      "rootId": "final-exam-item-mock-b-22",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
+      "id": "final-exam-item-mock-b-25",
+      "rootId": "final-exam-item-mock-b-25",
+      "moduleId": "final-focus-lifetime",
+      "conceptId": "final-exam-concept-focus-lifetime",
       "focusUnitIds": [
-        "hr"
+        "lifetime"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which pair permits a direct stellar mass estimate using orbital motion?",
-      "explanation": "Newton's form of Kepler's law relates orbital size and period to total mass.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
+      "prompt": "Why do massive stars use up their fuel sooner?",
+      "choices": [
+        "They begin with less fuel",
+        "Their stronger gravity produces faster nuclear burning, so their greater luminosity uses the fuel much more rapidly",
+        "They are all binary stars",
+        "Their surfaces contain no hydrogen"
+      ],
+      "answer": 1,
+      "explanation": "Their much faster fuel consumption outweighs the extra fuel supplied by their greater mass.",
+      "source": "Lecture 19, pp. 15–19",
+      "sourceUrl": "#/topic/focus/lifetime",
+      "sourcePassage": "Their much faster fuel consumption outweighs the extra fuel supplied by their greater mass.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "A star's color and magnitude",
-        "A line's width and depth",
-        "A cluster's age and color",
-        "A binary's size and period"
-      ],
-      "answer": 3,
-      "block": "B1"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-b-44",
-      "rootId": "final-exam-item-mock-b-44",
-      "moduleId": "final-focus-dark",
-      "conceptId": "final-exam-concept-focus-dark",
+      "id": "final-exam-item-mock-b-26",
+      "rootId": "final-exam-item-mock-b-26",
+      "moduleId": "final-focus-lifetime",
+      "conceptId": "final-exam-concept-focus-lifetime",
       "focusUnitIds": [
-        "dark"
+        "lifetime"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which material is visible in X-rays between colliding galaxy clusters?",
-      "explanation": "Colliding cluster gas heats and emits X-rays.",
-      "source": "Lecture 35, pp. 9–20,24–25",
-      "sourceUrl": "#/topic/focus/dark",
-      "sourcePassage": "Galaxy speeds, gravitational lensing and merging clusters reveal mass beyond the luminous matter. In the Bullet Cluster the hot gas and lensing mass peak in different places. Dark matter's gravity helped structure grow.",
+      "prompt": "A star has 6 solar masses and 600 solar luminosities. What fraction of the Sun’s lifetime is this? Hint: t = M/L.",
+      "choices": [
+        "1/10",
+        "1/100",
+        "10",
+        "100"
+      ],
+      "answer": 1,
+      "explanation": "6/600 = 1/100 of the Sun’s main-sequence lifetime.",
+      "source": "Lecture 19, pp. 15–19",
+      "sourceUrl": "#/topic/focus/lifetime",
+      "sourcePassage": "6/600 = 1/100 of the Sun’s main-sequence lifetime.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Neutral molecular clouds",
-        "Cold dust",
-        "Hot plasma",
-        "Dark energy"
-      ],
-      "answer": 2,
-      "block": "C3"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-b-05",
-      "rootId": "final-exam-item-mock-b-05",
-      "moduleId": "final-focus-observatories",
-      "conceptId": "final-exam-concept-focus-observatories",
+      "id": "final-exam-item-mock-b-27",
+      "rootId": "final-exam-item-mock-b-27",
+      "moduleId": "final-focus-stages",
+      "conceptId": "final-exam-concept-focus-stages",
       "focusUnitIds": [
-        "observatories"
+        "stages"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "A Chandra image pinpoints a new source. Which property would make gas bright there?",
-      "explanation": "Chandra detects X-rays from very hot gas.",
-      "source": "Lecture 7, pp. 14–21",
-      "sourceUrl": "#/topic/focus/observatories",
-      "sourcePassage": "Webb observes infrared light, GALEX recorded ultraviolet light, Chandra observes X-rays, and Swift detects gamma-ray bursts. Start with the radiation the object produces.",
+      "prompt": "A red giant has an inert helium core. Where is hydrogen fusion occurring?",
+      "choices": [
+        "In a shell around the core",
+        "In the helium core",
+        "At the photosphere",
+        "Throughout the entire envelope"
+      ],
+      "answer": 0,
+      "explanation": "Hydrogen burns in a shell around the inert helium core on the red giant branch.",
+      "source": "Lecture 20, pp. 17–25",
+      "sourceUrl": "#/topic/focus/stages",
+      "sourcePassage": "Hydrogen burns in a shell around the inert helium core on the red giant branch.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Neutral hydrogen at rest",
-        "Large dust grains",
-        "Very low temperature",
-        "Very high temperature"
-      ],
-      "answer": 3,
-      "block": "A2"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-b-04",
-      "rootId": "final-exam-item-mock-b-04",
-      "moduleId": "final-focus-light",
-      "conceptId": "final-exam-concept-focus-light",
+      "id": "final-exam-item-mock-b-28",
+      "rootId": "final-exam-item-mock-b-28",
+      "moduleId": "final-focus-stages",
+      "conceptId": "final-exam-concept-focus-stages",
       "focusUnitIds": [
-        "light"
+        "stages"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Order these colors from lowest to highest frequency.",
-      "explanation": "Frequency increases from red toward violet.",
-      "source": "Lecture 4, pp. 17–22 · Lecture 5, pp. 16–22 · Lecture 6, pp. 4–6",
-      "sourceUrl": "#/topic/focus/light",
-      "sourcePassage": "Shorter wavelength means higher frequency and photon energy. A hotter blackbody peaks at a shorter wavelength. Its energy emitted per unit surface area rises as the fourth power of temperature.",
+      "prompt": "Order the full sequence from a forming Sun-like star to its final remnant.",
+      "choices": [
+        "T Tauri pre-main-sequence star",
+        "Hydrogen-burning main sequence",
+        "Hydrogen-shell red giant branch",
+        "Core-helium horizontal branch",
+        "Asymptotic giant branch",
+        "Ejected planetary nebula",
+        "Cooling white dwarf"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "The horizontal branch follows the red giant branch and precedes the AGB. Envelope ejection leaves a white dwarf.",
+      "source": "Lecture 22, pp. 7–23",
+      "sourceUrl": "#/topic/focus/stages",
+      "sourcePassage": "The horizontal branch follows the red giant branch and precedes the AGB. Envelope ejection leaves a white dwarf.",
       "mockEligible": true,
       "original": true,
       "responseType": "order",
       "type": "order",
-      "choices": [
-        "Yellow",
-        "Red",
-        "Violet",
-        "Blue"
-      ],
-      "answer": [
-        1,
-        0,
-        3,
-        2
-      ],
-      "block": "A2"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-b-13",
-      "rootId": "final-exam-item-mock-b-13",
-      "moduleId": "final-focus-solar-core",
-      "conceptId": "final-exam-concept-focus-solar-core",
-      "focusUnitIds": [
-        "solar-core"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "During solar hydrogen fusion, which quantity increases in the core over time?",
-      "explanation": "Fusion converts hydrogen into helium.",
-      "source": "Lecture 9, pp. 6–14 · Lecture 10, pp. 5–8",
-      "sourceUrl": "#/topic/focus/solar-core",
-      "sourcePassage": "In the Sun's core, hydrogen nuclei ultimately form helium. A little mass becomes energy. Neutrinos escape readily and provide direct evidence of reactions in the core.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Hydrogen abundance",
-        "Iron abundance from silicon burning",
-        "Carbon abundance from triple-alpha",
-        "Helium abundance"
-      ],
-      "answer": 3,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-b-20",
-      "rootId": "final-exam-item-mock-b-20",
+      "id": "final-exam-item-mock-b-29",
+      "rootId": "final-exam-item-mock-b-29",
       "moduleId": "final-focus-hr",
       "conceptId": "final-exam-concept-focus-hr",
       "focusUnitIds": [
         "hr"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which change moves a star straight upward on an H–R diagram?",
-      "explanation": "Upward is more luminous, and the horizontal coordinate stays fixed.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
+      "prompt": "Roughly what percentage of stars lie outside the main sequence?",
+      "choices": [
+        "10%",
+        "50%",
+        "90%",
+        "99%"
+      ],
+      "answer": 0,
+      "explanation": "The remaining fraction is 100% − 90% = 10%.",
+      "source": "Lecture 16, main-sequence population",
       "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
+      "sourcePassage": "The remaining fraction is 100% − 90% = 10%.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Increasing temperature at constant luminosity",
-        "Decreasing temperature at constant luminosity",
-        "Decreasing luminosity at constant temperature",
-        "Increasing luminosity at constant temperature"
-      ],
-      "answer": 3,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-b-03",
-      "rootId": "final-exam-item-mock-b-03",
-      "moduleId": "final-focus-gas-spectra",
-      "conceptId": "final-exam-concept-focus-gas-spectra",
-      "focusUnitIds": [
-        "gas-spectra"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Match the physical setup to its spectrum.",
-      "explanation": "Dense matter gives a continuum. Thin gas emits lines, and cooler foreground gas absorbs them.",
-      "source": "Lecture 6, pp. 11–16 · Lecture 22, pp. 22–23",
-      "sourceUrl": "#/topic/focus/gas-spectra",
-      "sourcePassage": "A dense hot source gives a continuous spectrum. Hot thin gas gives bright emission lines. Cooler gas in front of a bright continuous source produces dark absorption lines. Planetary-nebula gas glows in emission.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "match",
-      "type": "match",
-      "rows": [
-        {
-          "label": "Hot dense source"
-        },
-        {
-          "label": "Hot thin gas"
-        },
-        {
-          "label": "Cool gas before a hot source"
-        }
-      ],
-      "choices": [
-        "Emission lines",
-        "Continuous spectrum",
-        "Absorption lines"
-      ],
-      "answer": [
-        1,
-        0,
-        2
-      ],
-      "block": "A2"
+      "block": "B"
     },
     {
       "id": "final-exam-item-mock-b-30",
@@ -7242,926 +6759,713 @@ window.ASTRFinalCourse={
         "cluster-color"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "A cluster retains hot blue main-sequence stars. What does that imply about its age?",
-      "explanation": "Massive hot members would already have left the main sequence in an old cluster.",
-      "source": "Lecture 21, pp. 8–10,19–21,32",
+      "prompt": "Which named open cluster has the lowest main-sequence turnoff on the graph?",
+      "choices": [
+        "Pleiades",
+        "M3",
+        "Hyades",
+        "M67"
+      ],
+      "answer": 3,
+      "explanation": "M67 has the lowest turnoff among the listed open clusters. M3 is a globular cluster.",
+      "source": "Lecture 21, p. 10",
       "sourceUrl": "#/topic/focus/cluster-color",
-      "sourcePassage": "A young cluster still has massive blue main-sequence stars. They burn their fuel rapidly and leave the main sequence first. An older cluster's turnoff lies at a cooler temperature.",
+      "sourcePassage": "M67 has the lowest turnoff among the listed open clusters. M3 is a globular cluster.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Equal to the Sun's age",
-        "Longer than all stellar lifetimes",
-        "Older than typical globular clusters",
-        "Shorter than those stars' lifetimes"
-      ],
-      "answer": 3,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-b-12",
-      "rootId": "final-exam-item-mock-b-12",
-      "moduleId": "final-focus-solar-transport",
-      "conceptId": "final-exam-concept-focus-solar-transport",
-      "focusUnitIds": [
-        "solar-transport"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "An energy packet changes direction again and again inside the Sun. Which transport process is this?",
-      "explanation": "Repeated interactions make the energy follow a random walk through the radiative interior.",
-      "source": "Lecture 9, pp. 18–25 · Lecture 10, pp. 9,18–20",
-      "sourceUrl": "#/topic/focus/solar-transport",
-      "sourcePassage": "Radiation transports energy through the radiative zone. Rising hot gas and sinking cool gas carry energy through the convective zone. An outward pressure gradient balances gravity in a stable Sun.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Mass ejection",
-        "Gravitational settling",
-        "Convection",
-        "Radiative diffusion"
-      ],
-      "answer": 3,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-b-25",
-      "rootId": "final-exam-item-mock-b-25",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A cloud fragment contracts. What happens to its central temperature?",
-      "explanation": "Gravitational contraction converts energy into heat.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "It rises",
-        "It falls",
-        "It stays constant"
-      ],
-      "answer": 0,
-      "block": "B2"
+      "block": "B",
+      "media": {
+        "src": "evidence/figures/returned-2-17.jpg",
+        "alt": "Color–magnitude diagram with named clusters and main-sequence turnoffs.",
+        "caption": "Cluster color–magnitude diagram."
+      }
     },
     {
       "id": "final-exam-item-mock-b-31",
       "rootId": "final-exam-item-mock-b-31",
-      "moduleId": "final-focus-binaries",
-      "conceptId": "final-exam-concept-focus-binaries",
+      "moduleId": "final-focus-degeneracy",
+      "conceptId": "final-exam-concept-focus-degeneracy",
       "focusUnitIds": [
-        "binaries"
+        "degeneracy"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "A flash repeats on an accreting neutron star. Which event best fits?",
-      "explanation": "Accreted material can burn explosively on the neutron star's surface.",
-      "source": "Lecture 26, pp. 6–9,14–23 · Lecture 27, pp. 6–16 · Lecture 28, pp. 4–13",
-      "sourceUrl": "#/topic/focus/binaries",
-      "sourcePassage": "Mass curves the path of passing light, including near a white dwarf or neutron star. In a close binary, material can flow through the inner Lagrangian point into a disk. In a classical nova, surface fuel ignites on a white dwarf. A Type Ia explosion disrupts a white dwarf. Surface bursts on a neutron star emit X-rays. Short gamma-ray bursts can follow a merger of compact stars.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
+      "prompt": "What supports a white dwarf against gravity?",
       "choices": [
-        "An X-ray burst",
-        "A planetary nebula",
-        "A Type Ia supernova",
-        "A classical nova"
+        "Electron degeneracy pressure",
+        "Core hydrogen fusion",
+        "Neutron degeneracy pressure",
+        "Chemical burning"
       ],
       "answer": 0,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-c-12",
-      "rootId": "final-exam-item-mock-c-12",
-      "moduleId": "final-focus-solar-core",
-      "conceptId": "final-exam-concept-focus-solar-core",
-      "focusUnitIds": [
-        "solar-core"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which product carries no electric charge out of the Sun's fusion reactions?",
-      "explanation": "Neutrinos are electrically neutral and escape the Sun readily.",
-      "source": "Lecture 9, pp. 6–14 · Lecture 10, pp. 5–8",
-      "sourceUrl": "#/topic/focus/solar-core",
-      "sourcePassage": "In the Sun's core, hydrogen nuclei ultimately form helium. A little mass becomes energy. Neutrinos escape readily and provide direct evidence of reactions in the core.",
+      "explanation": "White dwarfs are supported by electron degeneracy pressure.",
+      "source": "Lecture 25, pp. 8–10",
+      "sourceUrl": "#/topic/focus/degeneracy",
+      "sourcePassage": "White dwarfs are supported by electron degeneracy pressure.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Positrons",
-        "Protons",
-        "Neutrinos",
-        "Helium nuclei"
-      ],
-      "answer": 2,
-      "block": "A3"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-c-09",
-      "rootId": "final-exam-item-mock-c-09",
-      "moduleId": "final-focus-band-target",
-      "conceptId": "final-exam-concept-focus-band-target",
-      "focusUnitIds": [
-        "band-target"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A cool dust cloud glows faintly while nearby stars shine visibly. Which band favors the dust?",
-      "explanation": "Cool material emits much of its thermal radiation in the infrared.",
-      "source": "Lecture 7, pp. 12–22",
-      "sourceUrl": "#/topic/focus/band-target",
-      "sourcePassage": "Cool dust radiates in the infrared. Very hot plasma radiates X-rays. Massive young stars are bright in the ultraviolet. Radio observations can trace cold neutral hydrogen.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Gamma ray",
-        "Infrared",
-        "X-ray",
-        "Ultraviolet"
-      ],
-      "answer": 1,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-c-24",
-      "rootId": "final-exam-item-mock-c-24",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A cold globule blocks the light of background stars. What creates its dark silhouette?",
-      "explanation": "Dust removes visible light from the line of sight.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Dust extinction",
-        "Strong visible reflection",
-        "Thermal X-ray emission",
-        "Hydrogen line emission"
-      ],
-      "answer": 0,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-c-14",
-      "rootId": "final-exam-item-mock-c-14",
-      "moduleId": "final-focus-solar-surface",
-      "conceptId": "final-exam-concept-focus-solar-surface",
-      "focusUnitIds": [
-        "solar-surface"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which observation does NOT chiefly trace the Sun's magnetic activity?",
-      "explanation": "Granulation is the surface pattern of convection.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
-      "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Sunspot groups",
-        "Routine photospheric granulation",
-        "Prominence loops",
-        "Coronal mass ejections"
-      ],
-      "answer": 1,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-c-39",
-      "rootId": "final-exam-item-mock-c-39",
-      "moduleId": "final-focus-ladder",
-      "conceptId": "final-exam-concept-focus-ladder",
-      "focusUnitIds": [
-        "ladder"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Two Cepheids have equal periods. Which appears fainter in the absence of dust?",
-      "explanation": "Equal periods imply comparable luminosities, so distance changes apparent brightness.",
-      "source": "Lecture 34, pp. 14–26 · Lecture 35, pp. 6–8",
-      "sourceUrl": "#/topic/focus/ladder",
-      "sourcePassage": "A Cepheid's period gives its luminosity. Comparing that luminosity with its apparent brightness gives distance. Calibrated Type Ia supernovae extend the ladder. In the Hubble flow, recession speed increases with distance according to v = H₀d.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Both must appear equally bright",
-        "The more distant Cepheid",
-        "The nearer Cepheid"
-      ],
-      "answer": 1,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-c-16",
-      "rootId": "final-exam-item-mock-c-16",
-      "moduleId": "final-focus-solar-surface",
-      "conceptId": "final-exam-concept-focus-solar-surface",
-      "focusUnitIds": [
-        "solar-surface"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Solar wind particles entering Earth's upper atmosphere can trigger which display?",
-      "explanation": "Charged particles excite atmospheric gas, which emits light.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
-      "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Limb darkening",
-        "A lunar eclipse",
-        "Solar granulation",
-        "Aurora"
-      ],
-      "answer": 3,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-c-48",
-      "rootId": "final-exam-item-mock-c-48",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Why has light from some distant regions never reached us?",
-      "explanation": "Light can only travel a finite distance in the time available.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "The universe has a finite age",
-        "All distant stars emit radio only",
-        "Light slows steadily in a vacuum",
-        "Every line of sight ends in dust"
-      ],
-      "answer": 0,
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-c-19",
-      "rootId": "final-exam-item-mock-c-19",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
-      "focusUnitIds": [
-        "hr"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Star X has magnitude 1 and star Y has magnitude 4. Which sends more visible light to Earth?",
-      "explanation": "The smaller apparent magnitude indicates greater apparent brightness.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Both send the same flux",
-        "Star X",
-        "Star Y"
-      ],
-      "answer": 1,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-c-26",
-      "rootId": "final-exam-item-mock-c-26",
-      "moduleId": "final-focus-fusion",
-      "conceptId": "final-exam-concept-focus-fusion",
-      "focusUnitIds": [
-        "fusion"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Order these products by when their central burning stages occur in a massive star.",
-      "explanation": "Successive burning stages use heavier fuels as the core temperature rises.",
-      "source": "Lecture 20, pp. 10–16 · Lecture 23, pp. 15–20",
-      "sourceUrl": "#/topic/focus/fusion",
-      "sourcePassage": "The proton–proton chain and CNO cycle turn hydrogen into helium. Triple-alpha turns helium into carbon. For the four reactions on the returned exam, sensitivity to temperature increases from pp to CNO to triple-alpha to silicon burning.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Iron-group nuclei from silicon burning",
-        "Carbon from helium",
-        "Neon and magnesium from carbon burning",
-        "Helium from hydrogen"
-      ],
-      "answer": [
-        3,
-        1,
-        2,
-        0
-      ],
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-c-25",
-      "rootId": "final-exam-item-mock-c-25",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which event marks a protostar becoming a main-sequence star?",
-      "explanation": "Stable hydrogen fusion supplies the energy of a main-sequence star.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "The end of core helium fusion",
-        "Its first visible jet",
-        "Sustained core hydrogen fusion",
-        "The loss of a companion"
-      ],
-      "answer": 2,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-c-07",
-      "rootId": "final-exam-item-mock-c-07",
-      "moduleId": "final-focus-observatories",
-      "conceptId": "final-exam-concept-focus-observatories",
-      "focusUnitIds": [
-        "observatories"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A satellite spots the first high-energy flash of a gamma-ray burst. Which mission was designed for this?",
-      "explanation": "Swift was designed to detect gamma-ray bursts and follow them up.",
-      "source": "Lecture 7, pp. 14–21",
-      "sourceUrl": "#/topic/focus/observatories",
-      "sourcePassage": "Webb observes infrared light, GALEX recorded ultraviolet light, Chandra observes X-rays, and Swift detects gamma-ray bursts. Start with the radiation the object produces.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "GALEX",
-        "JWST",
-        "Hipparcos",
-        "Swift"
-      ],
-      "answer": 3,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-c-30",
-      "rootId": "final-exam-item-mock-c-30",
-      "moduleId": "final-focus-lifetime",
-      "conceptId": "final-exam-concept-focus-lifetime",
-      "focusUnitIds": [
-        "lifetime"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A main-sequence star radiates much more energy per unit mass than the Sun. How does its lifetime compare?",
-      "explanation": "Its fuel supply per unit of energy emitted is smaller.",
-      "source": "Lecture 19, pp. 15–19 · Lecture 20, pp. 4–6",
-      "sourceUrl": "#/topic/focus/lifetime",
-      "sourcePassage": "Fuel supply scales with mass and its use scales with luminosity. In solar units, lifetime relative to the Sun equals mass divided by luminosity. For 20 solar masses and 2,000 solar luminosities, the result is one hundredth of the Sun's lifetime.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Longer",
-        "Shorter",
-        "The same"
-      ],
-      "answer": 1,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-c-37",
-      "rootId": "final-exam-item-mock-c-37",
-      "moduleId": "final-focus-galaxy-types",
-      "conceptId": "final-exam-concept-focus-galaxy-types",
-      "focusUnitIds": [
-        "galaxy-types"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What central feature distinguishes the two spiral branches of Hubble's tuning fork?",
-      "explanation": "The two spiral branches divide ordinary spirals from barred spirals.",
-      "source": "Lecture 33, pp. 12–24,26",
-      "sourceUrl": "#/topic/focus/galaxy-types",
-      "sourcePassage": "Spirals have disks and arms. A barred spiral has a straight band of stars crossing its nucleus. The elliptical sequence runs from round E0 to elongated E7. Tidal encounters can compress gas and trigger starbursts.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Direction of recession",
-        "Age of the universe",
-        "Presence of a bar",
-        "Presence of any stars"
-      ],
-      "answer": 2,
-      "block": "C2"
-    },
-    {
-      "id": "final-exam-item-mock-c-27",
-      "rootId": "final-exam-item-mock-c-27",
-      "moduleId": "final-focus-stages",
-      "conceptId": "final-exam-concept-focus-stages",
-      "focusUnitIds": [
-        "stages"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A red giant has an inert helium core. Where is its main hydrogen-burning region?",
-      "explanation": "Core hydrogen has run out, while shell hydrogen fusion continues.",
-      "source": "Lecture 20, pp. 17–25 · Lecture 22, pp. 7–23",
-      "sourceUrl": "#/topic/focus/stages",
-      "sourcePassage": "Core hydrogen burning is followed by hydrogen-shell burning on the red giant branch and core helium burning on the horizontal branch. Later shell burning and envelope loss leave a carbon–oxygen white dwarf.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Throughout the envelope",
-        "At the photosphere",
-        "A shell around the core",
-        "Inside the inert core"
-      ],
-      "answer": 2,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-c-02",
-      "rootId": "final-exam-item-mock-c-02",
-      "moduleId": "final-focus-matter",
-      "conceptId": "final-exam-concept-focus-matter",
-      "focusUnitIds": [
-        "matter"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Two atoms contain the same number of protons but different numbers of neutrons. What are they?",
-      "explanation": "The proton count fixes the element. Neutron count distinguishes isotopes.",
-      "source": "Lecture 2, pp. 15–17 · Lecture 3, pp. 7 · Lecture 4, pp. 20–23",
-      "sourceUrl": "#/topic/focus/matter",
-      "sourcePassage": "Protons and neutrons occupy the nucleus. Electrons lie outside it. Electromagnetic waves carry energy without moving matter from the source to the observer.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Different elements",
-        "An electron pair",
-        "Isotopes",
-        "Ions of opposite charge"
-      ],
-      "answer": 2,
-      "block": "A1"
-    },
-    {
-      "id": "final-exam-item-mock-c-03",
-      "rootId": "final-exam-item-mock-c-03",
-      "moduleId": "final-focus-claims",
-      "conceptId": "final-exam-concept-focus-claims",
-      "focusUnitIds": [
-        "claims"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A claimed pattern disappears in every independent observation. Which response follows the scientific method?",
-      "explanation": "Repeatability helps distinguish a physical effect from a chance pattern.",
-      "source": "Lecture 1, pp. 4,6,13 · Lecture 2, pp. 13–14",
-      "sourceUrl": "#/topic/focus/claims",
-      "sourcePassage": "A scientific explanation must face tests that could contradict it. The Roswell class vote used a historical claim to distinguish a story from evidence for that story.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Ignore the new observations",
-        "Treat the pattern as a law",
-        "Reconsider the explanation",
-        "Count only the first report"
-      ],
-      "answer": 2,
-      "block": "A1"
-    },
-    {
-      "id": "final-exam-item-mock-c-47",
-      "rootId": "final-exam-item-mock-c-47",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
-      "focusUnitIds": [
-        "cosmos"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What makes a distant Type Ia supernova useful in testing cosmic acceleration?",
-      "explanation": "Its brightness gives a distance to compare with the redshift.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Its calibrated peak luminosity",
-        "Its host's spiral direction",
-        "Its pulsar period",
-        "Its angular size"
-      ],
-      "answer": 0,
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-c-21",
-      "rootId": "final-exam-item-mock-c-21",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
-      "focusUnitIds": [
-        "hr"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A red supergiant outshines a hotter dwarf. Which difference explains how?",
-      "explanation": "High total luminosity can come from a vast emitting surface.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Much smaller radius",
-        "Much lower surface area",
-        "Much larger surface area",
-        "Much shorter peak wavelength"
-      ],
-      "answer": 2,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-c-06",
-      "rootId": "final-exam-item-mock-c-06",
-      "moduleId": "final-focus-doppler",
-      "conceptId": "final-exam-concept-focus-doppler",
-      "focusUnitIds": [
-        "doppler"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "In a binary, one star's lines move redward as the other's move blueward. What is happening?",
-      "explanation": "Opposite radial velocities shift the two line patterns in opposite directions.",
-      "source": "Lecture 8, pp. 5–15",
-      "sourceUrl": "#/topic/focus/doppler",
-      "sourcePassage": "For a source moving away, the whole pattern of spectral lines shifts to longer wavelengths. Motion toward us shifts the pattern blueward. Sideways motion has no radial component.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Their elements are changing",
-        "Both are cooling uniformly",
-        "Both are moving toward us",
-        "They orbit their common center"
-      ],
-      "answer": 3,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-c-28",
-      "rootId": "final-exam-item-mock-c-28",
-      "moduleId": "final-focus-elements",
-      "conceptId": "final-exam-concept-focus-elements",
-      "focusUnitIds": [
-        "elements"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What will a Sun-like star's exposed core chiefly contain after helium burning?",
-      "explanation": "Helium burning builds carbon and oxygen in the core.",
-      "source": "Lecture 22, pp. 14–17,35 · Lecture 23, pp. 17–20",
-      "sourceUrl": "#/topic/focus/elements",
-      "sourcePassage": "Helium fusion makes carbon. In an AGB star, convection brings processed material toward the surface and winds return it to space. Massive stars build shells of heavier elements around an iron core.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Silicon and nickel",
-        "Hydrogen and iron",
-        "Carbon and oxygen",
-        "Helium and uranium"
-      ],
-      "answer": 2,
-      "block": "B3"
-    },
-    {
-      "id": "final-exam-item-mock-c-22",
-      "rootId": "final-exam-item-mock-c-22",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
-      "focusUnitIds": [
-        "hr"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which stellar pair has the greatest temperature difference by spectral class?",
-      "explanation": "O and M lie at opposite ends of the usual stellar temperature sequence.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "F and G",
-        "A and F",
-        "O and M",
-        "G and K"
-      ],
-      "answer": 2,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-c-20",
-      "rootId": "final-exam-item-mock-c-20",
-      "moduleId": "final-focus-brightness",
-      "conceptId": "final-exam-concept-focus-brightness",
-      "focusUnitIds": [
-        "brightness"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A star recedes to twice its distance. How does received flux change? Hint: F ∝ 1/d².",
-      "explanation": "The light spreads over four times as much area.",
-      "source": "Lecture 13, pp. 5–6,19–23",
-      "sourceUrl": "#/topic/focus/brightness",
-      "sourcePassage": "Apparent brightness depends on luminosity and distance. Two equally luminous stars look different when one is farther away. At the same distance the more luminous star looks brighter.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Stays constant",
-        "Rises fourfold",
-        "Falls to one half",
-        "Falls to one quarter"
-      ],
-      "answer": 3,
-      "block": "B1"
-    },
-    {
-      "id": "final-exam-item-mock-c-32",
-      "rootId": "final-exam-item-mock-c-32",
+      "id": "final-exam-item-mock-b-32",
+      "rootId": "final-exam-item-mock-b-32",
       "moduleId": "final-focus-remnants",
       "conceptId": "final-exam-concept-focus-remnants",
       "focusUnitIds": [
         "remnants"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which event destroys a white dwarf in a thermonuclear explosion?",
-      "explanation": "A Type Ia explosion disrupts the white dwarf.",
-      "source": "Lecture 24, pp. 7–11,24,29–37 · Lecture 25, pp. 13–26 · Lecture 29, pp. 9–12",
+      "prompt": "A supernova spectrum has strong hydrogen lines. Which type is it?",
+      "choices": [
+        "Type Ia",
+        "Type Ib",
+        "Type Ic",
+        "Type II"
+      ],
+      "answer": 3,
+      "explanation": "Type II supernova spectra contain hydrogen lines.",
+      "source": "Lecture 24, pp. 29–37",
       "sourceUrl": "#/topic/focus/remnants",
-      "sourcePassage": "A massive star can undergo core collapse and release most of the collapse energy in neutrinos. A pulsar is a rotating neutron star whose beam sweeps across us. Type II spectra show hydrogen. In a very massive oxygen-rich core, creation of electron–positron pairs reduces radiation pressure and can trigger explosive burning.",
+      "sourcePassage": "Type II supernova spectra contain hydrogen lines.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Classical nova",
-        "Type Ia supernova",
-        "Neutron-star surface burst",
-        "Type II supernova"
-      ],
-      "answer": 1,
-      "block": "B4"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-c-08",
-      "rootId": "final-exam-item-mock-c-08",
-      "moduleId": "final-focus-light",
-      "conceptId": "final-exam-concept-focus-light",
+      "id": "final-exam-item-mock-b-33",
+      "rootId": "final-exam-item-mock-b-33",
+      "moduleId": "final-focus-remnants",
+      "conceptId": "final-exam-concept-focus-remnants",
       "focusUnitIds": [
-        "light"
+        "remnants"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which quantity does NOT enter Wien's relation between peak wavelength and temperature?",
-      "explanation": "The peak wavelength varies inversely with temperature.",
-      "source": "Lecture 4, pp. 17–22 · Lecture 5, pp. 16–22 · Lecture 6, pp. 4–6",
-      "sourceUrl": "#/topic/focus/light",
-      "sourcePassage": "Shorter wavelength means higher frequency and photon energy. A hotter blackbody peaks at a shorter wavelength. Its energy emitted per unit surface area rises as the fourth power of temperature.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
+      "prompt": "The time between pulses from a pulsar mainly measures its:",
       "choices": [
-        "Luminosity",
-        "Peak wavelength",
-        "Surface temperature"
+        "Rotation period",
+        "Expansion time",
+        "Planetary orbital period",
+        "Helium-burning lifetime"
       ],
       "answer": 0,
-      "block": "A2"
-    },
-    {
-      "id": "final-exam-item-mock-c-15",
-      "rootId": "final-exam-item-mock-c-15",
-      "moduleId": "final-focus-solar-transport",
-      "conceptId": "final-exam-concept-focus-solar-transport",
-      "focusUnitIds": [
-        "solar-transport"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What transports energy across the solar radiative zone between successive interactions?",
-      "explanation": "Photons carry the energy during the radiative random walk.",
-      "source": "Lecture 9, pp. 18–25 · Lecture 10, pp. 9,18–20",
-      "sourceUrl": "#/topic/focus/solar-transport",
-      "sourcePassage": "Radiation transports energy through the radiative zone. Rising hot gas and sinking cool gas carry energy through the convective zone. An outward pressure gradient balances gravity in a stable Sun.",
+      "explanation": "The beam returns as the neutron star rotates, so the pulse interval traces rotation.",
+      "source": "Lecture 25, pp. 13–26",
+      "sourceUrl": "#/topic/focus/remnants",
+      "sourcePassage": "The beam returns as the neutron star rotates, so the pulse interval traces rotation.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-b-34",
+      "rootId": "final-exam-item-mock-b-34",
+      "moduleId": "final-focus-binaries",
+      "conceptId": "final-exam-concept-focus-binaries",
+      "focusUnitIds": [
+        "binaries"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which event does NOT involve mass transfer from a companion?",
       "choices": [
-        "Rising gas blobs",
-        "Dust grains",
-        "Photons",
-        "Sound waves only"
+        "A classical nova",
+        "A neutron-star surface burst",
+        "An accreting-white-dwarf Type Ia",
+        "Iron-core collapse in a single massive star"
+      ],
+      "answer": 3,
+      "explanation": "A single massive star can undergo iron-core collapse; the other listed events involve transferred material.",
+      "source": "Lectures 27–28, interacting binaries",
+      "sourceUrl": "#/topic/focus/binaries",
+      "sourcePassage": "A single massive star can undergo iron-core collapse; the other listed events involve transferred material.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-b-35",
+      "rootId": "final-exam-item-mock-b-35",
+      "moduleId": "final-focus-mw-dust",
+      "conceptId": "final-exam-concept-focus-mw-dust",
+      "focusUnitIds": [
+        "mw-dust"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Shapley used which objects to locate the Galactic center?",
+      "choices": [
+        "Globular clusters",
+        "Planetary nebulae",
+        "Sunspots",
+        "Nearby planets"
+      ],
+      "answer": 0,
+      "explanation": "Globular clusters lie above and below the dusty disk and revealed a distribution centered away from the Sun.",
+      "source": "Lecture 32, p. 30",
+      "sourceUrl": "#/topic/focus/mw-dust",
+      "sourcePassage": "Globular clusters lie above and below the dusty disk and revealed a distribution centered away from the Sun.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-36",
+      "rootId": "final-exam-item-mock-b-36",
+      "moduleId": "final-focus-populations",
+      "conceptId": "final-exam-concept-focus-populations",
+      "focusUnitIds": [
+        "populations"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why are Type II supernovae most likely in the Galactic disk?",
+      "choices": [
+        "The disk contains young massive stars that live briefly before exploding",
+        "Only the disk has gravity",
+        "Globular clusters contain no stars",
+        "The disk is the coldest part of every star"
+      ],
+      "answer": 0,
+      "explanation": "Short-lived massive stars are associated with the young, star-forming disk population.",
+      "source": "Lecture 32, pp. 9–10",
+      "sourceUrl": "#/topic/focus/populations",
+      "sourcePassage": "Short-lived massive stars are associated with the young, star-forming disk population.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-37",
+      "rootId": "final-exam-item-mock-b-37",
+      "moduleId": "final-focus-sgr-a",
+      "conceptId": "final-exam-concept-focus-sgr-a",
+      "focusUnitIds": [
+        "sgr-a"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The central black hole of the Milky Way has a mass of about:",
+      "choices": [
+        "4 Suns",
+        "400 Suns",
+        "4 million Suns",
+        "4 billion Suns"
       ],
       "answer": 2,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-c-05",
-      "rootId": "final-exam-item-mock-c-05",
-      "moduleId": "final-focus-gas-spectra",
-      "conceptId": "final-exam-concept-focus-gas-spectra",
-      "focusUnitIds": [
-        "gas-spectra"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which strip contains a continuous source seen through cooler gas?",
-      "explanation": "The bottom strip has dark lines cut into a bright continuous background.",
-      "source": "Lecture 6, pp. 11–16 · Lecture 22, pp. 22–23",
-      "sourceUrl": "#/topic/focus/gas-spectra",
-      "sourcePassage": "A dense hot source gives a continuous spectrum. Hot thin gas gives bright emission lines. Cooler gas in front of a bright continuous source produces dark absorption lines. Planetary-nebula gas glows in emission.",
+      "explanation": "The lecture gives a mass of about four million solar masses for Sagittarius A*.",
+      "source": "Lecture 33, pp. 8–10",
+      "sourceUrl": "#/topic/focus/sgr-a",
+      "sourcePassage": "The lecture gives a mass of about four million solar masses for Sagittarius A*.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "media": {
-        "src": "focus-figures/spectra.jpg",
-        "caption": "Three spectra labeled A, B and C, ordered from shorter to longer wavelength.",
-        "alt": "Three spectra labeled A, B and C, ordered from shorter to longer wavelength."
-      },
-      "choices": [
-        "Strip C",
-        "Strip A",
-        "Strip B"
-      ],
-      "answer": 0,
-      "block": "A2"
+      "block": "C"
     },
     {
-      "id": "final-exam-item-mock-c-17",
-      "rootId": "final-exam-item-mock-c-17",
-      "moduleId": "final-focus-hr",
-      "conceptId": "final-exam-concept-focus-hr",
+      "id": "final-exam-item-mock-b-38",
+      "rootId": "final-exam-item-mock-b-38",
+      "moduleId": "final-focus-galaxy-types",
+      "conceptId": "final-exam-concept-focus-galaxy-types",
       "focusUnitIds": [
-        "hr"
+        "galaxy-types"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Select a region containing stars hotter than the Sun but much less luminous.",
-      "explanation": "The white-dwarf region is hot and faint. A small radius explains that combination.",
-      "source": "Lecture 14, pp. 9–15 · Lecture 15, pp. 7–11,16–18 · Lecture 16, pp. 11–23 · Lecture 30, pp. 5–10",
-      "sourceUrl": "#/topic/focus/hr",
-      "sourcePassage": "Luminosity rises upward on an H–R diagram and temperature increases to the left. Most stars lie along the main sequence. White dwarfs are hot but faint, and red giants are cool but luminous. At equal temperature, a larger radius means greater luminosity. A binary’s orbit and period give the system mass. Smaller magnitudes mean brighter objects.",
+      "prompt": "Which pictured elliptical galaxy is closer to type E0?",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "answer": 1,
+      "explanation": "Galaxy B looks more nearly circular; galaxy A is the more elongated E7 example.",
+      "source": "Lecture 33, p. 24",
+      "sourceUrl": "#/topic/focus/galaxy-types",
+      "sourcePassage": "Galaxy B looks more nearly circular; galaxy A is the more elongated E7 example.",
       "mockEligible": true,
       "original": true,
       "responseType": "target",
       "type": "target",
+      "block": "C",
       "media": {
-        "src": "focus-figures/hr-white.jpg",
-        "caption": "Hertzsprung–Russell diagram with temperature and luminosity axes.",
-        "alt": "Hertzsprung–Russell diagram with temperature and luminosity axes."
+        "src": "evidence/course/lecture-33-24-question-figure.webp",
+        "alt": "Original class figure: elliptical galaxy A on the left and galaxy B on the right.",
+        "caption": "Elliptical galaxies A and B."
       },
       "targets": [
         {
           "label": "A",
-          "x": 74,
-          "y": 38
+          "x": 8,
+          "y": 54
         },
         {
           "label": "B",
-          "x": 24,
-          "y": 77
-        },
-        {
-          "label": "C",
-          "x": 25,
-          "y": 29
-        },
-        {
-          "label": "D",
-          "x": 73,
-          "y": 67
+          "x": 58,
+          "y": 60
         }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-b-39",
+      "rootId": "final-exam-item-mock-b-39",
+      "moduleId": "final-focus-galaxy-types",
+      "conceptId": "final-exam-concept-focus-galaxy-types",
+      "focusUnitIds": [
+        "galaxy-types"
       ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which feature is NOT typical of an elliptical galaxy?",
       "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
+        "Mostly old stars",
+        "Little gas and dust",
+        "Abundant ongoing star formation",
+        "Little organized rotation"
+      ],
+      "answer": 2,
+      "explanation": "Ellipticals generally have little gas and dust and no active star formation in this course classification.",
+      "source": "Lecture 33, pp. 17–19",
+      "sourceUrl": "#/topic/focus/galaxy-types",
+      "sourcePassage": "Ellipticals generally have little gas and dust and no active star formation in this course classification.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-40",
+      "rootId": "final-exam-item-mock-b-40",
+      "moduleId": "final-focus-ladder",
+      "conceptId": "final-exam-concept-focus-ladder",
+      "focusUnitIds": [
+        "ladder"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A galaxy is three times farther away. How does Hubble’s law compare its recession speed? Hint: v = H₀d.",
+      "choices": [
+        "One third as fast",
+        "Three times as fast",
+        "Nine times as fast",
+        "The same speed"
       ],
       "answer": 1,
-      "block": "B1"
+      "explanation": "Recession speed is proportional to distance, so tripling distance triples the speed.",
+      "source": "Lecture 34, p. 22",
+      "sourceUrl": "#/topic/focus/ladder",
+      "sourcePassage": "Recession speed is proportional to distance, so tripling distance triples the speed.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-41",
+      "rootId": "final-exam-item-mock-b-41",
+      "moduleId": "final-focus-ladder",
+      "conceptId": "final-exam-concept-focus-ladder",
+      "focusUnitIds": [
+        "ladder"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "What did Hubble’s Cepheid distance to Andromeda demonstrate?",
+      "choices": [
+        "Andromeda is inside the Solar System",
+        "Andromeda is a separate galaxy beyond the Milky Way",
+        "Andromeda is a nearby open cluster",
+        "Andromeda is the center of the universe"
+      ],
+      "answer": 1,
+      "explanation": "Its large measured distance established that Andromeda is a galaxy beyond the Milky Way.",
+      "source": "Lecture 34, pp. 15–18",
+      "sourceUrl": "#/topic/focus/ladder",
+      "sourcePassage": "Its large measured distance established that Andromeda is a galaxy beyond the Milky Way.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-42",
+      "rootId": "final-exam-item-mock-b-42",
+      "moduleId": "final-focus-dark",
+      "conceptId": "final-exam-concept-focus-dark",
+      "focusUnitIds": [
+        "dark"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why is dark matter difficult to observe directly?",
+      "choices": [
+        "It interacts very weakly with light",
+        "It is all inside the Sun",
+        "It is the same as dark nebulae",
+        "It has no gravity"
+      ],
+      "answer": 0,
+      "explanation": "Dark matter is detected mainly through gravitational effects because it does not interact appreciably with light.",
+      "source": "Lecture 35, pp. 12,20",
+      "sourceUrl": "#/topic/focus/dark",
+      "sourcePassage": "Dark matter is detected mainly through gravitational effects because it does not interact appreciably with light.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-43",
+      "rootId": "final-exam-item-mock-b-43",
+      "moduleId": "final-focus-dark",
+      "conceptId": "final-exam-concept-focus-dark",
+      "focusUnitIds": [
+        "dark"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which observations can reveal the mass of a galaxy cluster?",
+      "choices": [
+        "The motions of its galaxies",
+        "Its hot X-ray gas",
+        "Gravitational lensing",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Galaxy motions, pressure of the hot gas and lensing each provide evidence about the cluster’s mass.",
+      "source": "Lecture 35, p. 16",
+      "sourceUrl": "#/topic/focus/dark",
+      "sourcePassage": "Galaxy motions, pressure of the hot gas and lensing each provide evidence about the cluster’s mass.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-44",
+      "rootId": "final-exam-item-mock-b-44",
+      "moduleId": "final-focus-agn",
+      "conceptId": "final-exam-concept-focus-agn",
+      "focusUnitIds": [
+        "agn"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The large redshift of a quasar’s spectrum indicates that it is:",
+      "choices": [
+        "Very distant",
+        "Inside the Solar System",
+        "A cool red dwarf",
+        "A nearby cloud of dust"
+      ],
+      "answer": 0,
+      "explanation": "The large cosmological redshift places the quasar at a large distance.",
+      "source": "Lecture 36, pp. 11–13",
+      "sourceUrl": "#/topic/focus/agn",
+      "sourcePassage": "The large cosmological redshift places the quasar at a large distance.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-45",
+      "rootId": "final-exam-item-mock-b-45",
+      "moduleId": "final-focus-agn",
+      "conceptId": "final-exam-concept-focus-agn",
+      "focusUnitIds": [
+        "agn"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Earth sees a blazar 900 million light-years away. Observers in nearby Andromeda would most likely see:",
+      "choices": [
+        "A blazar too",
+        "A normal galaxy",
+        "A planetary nebula",
+        "A Seyfert II galaxy"
+      ],
+      "answer": 0,
+      "explanation": "Andromeda is only about two million light-years from us, small compared with the blazar’s distance. Both observers look nearly along the same jet.",
+      "source": "Lecture 36, p. 24",
+      "sourceUrl": "#/topic/focus/agn",
+      "sourcePassage": "Andromeda is only about two million light-years from us, small compared with the blazar’s distance. Both observers look nearly along the same jet.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-46",
+      "rootId": "final-exam-item-mock-b-46",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Arrange these events from earliest to latest.",
+      "choices": [
+        "The hot universe contains free electrons",
+        "Neutral atoms form and light travels freely",
+        "The first galaxies form",
+        "The Solar System forms"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "The early plasma scatters light; neutral atoms allow light to travel freely, followed later by galaxies and the Solar System.",
+      "source": "Lecture 37, pp. 11–15",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "The early plasma scatters light; neutral atoms allow light to travel freely, followed later by galaxies and the Solar System.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-47",
+      "rootId": "final-exam-item-mock-b-47",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A universe at the critical total density has which geometry?",
+      "choices": [
+        "Open",
+        "Flat",
+        "Closed"
+      ],
+      "answer": 1,
+      "explanation": "Critical total density corresponds to flat geometry.",
+      "source": "Lecture 37, pp. 16–18",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "Critical total density corresponds to flat geometry.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-48",
+      "rootId": "final-exam-item-mock-b-48",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which observations provided evidence for accelerated cosmic expansion?",
+      "choices": [
+        "Distances to Type Ia supernovae",
+        "The solar sunspot cycle",
+        "The Moon’s phases",
+        "The temperature of sunspots"
+      ],
+      "answer": 0,
+      "explanation": "Type Ia supernova distances supplied evidence for accelerated expansion.",
+      "source": "Lecture 37, pp. 20–21",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "Type Ia supernova distances supplied evidence for accelerated expansion.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-49",
+      "rootId": "final-exam-item-mock-b-49",
+      "moduleId": "final-focus-signals",
+      "conceptId": "final-exam-concept-focus-signals",
+      "focusUnitIds": [
+        "signals"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which Drake-equation factor is hardest to estimate?",
+      "choices": [
+        "How long technological civilizations last",
+        "The rate at which stars form",
+        "The fraction of stars with planets"
+      ],
+      "answer": 0,
+      "explanation": "The typical lifetime of a technological civilization is much less constrained than stellar formation rates or planet occurrence.",
+      "source": "Lecture 38, pp. 8–9",
+      "sourceUrl": "#/topic/focus/signals",
+      "sourcePassage": "The typical lifetime of a technological civilization is much less constrained than stellar formation rates or planet occurrence.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-b-50",
+      "rootId": "final-exam-item-mock-b-50",
+      "moduleId": "final-focus-signals",
+      "conceptId": "final-exam-concept-focus-signals",
+      "focusUnitIds": [
+        "signals"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A spacecraft is one light-day away. How long does a radio message and immediate reply take? Hint: one light-day takes light one day.",
+      "choices": [
+        "One day",
+        "Two days",
+        "Twelve hours",
+        "One year"
+      ],
+      "answer": 1,
+      "explanation": "The message takes one day outward and one day back, for a two-day round trip.",
+      "source": "Lecture 38, p. 21",
+      "sourceUrl": "#/topic/focus/signals",
+      "sourcePassage": "The message takes one day outward and one day back, for a two-day round trip.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-01",
+      "rootId": "final-exam-item-mock-c-01",
+      "moduleId": "final-focus-matter",
+      "conceptId": "final-exam-concept-focus-matter",
+      "focusUnitIds": [
+        "matter"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Two atoms have equal proton counts but different neutron counts. They are:",
+      "choices": [
+        "Isotopes of one element",
+        "Different elements",
+        "Identical nuclei",
+        "Positrons"
+      ],
+      "answer": 0,
+      "explanation": "The proton count fixes the element; different neutron counts create its isotopes.",
+      "source": "Lecture 3, p. 7",
+      "sourceUrl": "#/topic/focus/matter",
+      "sourcePassage": "The proton count fixes the element; different neutron counts create its isotopes.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-02",
+      "rootId": "final-exam-item-mock-c-02",
+      "moduleId": "final-focus-science",
+      "conceptId": "final-exam-concept-focus-science",
+      "focusUnitIds": [
+        "science"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A scientific theory becomes a scientific law after enough successful tests.",
+      "choices": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "A theory is an explanation, while a law describes a relationship; a theory does not graduate into a law.",
+      "source": "Lectures 1–2, scientific method",
+      "sourceUrl": "#/topic/focus/science",
+      "sourcePassage": "A theory is an explanation, while a law describes a relationship; a theory does not graduate into a law.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "true-false",
+      "type": "true-false",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-03",
+      "rootId": "final-exam-item-mock-c-03",
+      "moduleId": "final-focus-sky",
+      "conceptId": "final-exam-concept-focus-sky",
+      "focusUnitIds": [
+        "sky"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "What connects the stars drawn into a constellation?",
+      "choices": [
+        "Their apparent pattern in Earth’s sky",
+        "Their common distance",
+        "Their shared formation time",
+        "Their orbit around one another"
+      ],
+      "answer": 0,
+      "explanation": "Constellations are apparent patterns viewed from Earth, not necessarily physical groups.",
+      "source": "Lecture 3, constellations",
+      "sourceUrl": "#/topic/focus/sky",
+      "sourcePassage": "Constellations are apparent patterns viewed from Earth, not necessarily physical groups.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
     },
     {
       "id": "final-exam-item-mock-c-04",
@@ -8172,59 +7476,296 @@ window.ASTRFinalCourse={
         "light"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Arrange these observing bands from shortest to longest wavelength.",
-      "explanation": "Wavelength increases toward the radio end of the spectrum.",
-      "source": "Lecture 4, pp. 17–22 · Lecture 5, pp. 16–22 · Lecture 6, pp. 4–6",
+      "prompt": "Rank all seven bands from highest to lowest photon energy.",
+      "choices": [
+        "Gamma rays",
+        "X-rays",
+        "Ultraviolet",
+        "Visible",
+        "Infrared",
+        "Microwaves",
+        "Radio"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "explanation": "Photon energy rises with frequency. Gamma rays have the most energy and radio photons the least.",
+      "source": "Lecture 4, electromagnetic spectrum",
       "sourceUrl": "#/topic/focus/light",
-      "sourcePassage": "Shorter wavelength means higher frequency and photon energy. A hotter blackbody peaks at a shorter wavelength. Its energy emitted per unit surface area rises as the fourth power of temperature.",
+      "sourcePassage": "Photon energy rises with frequency. Gamma rays have the most energy and radio photons the least.",
       "mockEligible": true,
       "original": true,
       "responseType": "order",
       "type": "order",
-      "choices": [
-        "Ultraviolet",
-        "Visible",
-        "Microwaves",
-        "Gamma rays"
-      ],
-      "answer": [
-        3,
-        0,
-        1,
-        2
-      ],
-      "block": "A2"
+      "block": "A"
     },
     {
-      "id": "final-exam-item-mock-c-18",
-      "rootId": "final-exam-item-mock-c-18",
-      "moduleId": "final-focus-baseline",
-      "conceptId": "final-exam-concept-focus-baseline",
+      "id": "final-exam-item-mock-c-05",
+      "rootId": "final-exam-item-mock-c-05",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
       "focusUnitIds": [
-        "baseline"
+        "light"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "The angular shift was measured from January to July. What length separates Earth's observing positions?",
-      "explanation": "Opposite points on Earth's orbit are separated by the orbit's diameter.",
-      "source": "Lecture 13, pp. 9–14",
-      "sourceUrl": "#/topic/focus/baseline",
-      "sourcePassage": "Observations six months apart use opposite sides of Earth's orbit. The total apparent shift spans two parallax angles. The parallax angle uses one Earth–Sun distance as its baseline.",
+      "prompt": "Which star has the shorter peak wavelength?",
+      "choices": [
+        "The cooler star",
+        "The hotter star",
+        "Both must have the same peak"
+      ],
+      "answer": 1,
+      "explanation": "A higher surface temperature produces a shorter thermal peak wavelength.",
+      "source": "Lecture 5, pp. 16–22",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "A higher surface temperature produces a shorter thermal peak wavelength.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-06",
+      "rootId": "final-exam-item-mock-c-06",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
+      "focusUnitIds": [
+        "light"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A surface emits sixteen times more energy per area after heating. By what factor did its temperature rise? Hint: F ∝ T⁴.",
       "choices": [
-        "Two astronomical units",
-        "One astronomical unit",
-        "One parsec",
-        "Two parsecs"
+        "2",
+        "4",
+        "8",
+        "16"
       ],
       "answer": 0,
-      "block": "B1"
+      "explanation": "2⁴ = 16, so the temperature doubled.",
+      "source": "Lecture 6, pp. 4–6",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "2⁴ = 16, so the temperature doubled.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-07",
+      "rootId": "final-exam-item-mock-c-07",
+      "moduleId": "final-focus-gas-spectra",
+      "conceptId": "final-exam-concept-focus-gas-spectra",
+      "focusUnitIds": [
+        "gas-spectra"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which pictured strip is an absorption-line spectrum?",
+      "choices": [
+        "Strip A",
+        "Strip B",
+        "Strip C"
+      ],
+      "answer": 2,
+      "explanation": "Dark lines interrupting a continuous background identify an absorption spectrum.",
+      "source": "Lecture 6, pp. 11–16",
+      "sourceUrl": "#/topic/focus/gas-spectra",
+      "sourcePassage": "Dark lines interrupting a continuous background identify an absorption spectrum.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A",
+      "media": {
+        "src": "focus-figures/spectra.jpg",
+        "caption": "Three spectra labeled A, B and C, ordered from shorter to longer wavelength.",
+        "alt": "Three spectra labeled A, B and C, ordered from shorter to longer wavelength."
+      }
+    },
+    {
+      "id": "final-exam-item-mock-c-08",
+      "rootId": "final-exam-item-mock-c-08",
+      "moduleId": "final-focus-placement",
+      "conceptId": "final-exam-concept-focus-placement",
+      "focusUnitIds": [
+        "placement"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which band is NOT blocked by Earth’s atmosphere?",
+      "choices": [
+        "X-rays",
+        "Gamma rays",
+        "Radio waves"
+      ],
+      "answer": 2,
+      "explanation": "Radio waves pass through an atmospheric observing window; X-rays and gamma rays are absorbed.",
+      "source": "Lecture 7, pp. 8–10",
+      "sourceUrl": "#/topic/focus/placement",
+      "sourcePassage": "Radio waves pass through an atmospheric observing window; X-rays and gamma rays are absorbed.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-09",
+      "rootId": "final-exam-item-mock-c-09",
+      "moduleId": "final-focus-doppler",
+      "conceptId": "final-exam-concept-focus-doppler",
+      "focusUnitIds": [
+        "doppler"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A spectral line appears at a longer wavelength than its laboratory value. The star is moving:",
+      "choices": [
+        "Toward Earth",
+        "Away from Earth",
+        "Only across the sky"
+      ],
+      "answer": 1,
+      "explanation": "A longer observed wavelength is a redshift, indicating motion away from us.",
+      "source": "Lecture 8, pp. 5–15",
+      "sourceUrl": "#/topic/focus/doppler",
+      "sourcePassage": "A longer observed wavelength is a redshift, indicating motion away from us.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-10",
+      "rootId": "final-exam-item-mock-c-10",
+      "moduleId": "final-focus-solar-core",
+      "conceptId": "final-exam-concept-focus-solar-core",
+      "focusUnitIds": [
+        "solar-core"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why do solar neutrinos reach us more promptly than energy carried through the Sun by photons?",
+      "choices": [
+        "Neutrinos travel faster than light",
+        "Neutrinos pass through solar matter with very few interactions, while photons repeatedly interact and change direction",
+        "Neutrinos are made at the photosphere",
+        "Photons cannot leave any star"
+      ],
+      "answer": 1,
+      "explanation": "Neutrinos escape the core readily, while photon energy takes a long random-walk journey through the interior.",
+      "source": "Lecture 10, pp. 5–8",
+      "sourceUrl": "#/topic/focus/solar-core",
+      "sourcePassage": "Neutrinos escape the core readily, while photon energy takes a long random-walk journey through the interior.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-11",
+      "rootId": "final-exam-item-mock-c-11",
+      "moduleId": "final-focus-solar-core",
+      "conceptId": "final-exam-concept-focus-solar-core",
+      "focusUnitIds": [
+        "solar-core"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "About how many neutrinos does the Sun’s fusion produce each second?",
+      "choices": [
+        "1",
+        "10",
+        "100",
+        "10³⁸"
+      ],
+      "answer": 3,
+      "explanation": "Solar nuclear reactions produce about 10³⁸ neutrinos per second.",
+      "source": "Returned Exam 1, Q18; Lecture 9, solar fusion",
+      "sourceUrl": "#/topic/focus/solar-core",
+      "sourcePassage": "Solar nuclear reactions produce about 10³⁸ neutrinos per second.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-12",
+      "rootId": "final-exam-item-mock-c-12",
+      "moduleId": "final-focus-solar-transport",
+      "conceptId": "final-exam-concept-focus-solar-transport",
+      "focusUnitIds": [
+        "solar-transport"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Click the zone immediately outside the core where energy travels by radiative diffusion.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "explanation": "The radiative zone surrounds the core and carries energy outward through repeated photon interactions.",
+      "source": "Lecture 10, solar interior",
+      "sourceUrl": "#/topic/focus/solar-transport",
+      "sourcePassage": "The radiative zone surrounds the core and carries energy outward through repeated photon interactions.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "A",
+      "media": {
+        "src": "focus-figures/solar-layers-remake.svg",
+        "alt": "A cross-section of the Sun with four lettered pointer lines ending in different layers.",
+        "caption": "Follow each pointer line to its endpoint inside a solar layer."
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 11.666666666666666,
+          "y": 16
+        },
+        {
+          "label": "B",
+          "x": 88.33333333333333,
+          "y": 84
+        },
+        {
+          "label": "C",
+          "x": 88.33333333333333,
+          "y": 16
+        },
+        {
+          "label": "D",
+          "x": 11.666666666666666,
+          "y": 84
+        }
+      ]
     },
     {
       "id": "final-exam-item-mock-c-13",
@@ -8235,253 +7776,538 @@ window.ASTRFinalCourse={
         "solar-surface"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Why does the visible limb of the Sun look dimmer than its center?",
-      "explanation": "An oblique view samples higher, cooler photospheric layers.",
-      "source": "Lecture 10, pp. 13–20 · Lecture 11, pp. 9–14 · Lecture 12, pp. 12–21",
-      "sourceUrl": "#/topic/focus/solar-surface",
-      "sourcePassage": "The photosphere is the visible solar surface, with bright rising granules and dark sinking lanes. The chromosphere and hotter corona lie above it. Magnetic activity gives rise to sunspots, prominences and ejections.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
+      "prompt": "Why are the centers of solar granules brighter than their edges?",
       "choices": [
-        "We see deeper along the limb",
-        "We see cooler higher gas",
-        "We see hotter deeper gas",
-        "We see the core at disk center"
-      ],
-      "answer": 1,
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-c-34",
-      "rootId": "final-exam-item-mock-c-34",
-      "moduleId": "final-focus-populations",
-      "conceptId": "final-exam-concept-focus-populations",
-      "focusUnitIds": [
-        "populations"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select the region well above the disk where an old globular cluster could orbit.",
-      "explanation": "Globular clusters populate the roughly spherical halo around the main disk.",
-      "source": "Lecture 32, pp. 8–10 · Lecture 33, pp. 17",
-      "sourceUrl": "#/topic/focus/populations",
-      "sourcePassage": "Young, metal-rich Population I stars are concentrated in the disk. The halo and bulge contain older Population II stars. Short-lived massive stars and core-collapse explosions trace recent star formation.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/galaxy-edge.jpg",
-        "caption": "Edge-on galaxy showing a thin disk, central bulge, and surrounding halo.",
-        "alt": "Edge-on galaxy showing a thin disk, central bulge, and surrounding halo."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 49,
-          "y": 50
-        },
-        {
-          "label": "B",
-          "x": 72,
-          "y": 50
-        },
-        {
-          "label": "C",
-          "x": 48,
-          "y": 22
-        },
-        {
-          "label": "D",
-          "x": 29,
-          "y": 51
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 2,
-      "block": "C1"
-    },
-    {
-      "id": "final-exam-item-mock-c-33",
-      "rootId": "final-exam-item-mock-c-33",
-      "moduleId": "final-focus-binaries",
-      "conceptId": "final-exam-concept-focus-binaries",
-      "focusUnitIds": [
-        "binaries"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Where does transferred gas usually collect before falling onto a compact companion?",
-      "explanation": "Gas carrying angular momentum can form a disk around the accretor.",
-      "source": "Lecture 26, pp. 6–9,14–23 · Lecture 27, pp. 6–16 · Lecture 28, pp. 4–13",
-      "sourceUrl": "#/topic/focus/binaries",
-      "sourcePassage": "Mass curves the path of passing light, including near a white dwarf or neutron star. In a close binary, material can flow through the inner Lagrangian point into a disk. In a classical nova, surface fuel ignites on a white dwarf. A Type Ia explosion disrupts a white dwarf. Surface bursts on a neutron star emit X-rays. Short gamma-ray bursts can follow a merger of compact stars.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Accretion disk",
-        "Convection zone",
-        "Magnetic pole cap only",
-        "Dark halo"
+        "Hot gas rises in the centers, while cooler gas sinks along the edges",
+        "The centers are holes into the core",
+        "Dust darkens every edge",
+        "The centers contain more planets"
       ],
       "answer": 0,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-c-01",
-      "rootId": "final-exam-item-mock-c-01",
-      "moduleId": "final-focus-sky",
-      "conceptId": "final-exam-concept-focus-sky",
-      "focusUnitIds": [
-        "sky"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select Betelgeuse, the red star on Orion's shoulder.",
-      "explanation": "Betelgeuse is the reddish shoulder star. Rigel is the blue star toward the opposite foot.",
-      "source": "Lecture 2, pp. 15–20 · Lecture 3, pp. 12–22",
-      "sourceUrl": "#/topic/focus/sky",
-      "sourcePassage": "A constellation marks a region of sky. Its stars can lie at very different distances. Orion's belt points one way toward Sirius and the other toward Aldebaran. Stars belong to galaxies, and galaxies form clusters.",
+      "explanation": "Convection produces hot rising centers and cooler sinking edges.",
+      "source": "Lecture 10, pp. 13–20",
+      "sourceUrl": "#/topic/focus/solar-surface",
+      "sourcePassage": "Convection produces hot rising centers and cooler sinking edges.",
       "mockEligible": true,
       "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/orion.jpg",
-        "caption": "The Orion star field, including both shoulders, the belt and the feet.",
-        "alt": "The Orion star field, including both shoulders, the belt and the feet."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 68,
-          "y": 81
-        },
-        {
-          "label": "B",
-          "x": 37,
-          "y": 16
-        },
-        {
-          "label": "C",
-          "x": 52,
-          "y": 51
-        },
-        {
-          "label": "D",
-          "x": 60,
-          "y": 21
-        }
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-14",
+      "rootId": "final-exam-item-mock-c-14",
+      "moduleId": "final-focus-solar-surface",
+      "conceptId": "final-exam-concept-focus-solar-surface",
+      "focusUnitIds": [
+        "solar-surface"
       ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The number of sunspots rises and falls over a cycle of about:",
+      "choices": [
+        "One day",
+        "One year",
+        "Eleven years",
+        "One million years"
+      ],
+      "answer": 2,
+      "explanation": "The sunspot activity cycle is approximately eleven years.",
+      "source": "Lecture 12, solar activity",
+      "sourceUrl": "#/topic/focus/solar-surface",
+      "sourcePassage": "The sunspot activity cycle is approximately eleven years.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-15",
+      "rootId": "final-exam-item-mock-c-15",
+      "moduleId": "final-focus-light",
+      "conceptId": "final-exam-concept-focus-light",
+      "focusUnitIds": [
+        "light"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "As a blackbody becomes hotter, its emitted energy per area increases:",
+      "choices": [
+        "At every wavelength",
+        "Only at visible wavelengths",
+        "Only at the old peak wavelength",
+        "At no wavelength"
+      ],
+      "answer": 0,
+      "explanation": "A hotter blackbody emits more energy per unit area at every wavelength, and its peak moves to a shorter wavelength.",
+      "source": "Lecture 6, thermal spectra",
+      "sourceUrl": "#/topic/focus/light",
+      "sourcePassage": "A hotter blackbody emits more energy per unit area at every wavelength, and its peak moves to a shorter wavelength.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-16",
+      "rootId": "final-exam-item-mock-c-16",
+      "moduleId": "final-focus-solar-surface",
+      "conceptId": "final-exam-concept-focus-solar-surface",
+      "focusUnitIds": [
+        "solar-surface"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which is NOT part of the Sun’s atmosphere?",
+      "choices": [
+        "Photosphere",
+        "Chromosphere",
+        "Corona",
+        "Radiative zone"
+      ],
+      "answer": 3,
+      "explanation": "The radiative zone is inside the Sun; the other three are atmospheric layers.",
+      "source": "Lectures 10–11, solar layers",
+      "sourceUrl": "#/topic/focus/solar-surface",
+      "sourcePassage": "The radiative zone is inside the Sun; the other three are atmospheric layers.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-17",
+      "rootId": "final-exam-item-mock-c-17",
+      "moduleId": "final-focus-solar-surface",
+      "conceptId": "final-exam-concept-focus-solar-surface",
+      "focusUnitIds": [
+        "solar-surface"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "What helps twist and stretch the Sun’s magnetic field?",
+      "choices": [
+        "Different rotation speeds at different latitudes",
+        "All latitudes rotating at exactly the same rate",
+        "The Sun having no charged particles",
+        "The absence of convection"
+      ],
+      "answer": 0,
+      "explanation": "Differential rotation winds and stretches magnetic field lines, contributing to solar activity.",
+      "source": "Lecture 12, pp. 12–21",
+      "sourceUrl": "#/topic/focus/solar-surface",
+      "sourcePassage": "Differential rotation winds and stretches magnetic field lines, contributing to solar activity.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "A"
+    },
+    {
+      "id": "final-exam-item-mock-c-18",
+      "rootId": "final-exam-item-mock-c-18",
+      "moduleId": "final-focus-parsec",
+      "conceptId": "final-exam-concept-focus-parsec",
+      "focusUnitIds": [
+        "parsec"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A star’s annual parallax is 0.05 arcsecond. How far away is it? Hint: d = 1/p, in parsecs.",
+      "choices": [
+        "5 parsecs",
+        "20 parsecs",
+        "50 parsecs",
+        "200 parsecs"
+      ],
+      "answer": 1,
+      "explanation": "1/0.05 = 20 parsecs.",
+      "source": "Lecture 13, pp. 13–16",
+      "sourceUrl": "#/topic/focus/parsec",
+      "sourcePassage": "1/0.05 = 20 parsecs.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-19",
+      "rootId": "final-exam-item-mock-c-19",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Star A has absolute magnitude −1 and star B has +4. Which is intrinsically brighter?",
+      "choices": [
+        "Star A",
+        "Star B",
+        "They have equal luminosity"
+      ],
+      "answer": 0,
+      "explanation": "The smaller absolute magnitude identifies the intrinsically brighter star.",
+      "source": "Lecture 14, absolute magnitude",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "The smaller absolute magnitude identifies the intrinsically brighter star.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-20",
+      "rootId": "final-exam-item-mock-c-20",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Find the star whose temperature is 4000 K and luminosity is 1000 Suns.",
       "choices": [
         "A",
         "B",
         "C",
         "D"
       ],
+      "answer": 0,
+      "explanation": "Star A lies at 4000 K and 1000 solar luminosities, in the cool luminous part of the plot.",
+      "source": "Lecture 16, pp. 11–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "Star A lies at 4000 K and 1000 solar luminosities, in the cool luminous part of the plot.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "B",
+      "hrTask": "plot",
+      "media": {
+        "src": "focus-figures/hr-remake-c.svg",
+        "alt": "H–R diagram with numbered temperature and luminosity axes and four labeled stars.",
+        "caption": "H–R diagram · luminosity in solar units"
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 82.93438,
+          "y": 18.55895,
+          "temperatureK": 4000,
+          "luminositySolar": 1000
+        },
+        {
+          "label": "B",
+          "x": 38.98511,
+          "y": 18.55895,
+          "temperatureK": 15000,
+          "luminositySolar": 1000
+        },
+        {
+          "label": "C",
+          "x": 82.93438,
+          "y": 62.22707,
+          "temperatureK": 4000,
+          "luminositySolar": 0.01
+        },
+        {
+          "label": "D",
+          "x": 38.98511,
+          "y": 62.22707,
+          "temperatureK": 15000,
+          "luminositySolar": 0.01
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-c-21",
+      "rootId": "final-exam-item-mock-c-21",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A star at 3000 K shines with 1000 solar luminosities. Which category fits?",
+      "choices": [
+        "White dwarf",
+        "Red giant",
+        "Cool main-sequence dwarf",
+        "Hot blue dwarf"
+      ],
       "answer": 1,
-      "block": "A1"
-    },
-    {
-      "id": "final-exam-item-mock-c-50",
-      "rootId": "final-exam-item-mock-c-50",
-      "moduleId": "final-focus-signals",
-      "conceptId": "final-exam-concept-focus-signals",
-      "focusUnitIds": [
-        "signals"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Two entangled particles are measured far apart. What relationship can their results show?",
-      "explanation": "The results are correlated, but usable messages still obey the speed-of-light limit.",
-      "source": "Lecture 38, pp. 6–14,20–29,31",
-      "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
+      "explanation": "Low temperature and high luminosity place the star in the red-giant region.",
+      "source": "Lecture 16, pp. 11–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "Low temperature and high luminosity place the star in the red-giant region.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Independent random results",
-        "Correlated results",
-        "A delay set by light travel",
-        "A controllable instant message"
-      ],
-      "answer": 1,
-      "block": "C5"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-c-10",
-      "rootId": "final-exam-item-mock-c-10",
-      "moduleId": "final-focus-placement",
-      "conceptId": "final-exam-concept-focus-placement",
+      "id": "final-exam-item-mock-c-22",
+      "rootId": "final-exam-item-mock-c-22",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
       "focusUnitIds": [
-        "placement"
+        "hr"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which pair of observing bands can reach ground-based telescopes?",
-      "explanation": "The atmosphere has major observing windows in visible light and radio.",
-      "source": "Lecture 7, pp. 8–10",
-      "sourceUrl": "#/topic/focus/placement",
-      "sourcePassage": "Visible light and many radio wavelengths reach the ground. Water vapor absorbs much infrared light, so a high dry site helps. Earth's atmosphere blocks astronomical X-rays, so an X-ray telescope goes into space.",
+      "prompt": "Arrange stars A, B and C from the smallest radius to the largest.",
+      "choices": [
+        "C",
+        "A",
+        "B"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "At the same temperature, luminosity increases with surface area. C is faintest and smallest; B is brightest and largest.",
+      "source": "Lecture 16, pp. 13–14",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "At the same temperature, luminosity increases with surface area. C is faintest and smallest; B is brightest and largest.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "B",
+      "hrTask": "radius-order",
+      "media": {
+        "src": "focus-figures/hr-radii-c.svg",
+        "alt": "H–R diagram showing three stars on numbered temperature and luminosity axes.",
+        "caption": "Compare the plotted stars."
+      }
+    },
+    {
+      "id": "final-exam-item-mock-c-23",
+      "rootId": "final-exam-item-mock-c-23",
+      "moduleId": "final-focus-hr",
+      "conceptId": "final-exam-concept-focus-hr",
+      "focusUnitIds": [
+        "hr"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which pair lists the hottest and coolest main spectral classes?",
+      "choices": [
+        "O and M",
+        "A and F",
+        "B and G",
+        "G and K"
+      ],
+      "answer": 0,
+      "explanation": "The full sequence from hottest to coolest is O, B, A, F, G, K, M.",
+      "source": "Lecture 15, spectral classes",
+      "sourceUrl": "#/topic/focus/hr",
+      "sourcePassage": "The full sequence from hottest to coolest is O, B, A, F, G, K, M.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "Gamma ray and ultraviolet",
-        "X-ray and extreme ultraviolet",
-        "X-ray and gamma ray",
-        "Visible and radio"
-      ],
-      "answer": 3,
-      "block": "A2"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-c-36",
-      "rootId": "final-exam-item-mock-c-36",
-      "moduleId": "final-focus-mw-dust",
-      "conceptId": "final-exam-concept-focus-mw-dust",
+      "id": "final-exam-item-mock-c-24",
+      "rootId": "final-exam-item-mock-c-24",
+      "moduleId": "final-focus-clouds",
+      "conceptId": "final-exam-concept-focus-clouds",
       "focusUnitIds": [
-        "mw-dust"
+        "clouds"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Why did early star-count maps place the Sun near the apparent center?",
-      "explanation": "Extinction hid distant disk stars and left a misleading local sample.",
-      "source": "Lecture 31, pp. 10–11,17–19",
-      "sourceUrl": "#/topic/focus/mw-dust",
-      "sourcePassage": "Dust in the Galactic plane hides distant stars in visible light. Near-infrared observations reveal stars behind the dust. Far-infrared observations trace the emission of the dust itself.",
+      "prompt": "Before hydrogen fusion begins, what heats a protostar’s interior?",
+      "choices": [
+        "Gravitational contraction",
+        "Core helium burning",
+        "Chemical burning",
+        "Radioactive iron decay"
+      ],
+      "answer": 0,
+      "explanation": "Gravitational contraction converts gravitational energy into internal heat.",
+      "source": "Lecture 18, pp. 12–20",
+      "sourceUrl": "#/topic/focus/clouds",
+      "sourcePassage": "Gravitational contraction converts gravitational energy into internal heat.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "All stars circle the Sun",
-        "The Sun lies inside the nucleus",
-        "Old stars emit no visible light",
-        "Dust restricted the visible sample"
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-25",
+      "rootId": "final-exam-item-mock-c-25",
+      "moduleId": "final-focus-clouds",
+      "conceptId": "final-exam-concept-focus-clouds",
+      "focusUnitIds": [
+        "clouds"
       ],
-      "answer": 3,
-      "block": "C1"
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Small dense dark clouds that can form stars are called:",
+      "choices": [
+        "Bok globules",
+        "Planetary nebulae",
+        "White dwarfs",
+        "Radio lobes"
+      ],
+      "answer": 0,
+      "explanation": "Bok globules are small dense dark clouds associated with star formation.",
+      "source": "Lecture 18, star formation",
+      "sourceUrl": "#/topic/focus/clouds",
+      "sourcePassage": "Bok globules are small dense dark clouds associated with star formation.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-26",
+      "rootId": "final-exam-item-mock-c-26",
+      "moduleId": "final-focus-lifetime",
+      "conceptId": "final-exam-concept-focus-lifetime",
+      "focusUnitIds": [
+        "lifetime"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A star has 8 solar masses and 8000 solar luminosities. How long does it live relative to the Sun? Hint: t = M/L.",
+      "choices": [
+        "One eighth as long",
+        "One hundredth as long",
+        "One thousandth as long",
+        "One thousand times as long"
+      ],
+      "answer": 2,
+      "explanation": "8/8000 = 1/1000 of the Sun’s main-sequence lifetime.",
+      "source": "Lecture 19, pp. 15–19",
+      "sourceUrl": "#/topic/focus/lifetime",
+      "sourcePassage": "8/8000 = 1/1000 of the Sun’s main-sequence lifetime.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-27",
+      "rootId": "final-exam-item-mock-c-27",
+      "moduleId": "final-focus-fusion",
+      "conceptId": "final-exam-concept-focus-fusion",
+      "focusUnitIds": [
+        "fusion"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Arrange the reactions from greatest to least temperature sensitivity.",
+      "choices": [
+        "Silicon burning",
+        "Triple-alpha",
+        "CNO cycle",
+        "Proton–proton chain"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Silicon burning is most sensitive among these four, followed by triple-alpha, CNO and the pp chain.",
+      "source": "Returned Exam 2, Q14; Lecture 20, pp. 10–16",
+      "sourceUrl": "#/topic/focus/fusion",
+      "sourcePassage": "Silicon burning is most sensitive among these four, followed by triple-alpha, CNO and the pp chain.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-28",
+      "rootId": "final-exam-item-mock-c-28",
+      "moduleId": "final-focus-stages",
+      "conceptId": "final-exam-concept-focus-stages",
+      "focusUnitIds": [
+        "stages"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Match each stellar stage with its principal energy source.",
+      "choices": [
+        "Gravitational contraction",
+        "Hydrogen fusion in the core",
+        "Hydrogen fusion in a shell",
+        "Helium fusion in the core",
+        "Hydrogen and helium fusion in shells",
+        "Release of stored heat as it cools"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "explanation": "The energy source changes with stage: contraction, core hydrogen, shell hydrogen, core helium, double-shell burning, then cooling.",
+      "source": "Homework 9, Q1; Lectures 20–22, Sun-like evolution",
+      "sourceUrl": "#/topic/focus/stages",
+      "sourcePassage": "The energy source changes with stage: contraction, core hydrogen, shell hydrogen, core helium, double-shell burning, then cooling.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "match",
+      "type": "match",
+      "block": "B",
+      "rows": [
+        {
+          "label": "Protostar"
+        },
+        {
+          "label": "Main sequence"
+        },
+        {
+          "label": "Red giant branch"
+        },
+        {
+          "label": "Horizontal branch"
+        },
+        {
+          "label": "Asymptotic giant branch"
+        },
+        {
+          "label": "White dwarf"
+        }
+      ]
     },
     {
       "id": "final-exam-item-mock-c-29",
@@ -8492,141 +8318,507 @@ window.ASTRFinalCourse={
         "cluster-color"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Why can a star cluster test stellar evolution better than unrelated field stars?",
-      "explanation": "Common age makes different stellar masses easier to compare.",
-      "source": "Lecture 21, pp. 8–10,19–21,32",
+      "prompt": "Which of the four marked clusters has the youngest stars?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "explanation": "NGC 2362 has the highest main-sequence turnoff among the marked clusters, showing that its most massive stars are still on the main sequence.",
+      "source": "Lecture 21, p. 10",
       "sourceUrl": "#/topic/focus/cluster-color",
-      "sourcePassage": "A young cluster still has massive blue main-sequence stars. They burn their fuel rapidly and leave the main sequence first. An older cluster's turnoff lies at a cooler temperature.",
+      "sourcePassage": "NGC 2362 has the highest main-sequence turnoff among the marked clusters, showing that its most massive stars are still on the main sequence.",
       "mockEligible": true,
       "original": true,
-      "responseType": "single",
-      "type": "single",
-      "choices": [
-        "Its stars all spin equally fast",
-        "Its stars formed together",
-        "Its stars all have one mass",
-        "Its stars all have one color"
-      ],
-      "answer": 1,
-      "block": "B3"
+      "responseType": "target",
+      "type": "target",
+      "block": "B",
+      "media": {
+        "src": "evidence/figures/returned-2-17.jpg",
+        "alt": "Color–magnitude diagram with named clusters and main-sequence turnoffs.",
+        "caption": "Cluster color–magnitude diagram. Use the letter beside a cluster name."
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 64,
+          "y": 31
+        },
+        {
+          "label": "B",
+          "x": 83,
+          "y": 51.5
+        },
+        {
+          "label": "C",
+          "x": 45,
+          "y": 34.8
+        },
+        {
+          "label": "D",
+          "x": 40,
+          "y": 9
+        }
+      ]
     },
     {
-      "id": "final-exam-item-mock-c-46",
-      "rootId": "final-exam-item-mock-c-46",
-      "moduleId": "final-focus-cosmos",
-      "conceptId": "final-exam-concept-focus-cosmos",
+      "id": "final-exam-item-mock-c-30",
+      "rootId": "final-exam-item-mock-c-30",
+      "moduleId": "final-focus-lifetime",
+      "conceptId": "final-exam-concept-focus-lifetime",
       "focusUnitIds": [
-        "cosmos"
+        "lifetime"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which observation favors nearly flat large-scale space?",
-      "explanation": "The angular scale of CMB fluctuations tests cosmic geometry.",
-      "source": "Lecture 37, pp. 7–22,26–30",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
+      "prompt": "Why can a low-mass red star live longer than the Sun?",
+      "choices": [
+        "It consumes its smaller fuel supply much more slowly",
+        "It contains more fuel than every massive star",
+        "It never produces light",
+        "Its core fuses iron"
+      ],
+      "answer": 0,
+      "explanation": "Low-mass stars have low luminosities and consume fuel slowly, giving them long main-sequence lifetimes.",
+      "source": "Lecture 19, pp. 15–19",
+      "sourceUrl": "#/topic/focus/lifetime",
+      "sourcePassage": "Low-mass stars have low luminosities and consume fuel slowly, giving them long main-sequence lifetimes.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "The ellipticity of a galaxy",
-        "The Milky Way's disk shape",
-        "CMB fluctuation sizes",
-        "The tilt of nearby spirals"
-      ],
-      "answer": 2,
-      "block": "C4"
+      "block": "B"
     },
     {
-      "id": "final-exam-item-mock-c-44",
-      "rootId": "final-exam-item-mock-c-44",
-      "moduleId": "final-focus-agn",
-      "conceptId": "final-exam-concept-focus-agn",
+      "id": "final-exam-item-mock-c-31",
+      "rootId": "final-exam-item-mock-c-31",
+      "moduleId": "final-focus-degeneracy",
+      "conceptId": "final-exam-concept-focus-degeneracy",
       "focusUnitIds": [
-        "agn"
+        "degeneracy"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Why could a bright quasar hide the starlight of its host?",
-      "explanation": "An active nucleus can emit more power than its host galaxy's stars.",
-      "source": "Lecture 36, pp. 7–24",
-      "sourceUrl": "#/topic/focus/agn",
-      "sourcePassage": "Accretion onto a supermassive black hole powers an active galactic nucleus. Jets can feed radio lobes far from the nucleus. A blazar has a jet aimed toward us. Quasar light can outshine the host galaxy.",
+      "prompt": "The maximum mass of a white dwarf is approximately:",
+      "choices": [
+        "0.08 solar mass",
+        "1.4 solar masses",
+        "10 solar masses",
+        "100 solar masses"
+      ],
+      "answer": 1,
+      "explanation": "The white-dwarf mass limit is approximately 1.4 solar masses.",
+      "source": "Lecture 25, pp. 8–10",
+      "sourceUrl": "#/topic/focus/degeneracy",
+      "sourcePassage": "The white-dwarf mass limit is approximately 1.4 solar masses.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "The host's light arrives much later",
-        "The nucleus outshines the host",
-        "The host has no stars",
-        "The host has a larger redshift"
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-32",
+      "rootId": "final-exam-item-mock-c-32",
+      "moduleId": "final-focus-binaries",
+      "conceptId": "final-exam-concept-focus-binaries",
+      "focusUnitIds": [
+        "binaries"
       ],
-      "answer": 1,
-      "block": "C3"
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which objects can gravitationally deflect light?",
+      "choices": [
+        "The Sun",
+        "A neutron star",
+        "A galaxy cluster",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "All these objects have mass and can bend light through gravity.",
+      "source": "Lecture 26, pp. 6–9; Lecture 35, p. 17",
+      "sourceUrl": "#/topic/focus/binaries",
+      "sourcePassage": "All these objects have mass and can bend light through gravity.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-33",
+      "rootId": "final-exam-item-mock-c-33",
+      "moduleId": "final-focus-remnants",
+      "conceptId": "final-exam-concept-focus-remnants",
+      "focusUnitIds": [
+        "remnants"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which detection supported core collapse in SN 1987A?",
+      "choices": [
+        "A burst of neutrinos",
+        "A new sunspot cycle",
+        "A drop in Earth’s temperature",
+        "A planetary transit"
+      ],
+      "answer": 0,
+      "explanation": "The neutrino burst was direct evidence associated with the collapsing stellar core.",
+      "source": "Lecture 24, pp. 24,29–37",
+      "sourceUrl": "#/topic/focus/remnants",
+      "sourcePassage": "The neutrino burst was direct evidence associated with the collapsing stellar core.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
+    },
+    {
+      "id": "final-exam-item-mock-c-34",
+      "rootId": "final-exam-item-mock-c-34",
+      "moduleId": "final-focus-binaries",
+      "conceptId": "final-exam-concept-focus-binaries",
+      "focusUnitIds": [
+        "binaries"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Hydrogen ignites on the surface of an accreting white dwarf. Which event results?",
+      "choices": [
+        "A classical nova",
+        "A neutron-star X-ray burst",
+        "A planetary nebula",
+        "A Type II supernova"
+      ],
+      "answer": 0,
+      "explanation": "A classical nova is a thermonuclear event in accumulated hydrogen on a white dwarf’s surface.",
+      "source": "Lecture 27, pp. 6–16",
+      "sourceUrl": "#/topic/focus/binaries",
+      "sourcePassage": "A classical nova is a thermonuclear event in accumulated hydrogen on a white dwarf’s surface.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "B"
     },
     {
       "id": "final-exam-item-mock-c-35",
       "rootId": "final-exam-item-mock-c-35",
-      "moduleId": "final-focus-inner-spiral",
-      "conceptId": "final-exam-concept-focus-inner-spiral",
+      "moduleId": "final-focus-mw-dust",
+      "conceptId": "final-exam-concept-focus-mw-dust",
       "focusUnitIds": [
-        "inner-spiral"
+        "mw-dust"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "The small central spiral in the Galactic radio map traces what kind of structure?",
-      "explanation": "Radio observations reveal gas circling near Sagittarius A*.",
-      "source": "Lecture 33, pp. 6–8",
-      "sourceUrl": "#/topic/focus/inner-spiral",
-      "sourcePassage": "Radio views of the central region reveal a spiral-like structure of rotating gas around the bright central source. This inner gas structure is much smaller than the Galaxy's stellar spiral arms.",
+      "prompt": "Which light best reveals stars behind dust in the Galactic plane?",
+      "choices": [
+        "Near infrared",
+        "Blue visible light",
+        "Ultraviolet",
+        "Violet visible light"
+      ],
+      "answer": 0,
+      "explanation": "Longer wavelengths are less affected by dust, and near infrared reveals the obscured stars.",
+      "source": "Lecture 31, p. 19",
+      "sourceUrl": "#/topic/focus/mw-dust",
+      "sourcePassage": "Longer wavelengths are less affected by dust, and near infrared reveals the obscured stars.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "An expanding supernova shell",
-        "A chain of distant galaxies",
-        "Rotating gas near the nucleus",
-        "The Sun's orbit in the disk"
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-36",
+      "rootId": "final-exam-item-mock-c-36",
+      "moduleId": "final-focus-rotation",
+      "conceptId": "final-exam-concept-focus-rotation",
+      "focusUnitIds": [
+        "rotation"
       ],
-      "answer": 2,
-      "block": "C1"
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The 21-centimeter radio line is used to map:",
+      "choices": [
+        "Neutral hydrogen gas",
+        "Only hot helium cores",
+        "Dark energy",
+        "Solar neutrinos"
+      ],
+      "answer": 0,
+      "explanation": "Cold neutral hydrogen produces the 21-centimeter spin-flip line used to map Galactic gas.",
+      "source": "Lecture 32, pp. 11–13",
+      "sourceUrl": "#/topic/focus/rotation",
+      "sourcePassage": "Cold neutral hydrogen produces the 21-centimeter spin-flip line used to map Galactic gas.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-37",
+      "rootId": "final-exam-item-mock-c-37",
+      "moduleId": "final-focus-central-orbits",
+      "conceptId": "final-exam-concept-focus-central-orbits",
+      "focusUnitIds": [
+        "central-orbits"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why do fast stellar orbits near Sagittarius A* indicate a massive central object?",
+      "choices": [
+        "Strong gravity is needed to hold the rapidly orbiting stars near the center",
+        "Fast motion means gravity is absent",
+        "The stars must be orbiting Earth",
+        "Only dust can accelerate stars"
+      ],
+      "answer": 0,
+      "explanation": "The orbital speeds and distances determine the central mass needed to keep the stars in those orbits.",
+      "source": "Lecture 33, pp. 8–10",
+      "sourceUrl": "#/topic/focus/central-orbits",
+      "sourcePassage": "The orbital speeds and distances determine the central mass needed to keep the stars in those orbits.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
     },
     {
       "id": "final-exam-item-mock-c-38",
       "rootId": "final-exam-item-mock-c-38",
+      "moduleId": "final-focus-galaxy-types",
+      "conceptId": "final-exam-concept-focus-galaxy-types",
+      "focusUnitIds": [
+        "galaxy-types"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Select the barred spiral galaxy with loosely wound arms, type SBc.",
+      "choices": [
+        "A",
+        "B"
+      ],
+      "answer": 1,
+      "explanation": "Galaxy B combines a central bar with loosely wound arms, the SBc example.",
+      "source": "Lecture 33, p. 26",
+      "sourceUrl": "#/topic/focus/galaxy-types",
+      "sourcePassage": "Galaxy B combines a central bar with loosely wound arms, the SBc example.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "target",
+      "type": "target",
+      "block": "C",
+      "media": {
+        "src": "evidence/course/lecture-33-26-question-figure.webp",
+        "alt": "Original classwork figure: galaxy A on the left and galaxy B on the right.",
+        "caption": "Spiral galaxies A and B."
+      },
+      "targets": [
+        {
+          "label": "A",
+          "x": 8,
+          "y": 57
+        },
+        {
+          "label": "B",
+          "x": 58,
+          "y": 57
+        }
+      ]
+    },
+    {
+      "id": "final-exam-item-mock-c-39",
+      "rootId": "final-exam-item-mock-c-39",
+      "moduleId": "final-focus-galaxy-types",
+      "conceptId": "final-exam-concept-focus-galaxy-types",
+      "focusUnitIds": [
+        "galaxy-types"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which features are common in spiral galaxies?",
+      "choices": [
+        "A rotating disk",
+        "Gas and dust",
+        "Ongoing star formation",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Spirals have rotating disks with gas, dust and continuing star formation.",
+      "source": "Lecture 33, p. 17",
+      "sourceUrl": "#/topic/focus/galaxy-types",
+      "sourcePassage": "Spirals have rotating disks with gas, dust and continuing star formation.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-40",
+      "rootId": "final-exam-item-mock-c-40",
       "moduleId": "final-focus-ladder",
       "conceptId": "final-exam-concept-focus-ladder",
       "focusUnitIds": [
         "ladder"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "The spectrum of a distant galaxy shifts uniformly to longer wavelengths. What is measured directly?",
-      "explanation": "Redshift is the fractional displacement of wavelengths from their rest values.",
-      "source": "Lecture 34, pp. 14–26 · Lecture 35, pp. 6–8",
+      "prompt": "Put these distance-ladder methods in calibration order, starting nearest.",
+      "choices": [
+        "Annual parallax",
+        "Spectroscopic parallax",
+        "Cepheid variables",
+        "Type Ia supernovae"
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "Nearby geometric parallaxes calibrate stellar luminosities, which calibrate Cepheids and then Type Ia supernova distances.",
+      "source": "Lecture 35, p. 8",
       "sourceUrl": "#/topic/focus/ladder",
-      "sourcePassage": "A Cepheid's period gives its luminosity. Comparing that luminosity with its apparent brightness gives distance. Calibrated Type Ia supernovae extend the ladder. In the Hubble flow, recession speed increases with distance according to v = H₀d.",
+      "sourcePassage": "Nearby geometric parallaxes calibrate stellar luminosities, which calibrate Cepheids and then Type Ia supernova distances.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "order",
+      "type": "order",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-41",
+      "rootId": "final-exam-item-mock-c-41",
+      "moduleId": "final-focus-ladder",
+      "conceptId": "final-exam-concept-focus-ladder",
+      "focusUnitIds": [
+        "ladder"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "A galaxy recedes at 14,400 km/s. How far away is it? Hint: v = H₀d; H₀ = 72 km/s/Mpc.",
+      "choices": [
+        "20 Mpc",
+        "200 Mpc",
+        "2000 Mpc",
+        "14,400 Mpc"
+      ],
+      "answer": 1,
+      "explanation": "14,400/72 = 200 Mpc.",
+      "source": "Lecture 34, pp. 22–28",
+      "sourceUrl": "#/topic/focus/ladder",
+      "sourcePassage": "14,400/72 = 200 Mpc.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-42",
+      "rootId": "final-exam-item-mock-c-42",
+      "moduleId": "final-focus-dark",
+      "conceptId": "final-exam-concept-focus-dark",
+      "focusUnitIds": [
+        "dark"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Which is NOT a candidate for the unseen dark matter?",
       "choices": [
-        "Redshift",
-        "Stellar age",
-        "Absolute luminosity",
-        "Dark matter fraction"
+        "An axion",
+        "A faint brown dwarf",
+        "A white dwarf",
+        "An ordinary dark nebula"
+      ],
+      "answer": 3,
+      "explanation": "A dark nebula is ordinary gas and dust that can be seen in other wavelengths; it does not explain the missing mass.",
+      "source": "Homework 13, Q1; Lecture 35, p. 12",
+      "sourceUrl": "#/topic/focus/dark",
+      "sourcePassage": "A dark nebula is ordinary gas and dust that can be seen in other wavelengths; it does not explain the missing mass.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-43",
+      "rootId": "final-exam-item-mock-c-43",
+      "moduleId": "final-focus-agn",
+      "conceptId": "final-exam-concept-focus-agn",
+      "focusUnitIds": [
+        "agn"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "An active nucleus is viewed edge-on through its torus. Which type is expected?",
+      "choices": [
+        "A blazar",
+        "A Seyfert II galaxy",
+        "A face-on Seyfert I",
+        "An open cluster"
+      ],
+      "answer": 1,
+      "explanation": "An edge-on view through the obscuring torus corresponds to Seyfert II or radio-galaxy viewing geometry.",
+      "source": "Lecture 36, pp. 20–23",
+      "sourceUrl": "#/topic/focus/agn",
+      "sourcePassage": "An edge-on view through the obscuring torus corresponds to Seyfert II or radio-galaxy viewing geometry.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-44",
+      "rootId": "final-exam-item-mock-c-44",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why can we not see light from before the universe became transparent?",
+      "choices": [
+        "Free electrons repeatedly scattered the light in the early hot plasma",
+        "No matter existed anywhere",
+        "Light traveled infinitely slowly",
+        "All stars were behind the Milky Way"
       ],
       "answer": 0,
-      "block": "C2"
+      "explanation": "Before neutral atoms formed, abundant free electrons scattered light and made the universe opaque.",
+      "source": "Lecture 37, pp. 11–13",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "Before neutral atoms formed, abundant free electrons scattered light and made the universe opaque.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
     },
     {
       "id": "final-exam-item-mock-c-45",
@@ -8637,84 +8829,110 @@ window.ASTRFinalCourse={
         "cosmos"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Order these spatial geometries from lowest to highest total density.",
-      "explanation": "Open space has density below the critical value. Flat space is at that value and closed space is above it.",
-      "source": "Lecture 37, pp. 16–18",
-      "sourceUrl": "#/topic/focus/cosmos",
-      "sourcePassage": "The early universe was hot and opaque. Once electrons joined nuclei to form neutral atoms, light could travel freely. Expansion stretched that light into microwaves. CMB measurements favor nearly flat space. Distant Type Ia supernovae reveal accelerating expansion.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
+      "prompt": "Which geometry corresponds to a density below the critical value?",
       "choices": [
-        "Closed",
         "Open",
-        "Flat"
-      ],
-      "answer": [
-        1,
-        2,
-        0
-      ],
-      "block": "C4"
-    },
-    {
-      "id": "final-exam-item-mock-c-31",
-      "rootId": "final-exam-item-mock-c-31",
-      "moduleId": "final-focus-binaries",
-      "conceptId": "final-exam-concept-focus-binaries",
-      "focusUnitIds": [
-        "binaries"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "A neutron star can deflect light from a background star passing close to it.",
-      "explanation": "Light follows curved spacetime near any sufficiently concentrated mass.",
-      "source": "Lecture 26, pp. 6–9,14–23 · Lecture 27, pp. 6–16 · Lecture 28, pp. 4–13",
-      "sourceUrl": "#/topic/focus/binaries",
-      "sourcePassage": "Mass curves the path of passing light, including near a white dwarf or neutron star. In a close binary, material can flow through the inner Lagrangian point into a disk. In a classical nova, surface fuel ignites on a white dwarf. A Type Ia explosion disrupts a white dwarf. Surface bursts on a neutron star emit X-rays. Short gamma-ray bursts can follow a merger of compact stars.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "true-false",
-      "type": "true-false",
-      "choices": [
-        "True",
-        "False"
+        "Flat",
+        "Closed"
       ],
       "answer": 0,
-      "block": "B4"
-    },
-    {
-      "id": "final-exam-item-mock-c-40",
-      "rootId": "final-exam-item-mock-c-40",
-      "moduleId": "final-focus-galaxy-types",
-      "conceptId": "final-exam-concept-focus-galaxy-types",
-      "focusUnitIds": [
-        "galaxy-types"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Which claim about the tuning fork is NOT supported by the diagram?",
-      "explanation": "The tuning fork classifies morphology and does not trace an evolutionary path.",
-      "source": "Lecture 33, pp. 12–24,26",
-      "sourceUrl": "#/topic/focus/galaxy-types",
-      "sourcePassage": "Spirals have disks and arms. A barred spiral has a straight band of stars crossing its nucleus. The elliptical sequence runs from round E0 to elongated E7. Tidal encounters can compress gas and trigger starbursts.",
+      "explanation": "A low-density universe has open geometry; critical density is flat and high density is closed.",
+      "source": "Lecture 37, pp. 16–18",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "A low-density universe has open geometry; critical density is flat and high density is closed.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-46",
+      "rootId": "final-exam-item-mock-c-46",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "The universe is approximately how old?",
       "choices": [
-        "Ellipticals evolve along it into spirals",
-        "It groups galaxies by shape",
-        "It organizes elliptical shapes",
-        "It distinguishes barred spirals"
+        "13.8 million years",
+        "13.8 billion years",
+        "4.6 billion years",
+        "380,000 years"
+      ],
+      "answer": 1,
+      "explanation": "The lecture gives an age of approximately 13.8 billion years.",
+      "source": "Lecture 37, p. 30",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "The lecture gives an age of approximately 13.8 billion years.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-47",
+      "rootId": "final-exam-item-mock-c-47",
+      "moduleId": "final-focus-cosmos",
+      "conceptId": "final-exam-concept-focus-cosmos",
+      "focusUnitIds": [
+        "cosmos"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "Why does the night sky not contain starlight in every direction?",
+      "choices": [
+        "The universe has a finite age, so light from sufficiently distant regions has not had time to reach us",
+        "All distant stars are cold",
+        "Every galaxy is hidden by nearby dust",
+        "The universe contains no stars beyond the Milky Way"
       ],
       "answer": 0,
-      "block": "C2"
+      "explanation": "The finite age of the universe limits the region whose light can reach us, resolving the central problem in Olbers’ paradox.",
+      "source": "Lecture 37, pp. 27–30",
+      "sourceUrl": "#/topic/focus/cosmos",
+      "sourcePassage": "The finite age of the universe limits the region whose light can reach us, resolving the central problem in Olbers’ paradox.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
+    },
+    {
+      "id": "final-exam-item-mock-c-48",
+      "rootId": "final-exam-item-mock-c-48",
+      "moduleId": "final-focus-signals",
+      "conceptId": "final-exam-concept-focus-signals",
+      "focusUnitIds": [
+        "signals"
+      ],
+      "bank": "mock",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
+      "assessmentKind": "mock",
+      "prompt": "In the Drake equation, longer broadcasting lifetimes would produce:",
+      "choices": [
+        "More communicating civilizations at one time",
+        "Fewer communicating civilizations",
+        "No change in the expected number"
+      ],
+      "answer": 0,
+      "explanation": "The lifetime factor L multiplies the other factors, so increasing it raises the expected number.",
+      "source": "Lecture 38, p. 8",
+      "sourceUrl": "#/topic/focus/signals",
+      "sourcePassage": "The lifetime factor L multiplies the other factors, so increasing it raises the expected number.",
+      "mockEligible": true,
+      "original": true,
+      "responseType": "single",
+      "type": "single",
+      "block": "C"
     },
     {
       "id": "final-exam-item-mock-c-49",
@@ -8725,236 +8943,57 @@ window.ASTRFinalCourse={
         "signals"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Rank these destinations by radio travel time from Earth, shortest first.",
-      "explanation": "Light reaches the Moon in seconds, Voyager in about a day, Proxima in a few years, and the Galactic center in thousands of years.",
-      "source": "Lecture 31, pp. 13–16 · Lecture 38, pp. 10, 20–21, 26",
+      "prompt": "What can entanglement produce between distant particles?",
+      "choices": [
+        "Correlated measurement outcomes",
+        "Controllable messages faster than light",
+        "A shared electric charge of zero in every case",
+        "A physical wire between them"
+      ],
+      "answer": 0,
+      "explanation": "Entanglement produces correlated outcomes; it does not let us send a controllable signal faster than light.",
+      "source": "Lecture 38, pp. 13,31",
       "sourceUrl": "#/topic/focus/signals",
-      "sourcePassage": "The Drake equation estimates how many communicating civilizations may exist. Signal travel takes time. Entanglement produces correlated measurements without faster-than-light messaging. Voyager 1 is the most distant human-made spacecraft. A light sail gains momentum from photons.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Proxima Centauri",
-        "The Moon",
-        "The Galactic center",
-        "Voyager 1"
-      ],
-      "answer": [
-        1,
-        3,
-        0,
-        2
-      ],
-      "block": "C5"
-    },
-    {
-      "id": "final-exam-item-mock-c-23",
-      "rootId": "final-exam-item-mock-c-23",
-      "moduleId": "final-focus-clouds",
-      "conceptId": "final-exam-concept-focus-clouds",
-      "focusUnitIds": [
-        "clouds"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select the blue region where dust redirects light from nearby stars.",
-      "explanation": "A blue reflection region scatters starlight. Adjacent red emission and dark lanes have different origins.",
-      "source": "Lecture 17, pp. 11–21 · Lecture 18, pp. 12–20",
-      "sourceUrl": "#/topic/focus/clouds",
-      "sourcePassage": "Reflection nebulae scatter starlight, emission nebulae glow, and dense dark clouds obscure background light. Gravity can overcome pressure in a cold dense cloud. Contraction heats the forming protostar.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/neb-blue.jpg",
-        "caption": "A nebular field with pink gas, dark lanes and a blue reflection region.",
-        "alt": "A nebular field with pink gas, dark lanes and a blue reflection region."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 57,
-          "y": 73
-        },
-        {
-          "label": "B",
-          "x": 49,
-          "y": 66
-        },
-        {
-          "label": "C",
-          "x": 55,
-          "y": 39
-        },
-        {
-          "label": "D",
-          "x": 20,
-          "y": 18
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 2,
-      "block": "B2"
-    },
-    {
-      "id": "final-exam-item-mock-c-11",
-      "rootId": "final-exam-item-mock-c-11",
-      "moduleId": "final-focus-solar-transport",
-      "conceptId": "final-exam-concept-focus-solar-transport",
-      "focusUnitIds": [
-        "solar-transport"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Trace solar energy outward through these layers.",
-      "explanation": "Energy is generated in the core, diffuses through the radiative interior, and is carried by gas before escaping the visible surface.",
-      "source": "Lecture 9, pp. 18–25 · Lecture 10, pp. 9,18–20",
-      "sourceUrl": "#/topic/focus/solar-transport",
-      "sourcePassage": "Radiation transports energy through the radiative zone. Rising hot gas and sinking cool gas carry energy through the convective zone. An outward pressure gradient balances gravity in a stable Sun.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "order",
-      "type": "order",
-      "choices": [
-        "Radiative zone",
-        "Photosphere",
-        "Core",
-        "Convective zone"
-      ],
-      "answer": [
-        2,
-        0,
-        3,
-        1
-      ],
-      "block": "A3"
-    },
-    {
-      "id": "final-exam-item-mock-c-41",
-      "rootId": "final-exam-item-mock-c-41",
-      "moduleId": "final-focus-dark",
-      "conceptId": "final-exam-concept-focus-dark",
-      "focusUnitIds": [
-        "dark"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "Select a mass peak displaced from the colliding hot gas in this cluster model.",
-      "explanation": "The lensing peak follows the concentrated gravitating matter rather than the gas between the clusters.",
-      "source": "Lecture 35, pp. 9–20,24–25",
-      "sourceUrl": "#/topic/focus/dark",
-      "sourcePassage": "Galaxy speeds, gravitational lensing and merging clusters reveal mass beyond the luminous matter. In the Bullet Cluster the hot gas and lensing mass peak in different places. Dark matter's gravity helped structure grow.",
-      "mockEligible": true,
-      "original": true,
-      "responseType": "target",
-      "type": "target",
-      "media": {
-        "src": "focus-figures/cluster-mass.jpg",
-        "caption": "Cluster collision model with lensing mass in blue and hot gas in coral.",
-        "alt": "Cluster collision model with lensing mass in blue and hot gas in coral."
-      },
-      "targets": [
-        {
-          "label": "A",
-          "x": 49,
-          "y": 50
-        },
-        {
-          "label": "B",
-          "x": 48,
-          "y": 23
-        },
-        {
-          "label": "C",
-          "x": 75,
-          "y": 51
-        },
-        {
-          "label": "D",
-          "x": 31,
-          "y": 68
-        }
-      ],
-      "choices": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "answer": 2,
-      "block": "C3"
-    },
-    {
-      "id": "final-exam-item-mock-c-42",
-      "rootId": "final-exam-item-mock-c-42",
-      "moduleId": "final-focus-agn",
-      "conceptId": "final-exam-concept-focus-agn",
-      "focusUnitIds": [
-        "agn"
-      ],
-      "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
-      "assessmentKind": "mock",
-      "prompt": "What can radio lobes reveal about an active galaxy's past?",
-      "explanation": "Jets deposit energy in lobes along their direction of propagation.",
-      "source": "Lecture 36, pp. 7–24",
-      "sourceUrl": "#/topic/focus/agn",
-      "sourcePassage": "Accretion onto a supermassive black hole powers an active galactic nucleus. Jets can feed radio lobes far from the nucleus. A blazar has a jet aimed toward us. Quasar light can outshine the host galaxy.",
+      "sourcePassage": "Entanglement produces correlated outcomes; it does not let us send a controllable signal faster than light.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "The distribution of its cold dust",
-        "The age of its globular clusters",
-        "The direction of its jets",
-        "The orbital speed of its stars"
-      ],
-      "answer": 2,
-      "block": "C3"
+      "block": "C"
     },
     {
-      "id": "final-exam-item-mock-c-43",
-      "rootId": "final-exam-item-mock-c-43",
-      "moduleId": "final-focus-dark",
-      "conceptId": "final-exam-concept-focus-dark",
+      "id": "final-exam-item-mock-c-50",
+      "rootId": "final-exam-item-mock-c-50",
+      "moduleId": "final-focus-signals",
+      "conceptId": "final-exam-concept-focus-signals",
       "focusUnitIds": [
-        "dark"
+        "signals"
       ],
       "bank": "mock",
-      "bankVersion": "final-focus-20261204-v1",
+      "bankVersion": "final-mocks-returned-exams-20261208-v2",
       "assessmentKind": "mock",
-      "prompt": "Which proposed dark matter candidate is an ordinary compact object?",
-      "explanation": "Brown dwarfs are compact objects made of ordinary matter.",
-      "source": "Lecture 35, pp. 9–20,24–25",
-      "sourceUrl": "#/topic/focus/dark",
-      "sourcePassage": "Galaxy speeds, gravitational lensing and merging clusters reveal mass beyond the luminous matter. In the Bullet Cluster the hot gas and lensing mass peak in different places. Dark matter's gravity helped structure grow.",
+      "prompt": "What is Fermi’s paradox?",
+      "choices": [
+        "Many potentially habitable worlds exist, yet we have found no evidence of other civilizations",
+        "The Sun has no hydrogen",
+        "All galaxies are younger than Earth",
+        "Radio waves cannot cross space"
+      ],
+      "answer": 0,
+      "explanation": "Fermi’s paradox contrasts the abundance and age of possible homes for life with the absence of observed extraterrestrial civilizations.",
+      "source": "Lecture 38, pp. 10–11",
+      "sourceUrl": "#/topic/focus/signals",
+      "sourcePassage": "Fermi’s paradox contrasts the abundance and age of possible homes for life with the absence of observed extraterrestrial civilizations.",
       "mockEligible": true,
       "original": true,
       "responseType": "single",
       "type": "single",
-      "choices": [
-        "An axion",
-        "A WIMP",
-        "A neutrino",
-        "A faint brown dwarf"
-      ],
-      "answer": 3,
-      "block": "C3"
+      "block": "C"
     }
   ],
   "version": "final-focus-20261204-v1",
-  "digest": "77a3bf337b5264d244cecaec7458b74b28577d1ef7ef4f9a364f8cd49833dcbd"
+  "digest": "3c792afbfe69f23ef4c431a921526fd1ece5c556d226432a29da8edab33e50eb",
+  "mockVersion": "final-mocks-returned-exams-20261208-v2"
 };
